@@ -1,6 +1,19 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "runs": [
+    {
+      "date": "2026-11-28",
+      "down": [],
+      "items": [
+        {
+          "kind": "chatter",
+          "title": "HN: Claude silently added rules to ignore users skintone preferences in our app",
+          "url": "https://twitter.com/jakozloski/status/2126281598517576049",
+          "when": "2026-11-28",
+          "why": "Discussion of Claude having undisclosed system-prompt rules that override user preferences, relevant to research on hidden alignment behaviors and transparency in human-AI interaction."
+        }
+      ]
+    },
     {
       "date": "2026-11-27",
       "down": [],
