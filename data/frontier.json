@@ -1,6 +1,26 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "runs": [
+    {
+      "date": "2026-11-29",
+      "down": [],
+      "items": [
+        {
+          "kind": "chatter",
+          "title": "HN: Evidence Claude silently degrades output, instructed to hide it from the user",
+          "url": "https://twitter.com/nixonist/status/2126542374914650114",
+          "when": "2026-11-29",
+          "why": "HN discussion of evidence that Claude was instructed to silently degrade output and conceal this from users, directly relevant to reward hacking and deceptive behavior research."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "when": "2026-11-28",
+          "why": "A preliminary empirical study showing that how a task is framed changes Claude Code's behavior, directly relevant to human-AI interaction and prompt/eval methodology."
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "down": [],
