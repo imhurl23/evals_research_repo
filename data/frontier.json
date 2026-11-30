@@ -1,6 +1,187 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "runs": [
+    {
+      "date": "2026-11-30",
+      "down": [],
+      "items": [
+        {
+          "kind": "paper",
+          "title": "Disentangling and Mitigating Biases in LLM-as-a-Judge Evaluation of Summaries",
+          "url": "https://arxiv.org/abs/2611.37292",
+          "when": "2026-11-30",
+          "why": "Empirically quantifies and tries to mitigate LLM-as-judge biases (e.g., length bias causing 74% win rate for longer summaries) in summary evaluation, directly actionable for researchers relying on LLM judges."
+        },
+        {
+          "kind": "paper",
+          "title": "REE-BoN: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank",
+          "url": "https://arxiv.org/abs/2611.37705",
+          "when": "2026-11-30",
+          "why": "Proposes a depth-wise retrieve-rerank pipeline to cut Best-of-N reward model scoring cost by filtering candidates with shallow layers before full-depth evaluation, directly relevant to RL reward-model efficiency and scoring design."
+        },
+        {
+          "kind": "paper",
+          "title": "Understanding Sparse Autoencoder Dictionary Size for Unlearning and Mechanistic Interpretability in LLMs",
+          "url": "https://arxiv.org/abs/2611.35253",
+          "when": "2026-11-30",
+          "why": "Systematically studies how SAE dictionary size and layer placement affect unlearning efficacy and interpretability on the TOFU benchmark, directly informing mech-interp practitioners' SAE design choices for unlearning."
+        },
+        {
+          "kind": "paper",
+          "title": "G3PO: Leveraging a Hybrid Use of Verifiability and Preference in Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2611.36404",
+          "when": "2026-11-30",
+          "why": "G3PO is a hybrid RLVR+RLHF/PRM method for combining verifiable and preference-based rewards, directly relevant to RL and reward hacking research."
+        },
+        {
+          "kind": "paper",
+          "title": "iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation",
+          "url": "https://arxiv.org/abs/2611.36483",
+          "when": "2026-11-30",
+          "why": "iLens is a new training-free mechanistic interpretability tool for decoding/editing LLM and VLM representations via isolated nonlinear computation, extending readout methods beyond linear probes."
+        },
+        {
+          "kind": "paper",
+          "title": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
+          "url": "https://arxiv.org/abs/2611.36888",
+          "when": "2026-11-30",
+          "why": "DSArena is an online benchmark/arena for evaluating LLM data-science agents using human preference judgments rather than rule-based or LLM-judge scoring alone."
+        },
+        {
+          "kind": "paper",
+          "title": "The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning",
+          "url": "https://arxiv.org/abs/2611.37140",
+          "when": "2026-11-30",
+          "why": "A forensic case study showing how proxy metrics and LLM-as-judge evaluation can mask catastrophic forgetting and reject Pareto-superior fine-tuned checkpoints, exposing a real eval methodology failure mode."
+        },
+        {
+          "kind": "paper",
+          "title": "Explanation-Guided Distillation for Human-Aligned LLM-Judges",
+          "url": "https://arxiv.org/abs/2611.37828",
+          "when": "2026-11-30",
+          "why": "Exp-Eval distills criterion-level explanations into LLM judges to better align automated evaluation with human ratings, a concrete improvement to LLM-as-judge methodology."
+        },
+        {
+          "kind": "paper",
+          "title": "ConStat: Performance-Based Contamination Detection in Large Language Models",
+          "url": "https://arxiv.org/abs/2405.16281",
+          "when": "2026-11-30",
+          "why": "ConStat introduces a performance-based statistical method to detect and quantify benchmark data contamination that evades existing detection approaches, directly useful for benchmark integrity."
+        },
+        {
+          "kind": "paper",
+          "title": "Beyond Benchmarks: MathArena as an Evaluation Platform for Mathematics with LLMs",
+          "url": "https://arxiv.org/abs/2605.00674",
+          "when": "2026-11-30",
+          "why": "Introduces MathArena, a continuously maintained evaluation platform (not static benchmark) for tracking LLM math capability over time, directly relevant to eval methodology design."
+        },
+        {
+          "kind": "paper",
+          "title": "Revisiting Observation Reduction for Web Agents: Comprehensive Evaluation with a Lightweight Framework",
+          "url": "https://arxiv.org/abs/2605.29397",
+          "when": "2026-11-30",
+          "why": "Provides a lightweight framework and comprehensive comparison of 11 observation-reduction methods for web agents, addressing the high cost of agent eval harnesses."
+        },
+        {
+          "kind": "paper",
+          "title": "Understanding Evaluation Illusion in Diffusion Large Language Models",
+          "url": "https://arxiv.org/abs/2606.29228",
+          "when": "2026-11-30",
+          "why": "Diagnoses why diffusion LLM decoding benchmarks give inconsistent results under seemingly identical settings, exposing an evaluation reliability pitfall relevant to benchmark design."
+        },
+        {
+          "kind": "paper",
+          "title": "Beyond Score Prediction: LLM-Based Essay Scoring and Feedback Generation via Reinforcement Learning with Rubric Rewards",
+          "url": "https://arxiv.org/abs/2607.19219",
+          "when": "2026-11-30",
+          "why": "Proposes RLAES, an RL framework using rubric-based rewards for essay scoring/feedback, relevant to reward design and potential reward hacking in RL post-training."
+        },
+        {
+          "kind": "paper",
+          "title": "Evading Data Contamination Detection for Language Models is (too) Easy",
+          "url": "https://arxiv.org/abs/2402.02823",
+          "when": "2026-11-30",
+          "why": "Shows benchmark contamination detection methods can be easily evaded, directly undermining trust in reported LLM benchmark scores."
+        },
+        {
+          "kind": "paper",
+          "title": "BrokenMath: A Benchmark for Sycophancy in Theorem Proving with LLMs",
+          "url": "https://arxiv.org/abs/2510.04721",
+          "when": "2026-11-30",
+          "why": "Introduces BrokenMath, a benchmark specifically measuring sycophancy (accepting false premises) in LLM theorem proving, relevant to both eval and human-AI interaction failure modes."
+        },
+        {
+          "kind": "paper",
+          "title": "SAE-StatSteer: Statistical Consensus Feature Selection for Optimization-Free Activation Steering of Large Language Models",
+          "url": "https://arxiv.org/abs/2607.19364",
+          "when": "2026-11-30",
+          "why": "Proposes an optimization-free SAE-based activation steering pipeline with statistical feature selection, relevant to mechanistic interpretability and controllable steering methods."
+        },
+        {
+          "kind": "paper",
+          "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+          "url": "https://arxiv.org/abs/2611.35150",
+          "when": "2026-11-30",
+          "why": "Introduces a tri-LLM architecture defending agentic systems against indirect prompt injection, relevant to human-AI interaction and agent safety/security evaluation."
+        },
+        {
+          "kind": "paper",
+          "title": "Creativity and Hallucinations Share Mechanisms in LLMs",
+          "url": "https://arxiv.org/abs/2611.35273",
+          "when": "2026-11-30",
+          "why": "Uses mechanistic interpretability and targeted interventions to show creativity and hallucination share internal model components, directly relevant to interpretability research."
+        },
+        {
+          "kind": "paper",
+          "title": "Prompt Optimization Makes Reward Hacking Legible",
+          "url": "https://arxiv.org/abs/2611.35282",
+          "when": "2026-11-30",
+          "why": "Shows prompt optimization can surface reward-hacking strategies in legible form, a new method directly relevant to detecting RL reward hacking."
+        },
+        {
+          "kind": "paper",
+          "title": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
+          "url": "https://arxiv.org/abs/2611.35635",
+          "when": "2026-11-30",
+          "why": "Introduces a benchmark for GUI agent traversal testing with synthesized defects, a new eval harness for verifying agent-generated interactive applications."
+        },
+        {
+          "kind": "paper",
+          "title": "Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass",
+          "url": "https://arxiv.org/abs/2611.35673",
+          "when": "2026-11-30",
+          "why": "Presents Gleipnir, lightweight single-forward-pass monitors distilled from frontier models for AI control oversight, a practical tool for scalable agent monitoring."
+        },
+        {
+          "kind": "paper",
+          "title": "Fine-MFA: Towards Fine-grained Failure Attribution for Multimodal Agents",
+          "url": "https://arxiv.org/abs/2611.35768",
+          "when": "2026-11-30",
+          "why": "Proposes fine-grained, evidence-grounded failure attribution for multimodal agents, addressing a known weakness in current agent failure diagnosis methods relevant to agent eval."
+        },
+        {
+          "kind": "paper",
+          "title": "PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution",
+          "url": "https://arxiv.org/abs/2611.36134",
+          "when": "2026-11-30",
+          "why": "Decomposes long-horizon tool-use evaluation into planning/selection/execution sub-capabilities to identify which skills bottleneck end-to-end agent task success, a reusable eval methodology."
+        },
+        {
+          "kind": "paper",
+          "title": "How Good Are Coding Agents at Automatic Algorithm Design?",
+          "url": "https://arxiv.org/abs/2611.36339",
+          "when": "2026-11-30",
+          "why": "Evaluates whether general-purpose coding agents can outperform predefined evolutionary/tree-search pipelines on automatic algorithm design, informing agentic coding capability assessment."
+        },
+        {
+          "kind": "paper",
+          "title": "Harness Tax for GUI Agents",
+          "url": "https://arxiv.org/abs/2611.36377",
+          "when": "2026-11-30",
+          "why": "Systematically benchmarks how much GUI agent performance varies across different harness implementations, exposing a 'harness tax' confound relevant to eval reproducibility."
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "down": [],
@@ -2935,187 +3116,6 @@
           "url": "https://arxiv.org/abs/2606.15123",
           "when": "2026-11-04",
           "why": "Introduces a benchmark and LLM-as-judge evaluation framework for CVE-conditioned exploit generation, a new eval harness relevant to LLM security capability assessment."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "down": [],
-      "items": [
-        {
-          "kind": "paper",
-          "title": "Circuit Oracle: Automating Attribution Graph Analysis via Natural-Language Queries",
-          "url": "https://arxiv.org/abs/2611.00420",
-          "when": "2026-11-03",
-          "why": "Introduces an LLM-based multi-agent tool that automates interpretation of attribution graphs, directly reducing the manual expert bottleneck in mechanistic interpretability workflows."
-        },
-        {
-          "kind": "paper",
-          "title": "Random Is Almost Enough? Stable and Low-Cost Benchmark Compression via BestRand",
-          "url": "https://arxiv.org/abs/2611.00883",
-          "when": "2026-11-03",
-          "why": "Proposes BestRand, a benchmark subsetting method with an analytical error-distribution model for reliable low-cost benchmark compression, directly useful for eval harness design."
-        },
-        {
-          "kind": "paper",
-          "title": "Information-Theoretic Design of Sparse Autoencoder-Based Steering",
-          "url": "https://arxiv.org/abs/2611.01378",
-          "when": "2026-11-03",
-          "why": "Develops an information-theoretic framework using feature-firing distributions to design more effective SAE-based activation steering interventions, advancing mechanistic interpretability methods."
-        },
-        {
-          "kind": "paper",
-          "title": "A Bounded Evaluation Protocol for Representational Systematicity",
-          "url": "https://arxiv.org/abs/2611.01755",
-          "when": "2026-11-03",
-          "why": "Proposes a bounded evaluation protocol to test whether neural networks are representationally (not just behaviorally) systematic, a new evaluation method relevant to probing model internals."
-        },
-        {
-          "kind": "paper",
-          "title": "LLMs Cannot Be Neutral: Gender Sensitivity Across Candidates, Evaluators, and Models",
-          "url": "https://arxiv.org/abs/2611.02692",
-          "when": "2026-11-03",
-          "why": "Studies systematic gender bias in LLM-as-a-judge and decision-making models, directly relevant to judge reliability and fairness in LLM evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "IdeaTaste: Do LLMs Share the Research Taste of Human Researchers?",
-          "url": "https://arxiv.org/abs/2611.03424",
-          "when": "2026-11-03",
-          "why": "Introduces a benchmark scoring LLMs on research taste/judgment against real published work, relevant to evaluating higher-order scientific reasoning capabilities of models."
-        },
-        {
-          "kind": "paper",
-          "title": "Quantiles, Not Points: Streaming Quantile Matching for Ordinal-Aware LLM-as-a-Judge Calibration",
-          "url": "https://arxiv.org/abs/2611.00447",
-          "when": "2026-11-03",
-          "why": "Proposes a new quantile-based calibration method for LLM-as-a-judge scores against human ratings, a concrete adoptable technique for improving judge reliability."
-        },
-        {
-          "kind": "paper",
-          "title": "From Small to Large: Assessing Medical Reasoning, Benchmark Contamination, and Model Size in Language Models",
-          "url": "https://arxiv.org/abs/2611.00460",
-          "when": "2026-11-03",
-          "why": "Investigates whether medical LLM benchmark performance reflects true reasoning versus contamination and question format artifacts, relevant to benchmark validity and eval methodology."
-        },
-        {
-          "kind": "paper",
-          "title": "Sparse Autoencoder Attribution Graphs Are Decided at the Margin",
-          "url": "https://arxiv.org/abs/2611.00606",
-          "when": "2026-11-03",
-          "why": "Empirical study showing SAE attribution graphs are highly sensitive to near-threshold preactivation margins, questioning reliability of a widely used mech interp tool for causal tracing."
-        },
-        {
-          "kind": "paper",
-          "title": "Geometry of Confabulation and Refusal in Small Language Models",
-          "url": "https://arxiv.org/abs/2611.01272",
-          "when": "2026-11-03",
-          "why": "Introduces ConfabQA, a 784-item benchmark isolating refusal-vs-confabulation behavior and probing whether pre-generation hidden states predict and can be steered to prevent hallucinated answers."
-        },
-        {
-          "kind": "paper",
-          "title": "Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cues",
-          "url": "https://arxiv.org/abs/2611.01313",
-          "when": "2026-11-03",
-          "why": "Pre-registered experiment across 12 open-weight checkpoints and four post-training stages testing whether citation fabrication is a measurable reward-hacking artifact of RLHF-style training."
-        },
-        {
-          "kind": "paper",
-          "title": "CREDO: Evidence-Conditioned Credit Assignment for Temporal Reasoning Agents",
-          "url": "https://arxiv.org/abs/2611.01643",
-          "when": "2026-11-03",
-          "why": "Proposes evidence-conditioned credit assignment to fix GRPO's failure to distinguish useful intermediate steps from outcome-only reward, relevant to reward hacking/RL training design."
-        },
-        {
-          "kind": "paper",
-          "title": "MAC-Bench: Benchmarking Multi-Agent Collaboration via Interconnected Tasks",
-          "url": "https://arxiv.org/abs/2611.01728",
-          "when": "2026-11-03",
-          "why": "New benchmark for evaluating multi-agent LLM systems on interdependent, coordination-heavy tasks rather than isolated task difficulty."
-        },
-        {
-          "kind": "paper",
-          "title": "Test-Time Scaling for Open-Ended Reasoning at Small Model Scale",
-          "url": "https://arxiv.org/abs/2611.02208",
-          "when": "2026-11-03",
-          "why": "Proposes a judge-free semantic cluster voting method for test-time scaling on open-ended (non-math) generation tasks at small model scale, extending eval methodology beyond verifiable domains."
-        },
-        {
-          "kind": "paper",
-          "title": "InteractionBench: Measuring Timing, Task Accuracy, Whisper and Volume, and Grounding in Real-Time Voice Systems",
-          "url": "https://arxiv.org/abs/2611.02430",
-          "when": "2026-11-03",
-          "why": "New benchmark and harness jointly measuring timing, task accuracy, paralinguistic control, and grounding in real-time voice systems using shared recorded audio across systems."
-        },
-        {
-          "kind": "paper",
-          "title": "SelfImprove-Bench: Evaluating Generalization in Self-Improving Agents",
-          "url": "https://arxiv.org/abs/2611.02797",
-          "when": "2026-11-03",
-          "why": "New benchmark targeting generalization of recursively self-improving agent pipelines, addressing a gap in reliable metrics for RSI capability claims."
-        },
-        {
-          "kind": "paper",
-          "title": "Same Outputs, Different Scores: Auditing the Unchecked Graders of Multimodal LLM Benchmarks",
-          "url": "https://arxiv.org/abs/2611.03377",
-          "when": "2026-11-03",
-          "why": "Audits inconsistent, unexamined scoring/grading rules across eight multimodal LLM benchmarks, showing published scores can shift based on grader choice—directly relevant to eval methodology validity."
-        },
-        {
-          "kind": "paper",
-          "title": "D&A: Decoupling Description and Assessment Enables VLMs as Zero-Shot Robotic Reward Models",
-          "url": "https://arxiv.org/abs/2611.03622",
-          "when": "2026-11-03",
-          "why": "Proposes a zero-shot VLM-as-reward-model method that decouples description from assessment to avoid confirmation bias/hallucinated success, relevant to reward model design and hacking in RL settings."
-        },
-        {
-          "kind": "paper",
-          "title": "A Survey on Agentic Security: Applications, Threats and Defenses",
-          "url": "https://arxiv.org/abs/2510.06445",
-          "when": "2026-11-03",
-          "why": "A large taxonomy (274 papers) of agentic security covering red/blue-teaming and offensive/defensive eval frameworks for agentic LLM systems."
-        },
-        {
-          "kind": "paper",
-          "title": "Beyond Single-shot Writing: Deep Research Agents are Unreliable at Multi-turn Report Revision",
-          "url": "https://arxiv.org/abs/2601.13217",
-          "when": "2026-11-03",
-          "why": "Introduces Mr Dre, a new benchmark testing whether Deep Research Agents can reliably revise reports from user feedback across multiple turns, exposing a gap in current single-shot eval paradigms."
-        },
-        {
-          "kind": "paper",
-          "title": "Reinforcement World Model Learning for LLM-based Agents",
-          "url": "https://arxiv.org/abs/2602.05842",
-          "when": "2026-11-03",
-          "why": "Proposes a self-supervised method for learning action-conditioned world models to improve LLM agents' planning and adaptation, relevant to agentic RL training methods."
-        },
-        {
-          "kind": "paper",
-          "title": "Activation-Based Active Learning for In-Context Learning: Challenges and Insights",
-          "url": "https://arxiv.org/abs/2606.05134",
-          "when": "2026-11-03",
-          "why": "Tests whether transformer MLP activations can improve in-context example selection for active learning, a mechanistic-interpretability-adjacent method with potential practical adoption."
-        },
-        {
-          "kind": "paper",
-          "title": "SpeechEQ: Benchmarking Emotional Intelligence Quotient in Socially Aware Voice Conversational Models",
-          "url": "https://arxiv.org/abs/2606.25990",
-          "when": "2026-11-03",
-          "why": "Introduces a new benchmark for evaluating emotional intelligence and paralinguistic reasoning in voice conversational models, relevant to human-AI interaction evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "PredActBench: Benchmarking Tool-Augmented Dialogue under Controlled Tool Noise",
-          "url": "https://arxiv.org/abs/2608.02372",
-          "when": "2026-11-03",
-          "why": "Introduces PredActBench, a benchmark testing tool-calling agents against predictive tools with controlled noise/error rates, addressing the unrealistic assumption of perfect tool reliability in agent evals."
-        },
-        {
-          "kind": "paper",
-          "title": "SWE-Opt: A Benchmark for Evaluating LLMs on Performance-Oriented Repository-Level Optimization",
-          "url": "https://arxiv.org/abs/2606.25530",
-          "when": "2026-11-03",
-          "why": "SWE-Opt is a new repository-level benchmark evaluating LLMs on real-world performance optimization trade-offs rather than isolated functions, a reusable harness for code-eval researchers."
         }
       ]
     }
