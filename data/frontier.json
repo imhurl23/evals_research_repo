@@ -1,6 +1,187 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "runs": [
+    {
+      "date": "2026-12-01",
+      "down": [],
+      "items": [
+        {
+          "kind": "paper",
+          "title": "Latent Safety Probes: Harmful-Input Detection Does Not Validate Behavioural Safety",
+          "url": "https://arxiv.org/abs/2611.38465",
+          "when": "2026-12-01",
+          "why": "Proposes a validation contract showing latent safety probes often fail to predict actual model behavior, directly relevant to mechanistic interpretability and safety evaluation methodology."
+        },
+        {
+          "kind": "paper",
+          "title": "FOLBench: A Logic-Grounded Evaluation Suite for Evaluating Open-Ended Responses using Graph-Based Semantic Metrics on First-Order Logic form of Natural Language",
+          "url": "https://arxiv.org/abs/2611.38479",
+          "when": "2026-12-01",
+          "why": "Introduces a logic-grounded, graph-based metric for scoring open-ended LLM responses as an alternative to BLEU/ROUGE/LLM-judge, a candidate eval method for adoption."
+        },
+        {
+          "kind": "paper",
+          "title": "Rethinking Task Success for Embodied LLM Agents",
+          "url": "https://arxiv.org/abs/2611.38531",
+          "when": "2026-12-01",
+          "why": "Shows ALFWorld's high success rates can be achieved via a near-observation-free scripted policy, exposing benchmark shortcut/reward-hacking vulnerabilities in embodied agent evaluation."
+        },
+        {
+          "kind": "paper",
+          "title": "Multi-Head ProbeRM: Rubric-Guided Reward Modeling from Frozen Model Representations",
+          "url": "https://arxiv.org/abs/2611.38668",
+          "when": "2026-12-01",
+          "why": "Proposes a multi-head probing approach for rubric-grounded reward models from frozen representations, relevant to reward modeling and interpretability in RLHF pipelines."
+        },
+        {
+          "kind": "paper",
+          "title": "How Well Do Pre-Generation Answer Error Probes Transfer? Controlled Evidence in Gemma-3",
+          "url": "https://arxiv.org/abs/2611.39575",
+          "when": "2026-12-01",
+          "why": "Tests whether linear probes on Gemma-3 hidden states can predict wrong answers before generation and how well this transfers across QA corpora, directly relevant to mechanistic interpretability probing methodology."
+        },
+        {
+          "kind": "paper",
+          "title": "Context2Agent Bench: Can an AI Agent Learn and Adapt to Changing Business Context?",
+          "url": "https://arxiv.org/abs/2611.40555",
+          "when": "2026-12-01",
+          "why": "A new agent benchmark testing whether agents can learn and adapt to evolving business context from unstructured documents, relevant to agentic eval harness design for human-AI interaction settings."
+        },
+        {
+          "kind": "paper",
+          "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+          "url": "https://arxiv.org/abs/2611.40844",
+          "when": "2026-12-01",
+          "why": "Introduces a benchmark of long-horizon real-user interaction traces for personal assistant agents, addressing a gap in realistic personalization evaluation data."
+        },
+        {
+          "kind": "paper",
+          "title": "Evaluating Customer Simulators: How Well Do They Mimic Humans?",
+          "url": "https://arxiv.org/abs/2611.41302",
+          "when": "2026-12-01",
+          "why": "Evaluates how well fine-tuned small LMs simulate real customer dialogue turns/conversations, offering metrics relevant to building human-interaction simulators for eval pipelines."
+        },
+        {
+          "kind": "paper",
+          "title": "LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics",
+          "url": "https://arxiv.org/abs/2611.41539",
+          "when": "2026-12-01",
+          "why": "Open-source interactive logit-lens tool for visualizing token-level prediction evolution across training checkpoints, a new mech-interp tool with potential traction."
+        },
+        {
+          "kind": "paper",
+          "title": "T-Lens: Explainable Tool-Call Withholding Beyond Uncertainty",
+          "url": "https://arxiv.org/abs/2611.41747",
+          "when": "2026-12-01",
+          "why": "Proposes an explainable method for LLMs to withhold tool calls beyond simple uncertainty thresholds, tested against the Berkeley Function-Calling Leaderboard, relevant to agent tool-use evaluation."
+        },
+        {
+          "kind": "paper",
+          "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+          "url": "https://arxiv.org/abs/2611.41883",
+          "when": "2026-12-01",
+          "why": "New agent benchmark (60 audited worlds, exact solver) testing whether LLM agents recognize when information-gathering actions irreversibly foreclose options, relevant to agentic safety/reward-hacking style evaluation."
+        },
+        {
+          "kind": "paper",
+          "title": "Abliterated, but Better? Paired Evaluations of Cybersecurity Agents",
+          "url": "https://arxiv.org/abs/2611.40063",
+          "when": "2026-12-01",
+          "why": "Paired evaluation of stock vs 'abliterated' DeepSeek/GLM checkpoints on CVE-Bench and CyberGym, quantifying whether refusal-reduction actually trades off against cybersecurity task performance."
+        },
+        {
+          "kind": "paper",
+          "title": "SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction",
+          "url": "https://arxiv.org/abs/2611.40353",
+          "when": "2026-12-01",
+          "why": "Introduces an execution-guided benchmark/training setup for code agents performing multi-step spreadsheet construction, a new agentic capability eval with verifiable execution grading."
+        },
+        {
+          "kind": "paper",
+          "title": "PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks",
+          "url": "https://arxiv.org/abs/2611.41383",
+          "when": "2026-12-01",
+          "why": "New phone-agent benchmark showing top models hit 98% on existing GUI benchmarks but only 10.5% on everyday multi-app tasks, exposing severe benchmark saturation/validity issues relevant to eval design."
+        },
+        {
+          "kind": "paper",
+          "title": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
+          "url": "https://arxiv.org/abs/2611.41691",
+          "when": "2026-12-01",
+          "why": "Presents a process-agnostic evaluation harness for tool-using LLM agents in manufacturing, characterizing orchestration reliability, failure modes, and cost against exact-match ground truth."
+        },
+        {
+          "kind": "paper",
+          "title": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+          "url": "https://arxiv.org/abs/2603.29846",
+          "when": "2026-12-01",
+          "why": "New benchmark (SNEAK) measuring strategic communication and information leakage in multi-agent LLM settings, relevant to reward hacking and deceptive/strategic behavior evaluation."
+        },
+        {
+          "kind": "paper",
+          "title": "PRISM: A Multi-Dimensional Benchmark for Evaluating LLM Peer Reviewers",
+          "url": "https://arxiv.org/abs/2605.26730",
+          "when": "2026-12-01",
+          "why": "PRISM introduces a multi-dimensional benchmark for LLM peer-reviewer agents that traces specific scientific-flaw detection rather than relying on LLM-judge similarity scores, a new eval methodology for a growing agent application."
+        },
+        {
+          "kind": "paper",
+          "title": "Disentangling Language Roles in Multilingual LLM Task Execution",
+          "url": "https://arxiv.org/abs/2605.27649",
+          "when": "2026-12-01",
+          "why": "Introduces MTM-Bench, a controlled multilingual benchmark that crosses instruction/source/response language roles, offering a new eval design researchers could adopt for multilingual LLM evaluation."
+        },
+        {
+          "kind": "paper",
+          "title": "Adaptive Margin RLHF via Preference over Preferences",
+          "url": "https://arxiv.org/abs/2509.22851",
+          "when": "2026-12-01",
+          "why": "Proposes preference-over-preferences adaptive margins for RLHF reward model training, directly relevant to reward modeling and reward hacking mitigation."
+        },
+        {
+          "kind": "paper",
+          "title": "CodeSpecBench: Benchmarking LLMs for Executable Behavioral Specification Generation",
+          "url": "https://arxiv.org/abs/2604.12268",
+          "when": "2026-12-01",
+          "why": "CodeSpecBench evaluates LLMs on generating executable pre/postcondition specifications, a new benchmark for assessing code understanding beyond surface generation."
+        },
+        {
+          "kind": "paper",
+          "title": "To Facilitate or Not to Facilitate: Human and LLM Facilitator Tendencies in Online Discussions",
+          "url": "https://arxiv.org/abs/2607.28643",
+          "when": "2026-12-01",
+          "why": "Studies when LLM vs human facilitators should intervene in online discussions, directly relevant to human-AI interaction research."
+        },
+        {
+          "kind": "paper",
+          "title": "Benchmarking LLM Judges for Mobile Agent Evaluation",
+          "url": "https://arxiv.org/abs/2608.11434",
+          "when": "2026-12-01",
+          "why": "MobileJudgeBench systematically tests LLM-as-judge reliability on mobile agent trajectories with human annotations, directly relevant to LLM judge/eval methodology."
+        },
+        {
+          "kind": "paper",
+          "title": "LLM Judges Can Encode More About Summary Quality Than Their Scores Report",
+          "url": "https://arxiv.org/abs/2611.38282",
+          "when": "2026-12-01",
+          "why": "Uses sparse autoencoders on Gemma 3 and Qwen 3.5 to show LLM judges internally encode summary-quality signals not reflected in their output scores, directly relevant to LLM-as-judge eval reliability and interpretability."
+        },
+        {
+          "kind": "paper",
+          "title": "Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads",
+          "url": "https://arxiv.org/abs/2611.38535",
+          "when": "2026-12-01",
+          "why": "Introduces 'transformer connectomics', adapting network neuroscience tools to characterize global attention-head organization before circuits are known, a new structural lens for mechanistic interpretability."
+        },
+        {
+          "kind": "paper",
+          "title": "SWE-Team-Bench: Benchmarking Coding-Agent Teams over Personal Workspaces",
+          "url": "https://arxiv.org/abs/2611.38759",
+          "when": "2026-12-01",
+          "why": "New 250-scenario benchmark recasting SWE-bench issues as multi-agent team tasks requiring review/approval coordination, extending agentic coding evaluation beyond single-patch scoring."
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "down": [],
@@ -2761,361 +2942,6 @@
           "url": "https://arxiv.org/abs/2606.05558",
           "when": "2026-11-06",
           "why": "Introduces an off-policy evaluation framework using a learned diffusion world model to estimate LLM agent performance from offline trajectories, a new eval methodology avoiding costly online rollouts."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-05",
-      "down": [],
-      "items": [
-        {
-          "kind": "model",
-          "title": "moonshotai/Kimi-K3.1-Pro",
-          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-          "when": "2026-11-02",
-          "why": "A new frontier multimodal model from Moonshot AI (Kimi-K3.1-Pro) with strong early adoption, relevant as a subject for evaluation and interpretability work."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Ripple-65B Preview: U.S. Open-Weight SOTA on Agentic Coding",
-          "url": "https://www.ricursive.com/ripple",
-          "when": "2026-11-04",
-          "why": "HN discussion of a new open-weight 65B model claimed as US SOTA on agentic coding, a genuine frontier-model release worth tracking."
-        },
-        {
-          "kind": "paper",
-          "title": "SRRM: A Retrieval-Reconstruction Benchmark for Evaluating Long-Context Memory in Small Language Models",
-          "url": "https://arxiv.org/abs/2611.05386",
-          "when": "2026-11-05",
-          "why": "Introduces a new retrieval-reconstruction benchmark targeting long-context memory preservation in small language models, distinct from standard retrieval-only tests."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Progress on provable inference for large language models",
-          "url": "https://www.anthropic.com/research/provable-inference",
-          "when": "2026-11-04",
-          "why": "HN discussion on provable/verifiable inference for LLMs, relevant to trust and interpretability of model outputs."
-        },
-        {
-          "kind": "paper",
-          "title": "Persona Perspectives: Adopting Viewpoints Reorganizes Representations in LLMs",
-          "url": "https://arxiv.org/abs/2611.06848",
-          "when": "2026-11-05",
-          "why": "Shows that persona-prompting reorganizes internal representations, directly challenging the stability assumptions behind linear probes and SAEs used in mechanistic interpretability."
-        },
-        {
-          "kind": "paper",
-          "title": "SlackBench: Benchmarking Agents on Collaborative Projects Grounded in Real Code Repositories",
-          "url": "https://arxiv.org/abs/2611.05512",
-          "when": "2026-11-05",
-          "why": "A new agent benchmark grounded in real code repos and multi-party Slack-style collaboration, addressing gaps in existing synthetic/isolated-task agent evals."
-        },
-        {
-          "kind": "paper",
-          "title": "AGORA: Reliability-Aware Aggregation of LLM Judges via Item-Response Theory",
-          "url": "https://arxiv.org/abs/2611.05556",
-          "when": "2026-11-05",
-          "why": "Proposes an item-response-theory-based method for reliability-weighted aggregation of LLM-as-judge pools under small human-labeled validation sets, a concrete improvement to judge-based eval pipelines."
-        },
-        {
-          "kind": "paper",
-          "title": "Sparse Reward Subsystem in Large Language Models",
-          "url": "https://arxiv.org/abs/2602.00986",
-          "when": "2026-11-05",
-          "why": "Finds reward-related information (correctness, confidence) is concentrated in a sparse subset of LLM neurons, a concrete mechanistic interpretability result relevant to reward modeling and hacking research."
-        },
-        {
-          "kind": "paper",
-          "title": "Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias",
-          "url": "https://arxiv.org/abs/2606.19544",
-          "when": "2026-11-05",
-          "why": "Largest systematic evaluation of 21 LLM-as-judge models across MT-Bench, JudgeBench, and RewardBench showing exact-match agreement overstates validity, directly actionable for anyone building LLM eval pipelines."
-        },
-        {
-          "kind": "paper",
-          "title": "Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory Agents",
-          "url": "https://arxiv.org/abs/2608.15008",
-          "when": "2026-11-05",
-          "why": "Introduces a 26-metric benchmark suite comparing memory substrates (storage mediums) for long-horizon LLM agents, a new eval harness relevant to agent evaluation design."
-        },
-        {
-          "kind": "paper",
-          "title": "From Outcome to Representation: Tracing Reasoning Mechanisms through Integrated Policy Gradient",
-          "url": "https://arxiv.org/abs/2602.02313",
-          "when": "2026-11-05",
-          "why": "Proposes an integrated policy gradient method to trace how internal neurons/components causally drive long-horizon reasoning outcomes, linking mechanistic interpretability with RL-trained reasoning behavior."
-        },
-        {
-          "kind": "paper",
-          "title": "LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments",
-          "url": "https://arxiv.org/abs/2605.10779",
-          "when": "2026-11-05",
-          "why": "Introduces a benchmark for 'behavioral jailbreaks' where adversaries induce LLM OS-agents to perform irreversible real-world actions, extending jailbreak evaluation beyond content safety to physical-layer agentic harm."
-        },
-        {
-          "kind": "paper",
-          "title": "Geometry-Adaptive Explainer for Faithful Dictionary-Based Interpretability under Distribution Shift",
-          "url": "https://arxiv.org/abs/2605.21849",
-          "when": "2026-11-05",
-          "why": "Mechanistic interpretability paper showing that distribution shift rotates the subspace models use, breaking faithfulness of SAE/transcoder dictionary explanations, with a proposed geometry-adaptive fix."
-        },
-        {
-          "kind": "paper",
-          "title": "Trustworthy RAG: An Evaluation Agent for Detecting Misinformation and Knowledge Poisoning in Generative AI Systems",
-          "url": "https://arxiv.org/abs/2608.21095",
-          "when": "2026-11-05",
-          "why": "Proposes an evaluation agent for detecting knowledge poisoning and misinformation in RAG pipelines, a concrete new eval method for a security-reliability gap in retrieval-augmented systems."
-        },
-        {
-          "kind": "paper",
-          "title": "Agents, Think Only When it Helps",
-          "url": "https://arxiv.org/abs/2611.05709",
-          "when": "2026-11-05",
-          "why": "Ablates thought vs. action supervision in agent distillation on standard agent benchmarks, giving evidence on when chain-of-thought supervision actually matters for agentic performance—relevant to RL/distillation eval design."
-        },
-        {
-          "kind": "paper",
-          "title": "PersonaCodeBench: Evaluating Coding Agents in Persona-driven Human-Interactive Sessions",
-          "url": "https://arxiv.org/abs/2611.05739",
-          "when": "2026-11-05",
-          "why": "New benchmark turning user personas into verifiable obligations for multi-turn coding agent sessions, directly testing human-AI interaction and personalization in coding agents."
-        },
-        {
-          "kind": "paper",
-          "title": "A Systematic Benchmark for Evaluating Multimodal Personalized Reasoning of Vision-Language Models",
-          "url": "https://arxiv.org/abs/2611.06259",
-          "when": "2026-11-05",
-          "why": "Introduces MPRBench, a new benchmark for evaluating multimodal personalized reasoning in vision-language models, a fresh eval harness relevant to MLLM evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "FrontierPhysics: Evaluating Agents for End-to-End Physics Research",
-          "url": "https://arxiv.org/abs/2611.06910",
-          "when": "2026-11-05",
-          "why": "FrontierPhysics is a new end-to-end benchmark with 56 real research tasks from physicists to test agents on open-ended research quality, not just fixed Q&A, relevant to frontier agent evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "Objective-Conditioned Active Preference Learning for Multi-Objective Alignment",
-          "url": "https://arxiv.org/abs/2611.05506",
-          "when": "2026-11-05",
-          "why": "Proposes an active preference learning method that reduces annotation cost for multi-objective RLHF alignment, relevant to reward modeling and alignment research this researcher tracks."
-        },
-        {
-          "kind": "paper",
-          "title": "PEARL: Prediction Error-Adaptive Regularized Learning for Selective Forgetting under Partial Preference Drift",
-          "url": "https://arxiv.org/abs/2611.05842",
-          "when": "2026-11-05",
-          "why": "Proposes PEARL, a selective-forgetting bandit/regularization method for reward models under partial preference drift, directly relevant to RLHF reward model miscalibration research."
-        },
-        {
-          "kind": "paper",
-          "title": "Rubric Curriculum RL: Exploiting the Generation-Verification Gap in Non-Verifiable Domains",
-          "url": "https://arxiv.org/abs/2611.06244",
-          "when": "2026-11-05",
-          "why": "Introduces Rubric Curriculum RL, a method exploiting the generation-verification gap to extend RLVR-style training to non-verifiable domains while mitigating reward hacking, directly relevant to RL/reward hacking research."
-        },
-        {
-          "kind": "paper",
-          "title": "EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL",
-          "url": "https://arxiv.org/abs/2611.06518",
-          "when": "2026-11-05",
-          "why": "Presents a self-evolving reward calibration scheme to curb reward hacking in GRPO-based RL training for emotional video generation, relevant to reward hacking mitigation techniques even outside text domain."
-        },
-        {
-          "kind": "paper",
-          "title": "Trick-or-Treat: Adversarial Evaluation of Multimodal Medical Reasoning with Synthetic Images",
-          "url": "https://arxiv.org/abs/2611.06631",
-          "when": "2026-11-05",
-          "why": "Introduces an adversarial synthetic-image medical VQA benchmark specifically designed to expose multimodal hallucination in frontier models."
-        },
-        {
-          "kind": "paper",
-          "title": "Certified Circuits: Stability Guarantees for Mechanistic Circuits",
-          "url": "https://arxiv.org/abs/2602.22968",
-          "when": "2026-11-05",
-          "why": "Proposes formal stability guarantees for mechanistic circuits, addressing the known brittleness/out-of-distribution fragility of circuit discovery methods."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-04",
-      "down": [],
-      "items": [
-        {
-          "kind": "chatter",
-          "title": "HN: The 'Astra can read and write weights to improve Qwen' post is misleading",
-          "url": "https://honnibal.dev/blog/astra-read-write-misleading",
-          "when": "2026-11-03",
-          "why": "HN debunking of viral claims that an 'Astra' system can read/write Qwen's weights to self-improve, relevant to assessing hype around self-modifying/RSI claims and interpretability of weight-editing methods."
-        },
-        {
-          "kind": "paper",
-          "title": "SLATE: A Large-Scale Benchmark for Long-Horizon API Selection in E-commerce Tool Use",
-          "url": "https://arxiv.org/abs/2611.03982",
-          "when": "2026-11-04",
-          "why": "New large-scale benchmark for agentic long-horizon API selection over thousands of tools in e-commerce workflows, useful for evaluating tool-use agents."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Open models can do 90 percent of agentic work at a twentieth of the cost",
-          "url": "https://www.theregister.com/ai-and-ml/2026/11/03/open-models-can-do-90-percent-of-agentic-work-at-a-twentieth-of-the-cost-of-a-frontier-llm-gartner/5307132",
-          "when": "2026-11-03",
-          "why": "HN discussion of a claim/benchmark that open-weight models match closed frontier models on ~90% of agentic tasks at much lower cost, relevant to agentic eval comparisons."
-        },
-        {
-          "kind": "paper",
-          "title": "TraceRouter++: Causal Semantic Routing Realignment via Optimal Transport",
-          "url": "https://arxiv.org/abs/2611.04878",
-          "when": "2026-11-04",
-          "why": "Proposes optimal-transport-based causal routing to target distributed cross-layer harmful circuits rather than single neurons, advancing mechanistic interpretability-based jailbreak defenses."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Mass attempted replication of old findings of LLMs with new models",
-          "url": "https://zou-group.github.io/llm-claims-shelf-life/",
-          "when": "2026-11-03",
-          "why": "HN thread on a large-scale effort to replicate prior LLM research findings using current models, directly relevant to eval methodology and reproducibility concerns."
-        },
-        {
-          "kind": "paper",
-          "title": "MDSKILL: Learning to Internalize Skill Memory through Multi-View Distillation for Efficient Dynamic Agent Self-Evolution",
-          "url": "https://arxiv.org/abs/2611.05313",
-          "when": "2026-11-04",
-          "why": "Proposes a distillation method to internalize noisy skill memories into policy weights for self-evolving RL agents, relevant to agent training and reward-shaping research."
-        },
-        {
-          "kind": "paper",
-          "title": "WMIP: A Working-Memory-Inspired Programmable Probe of Cumulative State Tracking in Large Language Models",
-          "url": "https://arxiv.org/abs/2603.27343",
-          "when": "2026-11-04",
-          "why": "Introduces a programmable probe benchmark for testing LLMs' cumulative state-tracking (working-memory-like) capacity with verifiable program-computed answers."
-        },
-        {
-          "kind": "paper",
-          "title": "Mixture of Wide Experts: Sparse Routing for Interpretable Native Coordinates",
-          "url": "https://arxiv.org/abs/2611.03655",
-          "when": "2026-11-04",
-          "why": "Proposes Mixture of Wide Experts, a sparse routing architecture designed to make model internals naturally interpretable as an alternative to post-hoc SAEs, directly relevant to mechanistic interpretability research."
-        },
-        {
-          "kind": "paper",
-          "title": "Neologism Inoculation Prompting",
-          "url": "https://arxiv.org/abs/2611.04260",
-          "when": "2026-11-04",
-          "why": "Extends inoculation prompting against reward hacking by using learned neologisms instead of plain-English prompts, making the inoculation harder for users to reverse-elicit, directly relevant to reward hacking mitigation research."
-        },
-        {
-          "kind": "paper",
-          "title": "Structured Prompts Improve Evaluation of Language Models",
-          "url": "https://arxiv.org/abs/2511.20836",
-          "when": "2026-11-04",
-          "why": "Shows that static single-prompt benchmarking (as in HELM) understates true model variance and proposes structured prompt variation as a more reliable eval methodology, directly actionable for benchmark design."
-        },
-        {
-          "kind": "paper",
-          "title": "Interpretable Early Termination of Web Navigation Agents via Closed Sequential Pattern Mining",
-          "url": "https://arxiv.org/abs/2611.04142",
-          "when": "2026-11-04",
-          "why": "Introduces an interpretable method (closed sequential pattern mining) for deciding when to terminate failing web agent trajectories, relevant to agent evaluation and human oversight of agent failures."
-        },
-        {
-          "kind": "paper",
-          "title": "DualWorldBench: Can Agents Plan Deliveries across Symbolic and Grounded Worlds?",
-          "url": "https://arxiv.org/abs/2611.04228",
-          "when": "2026-11-04",
-          "why": "New agent benchmark testing multi-goal planning across symbolic and grounded (multimodal) environments under combinatorial constraints, relevant as a new eval harness for agentic LLMs."
-        },
-        {
-          "kind": "paper",
-          "title": "Reliability Stress Testing of RAG Retrieval under Query-Relevant Corpus Poisoning",
-          "url": "https://arxiv.org/abs/2611.04264",
-          "when": "2026-11-04",
-          "why": "A systematic stress-testing methodology quantifying how query-targeted poisoned documents breach RAG retrieval admission, offering a reusable reliability eval protocol for retrieval-augmented systems."
-        },
-        {
-          "kind": "paper",
-          "title": "Silent Instrument Errors Reorder Agent Leaderboards",
-          "url": "https://arxiv.org/abs/2611.04399",
-          "when": "2026-11-04",
-          "why": "Shows how silent grading/instrumentation bugs in agent benchmarks cause episodes to go unscored and reorder leaderboards, a direct methodological warning for agent eval harness design."
-        },
-        {
-          "kind": "paper",
-          "title": "TorchUMM: A Unified Multimodal Model Codebase for Evaluation, Analysis, and Post-training",
-          "url": "https://arxiv.org/abs/2604.10784",
-          "when": "2026-11-04",
-          "why": "Releases a unified codebase for evaluating, analyzing, and post-training multimodal models, a reusable eval/tooling infrastructure release."
-        },
-        {
-          "kind": "paper",
-          "title": "A Financial Brain Scan of the LLM",
-          "url": "https://arxiv.org/abs/2508.21285",
-          "when": "2026-11-04",
-          "why": "Uses sparse autoencoders to show that prompt-based preference steering activates many unintended concepts while SAE steering is cleaner, directly relevant to mech interp and reliable behavioral control of LLMs."
-        },
-        {
-          "kind": "paper",
-          "title": "Same Words, Different Judgments: How Preferences Vary Across Modalities",
-          "url": "https://arxiv.org/abs/2602.22710",
-          "when": "2026-11-04",
-          "why": "First controlled cross-modal (text vs audio) study showing human and synthetic preference annotations diverge, exposing a validity gap in PbRL evaluation protocols used for RLHF."
-        },
-        {
-          "kind": "paper",
-          "title": "Neglected Free Lunch from Post-training: Progress Advantage for LLM Agents",
-          "url": "https://arxiv.org/abs/2606.26080",
-          "when": "2026-11-04",
-          "why": "Shows RL post-training implicitly yields step-level progress reward signals for long-horizon LLM agents, offering a practical alternative to costly process reward model construction relevant to agent RL design."
-        },
-        {
-          "kind": "paper",
-          "title": "Dr. No: Feature Steering for Abstention in Vision-Language Models",
-          "url": "https://arxiv.org/abs/2611.03862",
-          "when": "2026-11-04",
-          "why": "Identifies and steers internal features governing abstention behavior in vision-language models, a mech-interp approach to a known reliability/overconfidence failure mode."
-        },
-        {
-          "kind": "paper",
-          "title": "Follow the Features: SAE Feature-Guided Data-Efficient Instruction-Tuning of Large Language Models",
-          "url": "https://arxiv.org/abs/2611.04085",
-          "when": "2026-11-04",
-          "why": "Introduces an SAE-feature-based method for selecting compact, effective instruction-tuning subsets, linking mech interp features to practical data curation for post-training."
-        },
-        {
-          "kind": "paper",
-          "title": "Auditing Multi-Proxy Explanations of Web User Preferences: Identification Boundaries and Abstention",
-          "url": "https://arxiv.org/abs/2611.04997",
-          "when": "2026-11-04",
-          "why": "Develops an identification/abstention framework for auditing LLM-generated and behavioral proxies of user preference, relevant to reward-model validity and human-AI interaction measurement."
-        },
-        {
-          "kind": "paper",
-          "title": "Unifying and Beyond the Theory of Pervasive Capability Degradation in LLM Post-training SFT from Feature Interference",
-          "url": "https://arxiv.org/abs/2611.05003",
-          "when": "2026-11-04",
-          "why": "Proposes a mechanistic (feature interference) account of why SFT degrades general capabilities, relevant to anyone studying post-training eval regressions."
-        },
-        {
-          "kind": "paper",
-          "title": "Toward Identifiable Sparse Autoencoders",
-          "url": "https://arxiv.org/abs/2605.31245",
-          "when": "2026-11-04",
-          "why": "Theoretical and empirical analysis showing SAE dictionaries are unstable across training runs, directly bearing on reliability of mech-interp SAE results."
-        },
-        {
-          "kind": "paper",
-          "title": "From Perturbation Sensitivity to Sparse Autoencoder Feature Interpretation: An EEG Foundation-Model Case Study",
-          "url": "https://arxiv.org/abs/2609.34091",
-          "when": "2026-11-04",
-          "why": "Identifies a confound in perturbation-based SAE feature interpretation methodology, an evaluation-methods contribution usable beyond its EEG case study for LLM mech-interp."
-        },
-        {
-          "kind": "paper",
-          "title": "CVE-Conditioned Exploit Generation with LLMs: A Data-Centric Study of Benchmarking and Fine-Tuning",
-          "url": "https://arxiv.org/abs/2606.15123",
-          "when": "2026-11-04",
-          "why": "Introduces a benchmark and LLM-as-judge evaluation framework for CVE-conditioned exploit generation, a new eval harness relevant to LLM security capability assessment."
         }
       ]
     }
