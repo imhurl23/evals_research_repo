@@ -19,6 +19,10 @@
     "kept": true,
     "seen": "2026-11-30"
   },
+  "arxiv:2409.18142": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
   "arxiv:2410.22046": {
     "kept": false,
     "seen": "2026-10-02"
@@ -98,6 +102,10 @@
   "arxiv:2505.00020": {
     "kept": true,
     "seen": "2026-11-02"
+  },
+  "arxiv:2505.02184": {
+    "kept": false,
+    "seen": "2026-12-02"
   },
   "arxiv:2505.03561": {
     "kept": false,
@@ -374,6 +382,10 @@
   "arxiv:2510.04852": {
     "kept": true,
     "seen": "2026-10-07"
+  },
+  "arxiv:2510.05962": {
+    "kept": true,
+    "seen": "2026-12-02"
   },
   "arxiv:2510.06445": {
     "kept": true,
@@ -743,6 +755,10 @@
     "kept": false,
     "seen": "2026-11-05"
   },
+  "arxiv:2601.21278": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
   "arxiv:2601.21666": {
     "kept": true,
     "seen": "2026-10-02"
@@ -826,6 +842,10 @@
   "arxiv:2602.07593": {
     "kept": true,
     "seen": "2026-11-23"
+  },
+  "arxiv:2602.08259": {
+    "kept": true,
+    "seen": "2026-12-02"
   },
   "arxiv:2602.08819": {
     "kept": true,
@@ -1111,6 +1131,10 @@
     "kept": true,
     "seen": "2026-11-04"
   },
+  "arxiv:2603.28204": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
   "arxiv:2603.28304": {
     "kept": true,
     "seen": "2026-10-16"
@@ -1174,6 +1198,10 @@
   "arxiv:2604.04720": {
     "kept": true,
     "seen": "2026-09-22"
+  },
+  "arxiv:2604.04723": {
+    "kept": true,
+    "seen": "2026-12-02"
   },
   "arxiv:2604.06098": {
     "kept": false,
@@ -1515,6 +1543,10 @@
     "kept": true,
     "seen": "2026-10-14"
   },
+  "arxiv:2605.08837": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
   "arxiv:2605.08885": {
     "kept": false,
     "seen": "2026-11-09"
@@ -1566,6 +1598,10 @@
   "arxiv:2605.10971": {
     "kept": true,
     "seen": "2026-10-08"
+  },
+  "arxiv:2605.11276": {
+    "kept": false,
+    "seen": "2026-12-02"
   },
   "arxiv:2605.11307": {
     "kept": true,
@@ -2123,6 +2159,10 @@
     "kept": false,
     "seen": "2026-11-30"
   },
+  "arxiv:2606.12160": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
   "arxiv:2606.12289": {
     "kept": false,
     "seen": "2026-11-06"
@@ -2455,6 +2495,10 @@
     "kept": true,
     "seen": "2026-10-07"
   },
+  "arxiv:2607.00267": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
   "arxiv:2607.00711": {
     "kept": true,
     "seen": "2026-10-05"
@@ -2727,6 +2771,10 @@
     "kept": false,
     "seen": "2026-12-01"
   },
+  "arxiv:2608.04240": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
   "arxiv:2608.04904": {
     "kept": true,
     "seen": "2026-10-14"
@@ -2834,6 +2882,10 @@
   "arxiv:2608.11755": {
     "kept": false,
     "seen": "2026-10-02"
+  },
+  "arxiv:2608.12334": {
+    "kept": true,
+    "seen": "2026-12-02"
   },
   "arxiv:2608.12365": {
     "kept": false,
@@ -2987,6 +3039,10 @@
     "kept": false,
     "seen": "2026-11-18"
   },
+  "arxiv:2608.27750": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
   "arxiv:2608.27754": {
     "kept": true,
     "seen": "2026-11-18"
@@ -3050,6 +3106,10 @@
   "arxiv:2608.30429": {
     "kept": true,
     "seen": "2026-11-20"
+  },
+  "arxiv:2608.30505": {
+    "kept": true,
+    "seen": "2026-12-02"
   },
   "arxiv:2608.30685": {
     "kept": true,
@@ -3154,6 +3214,10 @@
   "arxiv:2609.06993v1": {
     "kept": false,
     "seen": "2026-09-10"
+  },
+  "arxiv:2609.07061": {
+    "kept": true,
+    "seen": "2026-12-02"
   },
   "arxiv:2609.07290v1": {
     "kept": false,
@@ -11311,6 +11375,174 @@
     "kept": false,
     "seen": "2026-12-01"
   },
+  "arxiv:2612.00003": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.00112": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.00145": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.00242": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.00337": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.00480": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.00503": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.00548": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.00586": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.00693": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.00815": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.00949": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.00963": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01008": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01020": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01021": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01089": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01133": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01277": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01356": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01413": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01472": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01530": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01540": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01593": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01638": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01762": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01849": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01869": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01873": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01881": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01891": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.01942": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.02008": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.02014": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.02052": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.02061": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.02140": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.02167": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.02240": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.02337": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "arxiv:2612.02380": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
   "ghrel:UKGovernmentBEIS/inspect_ai:0.3.278": {
     "kept": true,
     "seen": "2026-10-10"
@@ -11371,6 +11603,14 @@
     "kept": false,
     "seen": "2026-11-25"
   },
+  "ghrel:UKGovernmentBEIS/inspect_ai:0.3.293": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "ghrel:UKGovernmentBEIS/inspect_ai:0.3.294": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
   "hf:CohereLabs/tiny-aya-base-32K": {
     "kept": false,
     "seen": "2026-09-10"
@@ -11390,6 +11630,10 @@
   "hf:allenai/ACE2.5-ERA5": {
     "kept": false,
     "seen": "2026-11-21"
+  },
+  "hf:allenai/DR-Tulu2-4B": {
+    "kept": true,
+    "seen": "2026-12-02"
   },
   "hf:allenai/LitAgent-Joint-SFT-9B-lg7eae-2n": {
     "kept": false,
@@ -13523,6 +13767,54 @@
     "kept": true,
     "seen": "2026-11-29"
   },
+  "hn:50708911": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "hn:50710011": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "hn:50710269": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "hn:50710315": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "hn:50712458": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "hn:50715415": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "hn:50716345": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "hn:50717029": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
+  "hn:50718402": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "hn:50718410": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "hn:50718441": {
+    "kept": true,
+    "seen": "2026-12-02"
+  },
+  "hn:50721160": {
+    "kept": false,
+    "seen": "2026-12-02"
+  },
   "pypi:deepeval:4.2.3": {
     "kept": false,
     "seen": "2026-09-14"
@@ -13570,6 +13862,10 @@
   "pypi:deepeval:4.3.6": {
     "kept": false,
     "seen": "2026-11-26"
+  },
+  "pypi:deepeval:4.3.7": {
+    "kept": false,
+    "seen": "2026-12-02"
   },
   "pypi:inspect-ai:0.3.264": {
     "kept": true,
@@ -13666,6 +13962,10 @@
   "pypi:inspect-ai:0.3.292": {
     "kept": true,
     "seen": "2026-11-25"
+  },
+  "pypi:inspect-ai:0.3.294": {
+    "kept": false,
+    "seen": "2026-12-02"
   },
   "pypi:promptfoo:0.2.0": {
     "kept": false,
