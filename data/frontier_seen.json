@@ -987,6 +987,10 @@
     "kept": false,
     "seen": "2026-09-17"
   },
+  "arxiv:2603.05275": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
   "arxiv:2603.06607": {
     "kept": false,
     "seen": "2026-11-30"
@@ -1327,6 +1331,10 @@
     "kept": false,
     "seen": "2026-10-28"
   },
+  "arxiv:2604.23844": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
   "arxiv:2604.24302": {
     "kept": true,
     "seen": "2026-11-24"
@@ -1578,6 +1586,10 @@
   "arxiv:2605.09887": {
     "kept": true,
     "seen": "2026-11-24"
+  },
+  "arxiv:2605.10236": {
+    "kept": true,
+    "seen": "2026-12-03"
   },
   "arxiv:2605.10516": {
     "kept": true,
@@ -2091,6 +2103,10 @@
     "kept": false,
     "seen": "2026-10-07"
   },
+  "arxiv:2606.07810": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
   "arxiv:2606.08168": {
     "kept": false,
     "seen": "2026-10-22"
@@ -2551,6 +2567,10 @@
     "kept": false,
     "seen": "2026-11-16"
   },
+  "arxiv:2607.04729": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
   "arxiv:2607.04845": {
     "kept": false,
     "seen": "2026-09-16"
@@ -2866,6 +2886,10 @@
   "arxiv:2608.11434": {
     "kept": true,
     "seen": "2026-12-01"
+  },
+  "arxiv:2608.11444": {
+    "kept": false,
+    "seen": "2026-12-03"
   },
   "arxiv:2608.11469": {
     "kept": true,
@@ -3206,6 +3230,10 @@
   "arxiv:2609.06976v1": {
     "kept": false,
     "seen": "2026-09-10"
+  },
+  "arxiv:2609.06991": {
+    "kept": false,
+    "seen": "2026-12-03"
   },
   "arxiv:2609.06993": {
     "kept": false,
@@ -9559,6 +9587,10 @@
     "kept": false,
     "seen": "2026-11-13"
   },
+  "arxiv:2611.15041": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
   "arxiv:2611.15241": {
     "kept": false,
     "seen": "2026-11-13"
@@ -11123,6 +11155,10 @@
     "kept": false,
     "seen": "2026-11-30"
   },
+  "arxiv:2611.37610": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
   "arxiv:2611.37703": {
     "kept": true,
     "seen": "2026-11-30"
@@ -11543,6 +11579,142 @@
     "kept": true,
     "seen": "2026-12-02"
   },
+  "arxiv:2612.02480": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.02529": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.02628": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.02761": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.02832": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.02844": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.02850": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.02930": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.02996": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03043": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03088": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03171": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03188": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03195": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03202": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03258": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03290": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03329": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03355": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03381": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03556": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03557": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03587": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03623": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03696": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.03981": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.04021": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.04036": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.04051": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.04061": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.04091": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.04148": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.04178": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "arxiv:2612.04357": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
   "ghrel:UKGovernmentBEIS/inspect_ai:0.3.278": {
     "kept": true,
     "seen": "2026-10-10"
@@ -11647,6 +11819,22 @@
     "kept": false,
     "seen": "2026-11-06"
   },
+  "hf:allenai/molmoweb2_4B": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "hf:allenai/molmoweb2_9B": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "hf:allenai/molmoweb2_9B_stage1": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "hf:allenai/molmoweb2_9B_stage2": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
   "hf:deepseek-ai/DeepSeek-V4.1-Flash": {
     "kept": false,
     "seen": "2026-09-10"
@@ -11687,6 +11875,14 @@
     "kept": false,
     "seen": "2026-10-17"
   },
+  "hf:microsoft/vermeer-L-CA": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
+  "hf:microsoft/vermeer-L-esm6B-multiscale": {
+    "kept": false,
+    "seen": "2026-12-03"
+  },
   "hf:mistralai/LIDstral-Arabic": {
     "kept": false,
     "seen": "2026-10-10"
@@ -11718,6 +11914,10 @@
   "hf:nvidia/ARDY-SOMA-RP-30FPS-KimodoRep-Horizon60": {
     "kept": false,
     "seen": "2026-10-16"
+  },
+  "hf:nvidia/Alpamayo2-Edge-Robotics": {
+    "kept": false,
+    "seen": "2026-12-03"
   },
   "hf:nvidia/Cosmos3-H-Dreams": {
     "kept": false,
@@ -11826,6 +12026,10 @@
   "hf:nvidia/agile_one_s_walk_n2_1680": {
     "kept": false,
     "seen": "2026-10-09"
+  },
+  "hf:nvidia/asenavln-4b": {
+    "kept": false,
+    "seen": "2026-12-03"
   },
   "hf:nvidia/c-foundationstereo-s": {
     "kept": false,
@@ -13815,6 +14019,18 @@
     "kept": false,
     "seen": "2026-12-02"
   },
+  "hn:50731233": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "hn:50732125": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
+  "hn:50735572": {
+    "kept": true,
+    "seen": "2026-12-03"
+  },
   "pypi:deepeval:4.2.3": {
     "kept": false,
     "seen": "2026-09-14"
@@ -14182,6 +14398,10 @@
   "repo:windows-GPU-UNLOCK/Windows-GPU-UNLOCK": {
     "kept": false,
     "seen": "2026-11-12"
+  },
+  "repo:woniuniuniu/dsh-media-desk": {
+    "kept": false,
+    "seen": "2026-12-03"
   },
   "repo:wuyoscar/AISafetyHot": {
     "kept": false,
