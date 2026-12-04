@@ -1271,6 +1271,10 @@
     "kept": false,
     "seen": "2026-12-01"
   },
+  "arxiv:2604.13658": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
   "arxiv:2604.16723": {
     "kept": true,
     "seen": "2026-11-17"
@@ -1486,6 +1490,10 @@
   "arxiv:2605.07075": {
     "kept": true,
     "seen": "2026-11-24"
+  },
+  "arxiv:2605.07105": {
+    "kept": true,
+    "seen": "2026-12-04"
   },
   "arxiv:2605.07147": {
     "kept": false,
@@ -1919,6 +1927,10 @@
     "kept": true,
     "seen": "2026-11-10"
   },
+  "arxiv:2605.28806": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
   "arxiv:2605.29397": {
     "kept": true,
     "seen": "2026-11-30"
@@ -2206,6 +2218,10 @@
   "arxiv:2606.13221": {
     "kept": true,
     "seen": "2026-10-26"
+  },
+  "arxiv:2606.13598": {
+    "kept": true,
+    "seen": "2026-12-04"
   },
   "arxiv:2606.14302": {
     "kept": true,
@@ -2563,6 +2579,10 @@
     "kept": true,
     "seen": "2026-10-07"
   },
+  "arxiv:2607.04590": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
   "arxiv:2607.04688": {
     "kept": false,
     "seen": "2026-11-16"
@@ -2735,6 +2755,10 @@
     "kept": true,
     "seen": "2026-10-28"
   },
+  "arxiv:2608.01014": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
   "arxiv:2608.01149": {
     "kept": true,
     "seen": "2026-11-24"
@@ -2782,6 +2806,10 @@
   "arxiv:2608.03464": {
     "kept": false,
     "seen": "2026-09-15"
+  },
+  "arxiv:2608.03507": {
+    "kept": false,
+    "seen": "2026-12-04"
   },
   "arxiv:2608.03874": {
     "kept": true,
@@ -2834,6 +2862,10 @@
   "arxiv:2608.07540": {
     "kept": true,
     "seen": "2026-09-14"
+  },
+  "arxiv:2608.07621": {
+    "kept": false,
+    "seen": "2026-12-04"
   },
   "arxiv:2608.08077": {
     "kept": false,
@@ -11043,6 +11075,10 @@
     "kept": false,
     "seen": "2026-11-30"
   },
+  "arxiv:2611.35966": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
   "arxiv:2611.36134": {
     "kept": true,
     "seen": "2026-11-30"
@@ -11715,6 +11751,158 @@
     "kept": true,
     "seen": "2026-12-03"
   },
+  "arxiv:2612.04367": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.04464": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.04546": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.04581": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.04671": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.04682": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.04743": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.04816": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.04818": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.04853": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.04874": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.04951": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05041": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05068": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05074": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05082": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05127": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05184": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05185": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05197": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05253": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05271": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05279": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05286": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05419": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05459": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05535": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05633": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05680": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.05701": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.06063": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.06064": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.06078": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.06134": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.06139": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.06161": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.06184": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "arxiv:2612.06227": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
   "ghrel:UKGovernmentBEIS/inspect_ai:0.3.278": {
     "kept": true,
     "seen": "2026-10-10"
@@ -11799,6 +11987,14 @@
     "kept": false,
     "seen": "2026-10-10"
   },
+  "hf:Qwen/Qwen4-35B-A3B": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "hf:Qwen/Qwen4-35B-A3B-FP8": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
   "hf:allenai/ACE2.5-ERA5": {
     "kept": false,
     "seen": "2026-11-21"
@@ -11814,6 +12010,10 @@
   "hf:allenai/Molmo2-4B-tb": {
     "kept": false,
     "seen": "2026-11-06"
+  },
+  "hf:allenai/Molmo3-8B": {
+    "kept": true,
+    "seen": "2026-12-04"
   },
   "hf:allenai/maniflow-tb": {
     "kept": false,
@@ -11847,6 +12047,14 @@
     "kept": false,
     "seen": "2026-10-05"
   },
+  "hf:google/medgemma-2-26B-A4B-it": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "hf:google/medgemma-2-E4B-it": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
   "hf:microsoft/Aion-1.0-Instruct-2.3B": {
     "kept": false,
     "seen": "2026-11-19"
@@ -11862,6 +12070,22 @@
   "hf:microsoft/Mage-VL-Cowork": {
     "kept": true,
     "seen": "2026-10-31"
+  },
+  "hf:microsoft/Sico-GUI-0.8B": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "hf:microsoft/Sico-GUI-2B": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "hf:microsoft/Sico-GUI-4B": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "hf:microsoft/Sico-GUI-9B": {
+    "kept": true,
+    "seen": "2026-12-04"
   },
   "hf:microsoft/UserRepGen-4B": {
     "kept": true,
@@ -14030,6 +14254,50 @@
   "hn:50735572": {
     "kept": true,
     "seen": "2026-12-03"
+  },
+  "hn:50743541": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "hn:50745210": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "hn:50745806": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "hn:50746648": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "hn:50747624": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "hn:50748168": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "hn:50751970": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "hn:50754549": {
+    "kept": false,
+    "seen": "2026-12-04"
+  },
+  "hn:50755448": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "hn:50755775": {
+    "kept": true,
+    "seen": "2026-12-04"
+  },
+  "hn:50756365": {
+    "kept": false,
+    "seen": "2026-12-04"
   },
   "pypi:deepeval:4.2.3": {
     "kept": false,
