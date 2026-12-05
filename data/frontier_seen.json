@@ -11971,6 +11971,10 @@
     "kept": true,
     "seen": "2026-12-02"
   },
+  "ghrel:UKGovernmentBEIS/inspect_ai:0.3.295": {
+    "kept": true,
+    "seen": "2026-12-05"
+  },
   "hf:CohereLabs/tiny-aya-base-32K": {
     "kept": false,
     "seen": "2026-09-10"
@@ -12034,6 +12038,10 @@
   "hf:allenai/molmoweb2_9B_stage2": {
     "kept": false,
     "seen": "2026-12-03"
+  },
+  "hf:allenai/vernier": {
+    "kept": false,
+    "seen": "2026-12-05"
   },
   "hf:deepseek-ai/DeepSeek-V4.1-Flash": {
     "kept": false,
@@ -12270,6 +12278,10 @@
   "hf:nvidia/cosmos3-nano-libero10-sdg-export-S5_2_s43": {
     "kept": false,
     "seen": "2026-10-21"
+  },
+  "hf:nvidia/failure-gen-yam-bimanual-inference": {
+    "kept": false,
+    "seen": "2026-12-05"
   },
   "hf:nvidia/foundationpose": {
     "kept": false,
@@ -14287,6 +14299,10 @@
     "kept": false,
     "seen": "2026-12-04"
   },
+  "hn:50755200": {
+    "kept": false,
+    "seen": "2026-12-05"
+  },
   "hn:50755448": {
     "kept": true,
     "seen": "2026-12-04"
@@ -14298,6 +14314,50 @@
   "hn:50756365": {
     "kept": false,
     "seen": "2026-12-04"
+  },
+  "hn:50760716": {
+    "kept": false,
+    "seen": "2026-12-05"
+  },
+  "hn:50764475": {
+    "kept": true,
+    "seen": "2026-12-05"
+  },
+  "hn:50765708": {
+    "kept": false,
+    "seen": "2026-12-05"
+  },
+  "hn:50766072": {
+    "kept": false,
+    "seen": "2026-12-05"
+  },
+  "hn:50766453": {
+    "kept": true,
+    "seen": "2026-12-05"
+  },
+  "hn:50767519": {
+    "kept": false,
+    "seen": "2026-12-05"
+  },
+  "hn:50768834": {
+    "kept": false,
+    "seen": "2026-12-05"
+  },
+  "hn:50769052": {
+    "kept": true,
+    "seen": "2026-12-05"
+  },
+  "hn:50769076": {
+    "kept": false,
+    "seen": "2026-12-05"
+  },
+  "hn:50769329": {
+    "kept": false,
+    "seen": "2026-12-05"
+  },
+  "hn:50769342": {
+    "kept": false,
+    "seen": "2026-12-05"
   },
   "pypi:deepeval:4.2.3": {
     "kept": false,
@@ -14450,6 +14510,10 @@
   "pypi:inspect-ai:0.3.294": {
     "kept": false,
     "seen": "2026-12-02"
+  },
+  "pypi:inspect-ai:0.3.295": {
+    "kept": true,
+    "seen": "2026-12-05"
   },
   "pypi:promptfoo:0.2.0": {
     "kept": false,
@@ -14622,6 +14686,10 @@
   "repo:mdiri-ai/SoduWork": {
     "kept": false,
     "seen": "2026-11-18"
+  },
+  "repo:microsoft/FreeHand": {
+    "kept": true,
+    "seen": "2026-12-05"
   },
   "repo:mmparko/dsh-purge": {
     "kept": false,
