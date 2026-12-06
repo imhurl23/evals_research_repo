@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "runs": [
+    {
+      "date": "2026-12-06",
+      "down": [],
+      "items": [
+        {
+          "kind": "chatter",
+          "title": "HN: Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "when": "2026-12-06",
+          "why": "Describes a technique for aligning/rotating representation spaces so one LLM can reuse another's internal representations, directly relevant to mechanistic interpretability work on shared representations."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "url": "https://ghollbeck.github.io/claude-coke-blog/",
+          "when": "2026-12-06",
+          "why": "An informal red-team experiment testing whether AI agents will autonomously attempt illegal purchases, relevant to agentic safety/reward-hacking evaluation even if not a formal benchmark."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: I gave Claude a $100 drone and some instructions",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "when": "2026-12-05",
+          "why": "A real-world agentic capability demo giving Claude physical hardware and open-ended instructions, useful anecdotal evidence on agent behavior and human-AI interaction dynamics."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "url": "https://d20bench.com",
+          "when": "2026-12-05",
+          "why": "A new code-graded benchmark harness scoring LLMs as tabletop game masters, a concrete new eval method with public code that could be adopted for agentic/role-play evaluation."
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "down": [],
