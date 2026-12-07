@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "clusters": {
     "eval": {
       "name": "Evaluation methodology",
@@ -641,6 +641,19 @@
       "s2": "80fb369e91d2a785fc5b8112da76684b8d8646bf",
       "isNew": true,
       "added": "2026-11-30"
+    },
+    {
+      "id": "cheng2026",
+      "t": "LLMs as Oracles: How Users Turn To LLMs for Subjective Personal Questions",
+      "a": "Myra Cheng, Lujain Ibrahim, Grace Liu, Michelle S. Lam, Vishakh Padmakumar, Nick Madibekov, Di-Yi Yang, Dan Jurafsky",
+      "y": 2026,
+      "v": "preprint",
+      "c": "human",
+      "url": "https://arxiv.org/abs/2609.14849",
+      "n": "No summary generated this run.",
+      "s2": "a8056da2164e281406f4c2c45bdb5122c28b5793",
+      "isNew": true,
+      "added": "2026-12-07"
     }
   ],
   "edges": [
@@ -1012,6 +1025,16 @@
     {
       "source": "eldagla2026",
       "target": "safer2025",
+      "confidence": "v"
+    },
+    {
+      "source": "cheng2026",
+      "target": "bo2025",
+      "confidence": "v"
+    },
+    {
+      "source": "cheng2026",
+      "target": "bucinca2025",
       "confidence": "v"
     }
   ]

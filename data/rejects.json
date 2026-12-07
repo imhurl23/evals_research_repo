@@ -8363,5 +8363,520 @@
     "title": "Disclosure Bias in AI Reviewers",
     "why": "cites only kim2026b; no velocity signal",
     "seen": "2026-11-30"
+  },
+  "ebe55d894f942d411fb8acf6f259166894751deb": {
+    "title": "Artificial general intelligence architectures and evaluation methodologies: A comprehensive review and future research roadmap",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "b8a0b911d9b6d36f6ff08a36b76e47abcbe679ff": {
+    "title": "Towards sustainable and energy-efficient agentic AI via small language models: A comprehensive survey",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "88d7ce32663458c9790ac478e0c37cf2b9c1b489": {
+    "title": "Causal identification in retrieval-augmented generation: latent confounding, positivity failure and a policy-value estimand",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "9a208d39c61f581ec51a920c7e29456280048048": {
+    "title": "Laplacian Flows for Policy Learning",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "dd4845fd78fe466cd733fa035849770d5b6e46cf": {
+    "title": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "c0a70f1e303674ea43ed1ff9fb3bb214c2f449bb": {
+    "title": "HAFAR: Hallucination-Aware Filtering and Augmentation Refinement for LLM-Augmented Recommender Systems",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "4e9913d23078127a3303fd37da801d10acc610dc": {
+    "title": "UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "080a9a2d690f2a9acf26a7838270361cd23a9c47": {
+    "title": "From Foundations to Frontiers: A Comprehensive Survey of Safety Evaluation Benchmarks for Large Language Models",
+    "why": "attaches only through hub papers (lin2021, ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "b60b3532f6955aad7948c6fb0d6d3f19092f2040": {
+    "title": "HALO-GUARD: A Bayesian trust architecture for adaptive hallucination-risk estimation under partial heterogeneous evidence",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "aceed6cdffcf6550971c8a0da57a11471aae8100": {
+    "title": "CHAIR2: Learning Which of a Model's Answers to Trust from Designed Questions",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "e83313448bb50be393bfec24ff0d8453d864e4ba": {
+    "title": "Extending Difference-in-Means Activation Steering with Reference Points and Covariance Structure",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "93a00079695ec1a18571d2163b21e753c6d0fd1b": {
+    "title": "Not All Evidence Is Equal: Source-Sensitive Calibration in Large Language Models",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "ab8c5385373e4746576064fa816769ba4338f65b": {
+    "title": "DCAV: Dual-view concept activation vectors for toxicity mitigation in large language models",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "196be3a8b8223c28d9c67e8bd6a17292f0dcecd3": {
+    "title": "EviGate-MAD: Fuzzy Evidence-Gated State Control for Multiagent LLM Debate",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "caec1c6d1df5d9a3d11374bc9b13e6dc73bd2507": {
+    "title": "Contrastive decoding with information flow intervention for mitigating hallucinations in large language models",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "26af71d23797ad2befa155bb2e7c2cc8e760360d": {
+    "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "6145f888a5af80a0facb0aa973f53dc33bbe5f3c": {
+    "title": "PaSM: Parsimonious Certified Routing for Trustworthy Serving of Merged Language Models",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "a351bc77c54e92083d4ffe4b2bd459cb28bbf532": {
+    "title": "HajjGuard: An Authority-Constrained Evidence-Selection Architecture for Consequence-Aware Question Answering During Hajj",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "38ac703c30b55b1cc0b929afba1ca7bfccabfce4": {
+    "title": "Decomposing and Detecting Shared Error Across Models",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "501cfebb7a78583a515c28eb9e12a6f87a008b4c": {
+    "title": "GeoGroup: Scalable Geometry-Preserving Dictionary Sharing for LLM Compression",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "31f09f25b07c8eebd347a32a4ed57985d92efcd6": {
+    "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "c0ecdd161646cff042534d0c7af29400a25559bb": {
+    "title": "When Accuracy Is Not Enough: Evaluating Trustworthiness in High-Stakes Lease Interpretation",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "fb929fae953a36a6eaf43d9e4103bf634eeb3692": {
+    "title": "A Green Halo in AI Chatbots? An EPD-Benchmarked Audit of Embodied-Carbon Advice for Circular and Bio-Based Interior Building Materials",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "3fe027c03cd3c268b0ef98214037dacd78df42f1": {
+    "title": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
+    "why": "attaches only through hub papers (lin2021); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "ad2b7d4ecdc111ab54651def5faede7ea23a4da9": {
+    "title": "Domain Knowledge-Infused Prompting for Deep and Full-Sentence Information Extraction from Bridge Inspection Reports",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "2cd93e9d1e32d6f8fd4dc8814122501b6506ab44": {
+    "title": "Inferring gender from author names with local LLMs: A multi-model evaluation",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "333238216623fbefc8aa1558bb587915805f51ee": {
+    "title": "Toward social cognitive AI: A unified computational framework for multi-timescale social cognition and adaptive interpersonal dynamics",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "3683042fd52d0f3c7593414ec35f4ae924435ed6": {
+    "title": "Large Language Models and their awareness of mechanics and spatial geometry",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "e47e75bdc5cde46849e5775b23e452deff22e9e2": {
+    "title": "SimRA-LLM: Simulator-gated synthesis of remedial actions with verifier-guided refinement for power systems",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "6176b79bfddea9a3bbe6c2d987d165b4977bc0f1": {
+    "title": "OPEND: An open-domain evidence-driven fake news detection framework based on LLMs",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "567e6196ab45a204031806f794d298fd3158adf4": {
+    "title": "GenAlign: Visual knowledge graphs as interactive substrates for property-aligned generative design",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "fae07122b50c9c2dc52eba418693681c4f755e00": {
+    "title": "The Rise of Agent-Centric Consumer Technology: From Learning-Based Systems to Embodied Intelligence",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "9cdb04695cd24d1bc024837ddfea5600a5c614d7": {
+    "title": "Why AI safety requires hybrid systems: representational closure, hallucination, and accountability",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "9a0133432659dee19691d00cda45d5bce274fbc4": {
+    "title": "Moderating morality: A mixed‐effects analysis of how\n AI\n models operationalize legal values",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "dc3128ee7903b192f0595577db487f3ae8a03f43": {
+    "title": "ReferClearly - Enabling Referring Segmentation on Specialized Domains with Expressions from Reinforcement Learning Enhanced VLMs",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "b6b5fc024c8fe334658fc78552d7ae83edd19415": {
+    "title": "JailBreakGuard: defeating jailbreak attacks via dynamic prompt perturbation",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "2ca800f40fdbb7ab16734ad5c84489a650b91d76": {
+    "title": "How to Create a Benchmark: Benchmark Best Practices in the Agentic Era",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "af40e5e5189ca79d785952e85cce3eb45beb34c9": {
+    "title": "MedScope: Structured Clinical Optimization through Preference Estimation",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "c69b57cedec9ec7b39d6628ecd9d7240d466f57d": {
+    "title": "The State of RL4SE: A Task-Oriented Review of Research on Reinforcement Learning for Software Engineering",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "e6e291aa0ce4faf1e45e3a8ac81409c984aab035": {
+    "title": "Safety-Critical Parameters in LLMs and MLLMs: Identification, Characterization, and Intervention",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "b2b6a88d4318b9edadc2900a67cc2a204c57b25d": {
+    "title": "Technical Challenges and Regulatory Implications in Explainable AI for Ship Collision Avoidance: A Structured Critical Review",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "eb4baf5d48b423ced5d264b3e96e7cf3055ab3fb": {
+    "title": "On the use and limitations of large language models in historical scholarship",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "e12e71e3c30c65cc306cdd8afe12f7d7492dd3cc": {
+    "title": "When Does Preference Optimization Transfer to Reasoning? A Preference-Signal Ablation on Llama-3.2-3B-Instruct",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "32ec1b2350beacac22af2dcb7e67d42b180cc79c": {
+    "title": "AI agents in marketing",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "6aefa4880d7567f1b57be5ff554930b940214b89": {
+    "title": "RLEF: Reinforcement Learning from Ecosystem Feedback for LLM-Powered Industrial Retrieval",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "523d5612f3a05d2b8ddc88c47d20114a84cd4cc6": {
+    "title": "Target-Entropy Direct Preference Optimization",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "095400426c96a96f63631a26830211cc9f6a5ea1": {
+    "title": "Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "2df47bebabf287c886ac653e7a9605b6a53353d0": {
+    "title": "SP-ViSD: Student-Paced Visual Curriculum for Self-Distillation of Vision-Language Models",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "739d222ac9154fe06b560fbb8c54566f394bb4c7": {
+    "title": "Reward Optimization Favors Undetected Violations and Motivated Reasoning",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "02b2a6cf59f3acb94d0a84baa8e1e5dc37143815": {
+    "title": "Within-Epoch Augmentation Schedules as a Search Space",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "5b19295a8fd027390f38ecec9739783d6a679348": {
+    "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "5dffbe7988b23576f5460138fd1c9bf78a5d023c": {
+    "title": "Ideal Objects, Empirical Truths? Mathematical Truth following Artifical Intelligence",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "ba147eb02dca065d8391a12180c7febaa9239fea": {
+    "title": "DataSmith: Synthesizing Multilingual Instruction-Tuning Data with the Help of External Tools",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "8ba1471d354e1f7492424bc9076ff09f665fed2f": {
+    "title": "Full automation: phenomenology, embodied cognition, and the road to full artificial general intelligence",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "3c19d5a08f8fae9101cdec0a3db45704fcf0e1e9": {
+    "title": "Interpretable attribution of decision-relevant uncertainty in AI",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "4fa4338a33ba685026ccf282a97ea08301b6add2": {
+    "title": "AI assistants change incentives for human collective intelligence",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "f4f79386a85f733ad1d1a05de7e4ae68ce8dbd1a": {
+    "title": "Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "8d4f6ffa6982565841d659586d9a2ee95daa9c1e": {
+    "title": "Using LLMs for market research",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "bfd02546b6447f6e820c1b5979faca4013984220": {
+    "title": "Communication-efficient agentic edge intelligence: A survey of federated multi-agent information fusion for LLM-driven edge AI",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "115db68451735857fae7ca875ad40b77ed6b2cb0": {
+    "title": "Technische Grundlagen und Verwendung von KI in der öffentlichen Gesundheit",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "1a834087047ca873bacc7182a943a8a153bd88ae": {
+    "title": "Dr.EMO: De-biased Reward Optimization for Emotionally Expressive Text-to-Speech",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "44b31a96b1d6d3e8c66fa7c406714fb3f62d702e": {
+    "title": "FedNAP: Nuisance-Aware Federated Preference Learning for LLM Alignment",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "1e21ba9d316e5c77fc1193ce4e3eddf50bf0d7ca": {
+    "title": "From Enterprise Pipelines to Agent Context: Distilling Compact Models for Schema Lineage",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "5b97b17acf5f20925197179c27b16723bf08a8f8": {
+    "title": "Towards LLM-KG Symbiosis for Reducing Factual Hallucinations",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "cd5283c56643b96521cf53eaeb0deda6a56badb1": {
+    "title": "ODySE: Evidence-Selected Minority-Aware Ranking for Pluralistic Preferences",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "bed5d2ba2a242b25325f896b40b1427975535924": {
+    "title": "From Dilution to Alignment: Understanding and Mitigating Long-Context Safety Degradation",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "43eea52f48eb46635cc488f7c58348f475f2e619": {
+    "title": "Beyond Point-wise Matching: Diversity-Aware Data Selection for Instruction Tuning via Gradient Subspace Optimization",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "4e60133a2c8ced51850d716d6a6ac43c036d407c": {
+    "title": "TARS: Transferable Assembly of Reusable Subtasks via Reinforcement Learning",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "81a1d52fc729799887e076bfc827c7d852573461": {
+    "title": "The Harm Audits Can't See: How Reward-Model Bias Reaches Users",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "c1ff7e4fe6fe00ad8dd622986a98884fef9c12de": {
+    "title": "FIMOSS: Fair In-Context Learning via Multi-Objective Subset Selection",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "76a0095f35a94fe39713a2b1d2376ab017d628c5": {
+    "title": "Hyperparameter Transfer For Reinforcement Learning Post-Training",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "ae0012a4afd78e04b7401220688e163b77cd59f5": {
+    "title": "What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "20aa7e5ce2757f66981e9b81d1078ba4e649541b": {
+    "title": "Teacher Replay: Effective and Verifiable Auditing of Prompt Use in Distilled Language Models",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "d60713380d1f405fd1edd060cfd2645eee93ea7a": {
+    "title": "When large language models are perceived as having free will: How human–AI bias shapes moral judgment",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "387cf52bd2f4ca23e26e9fd9b547b44c0332214d": {
+    "title": "LeSeg-R1: Implicit clinical reasoning for lesion segmentation in multi-modal medical images",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "0e1edee26c260456e347d192c895b477aab439e5": {
+    "title": "Toward Principled Transfer Learning: A Conceptual Review of Dataset Similarity, Optimization, and Learning Rate Approaches",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "28eae49af7365d2201deb75b317bf59424e24a53": {
+    "title": "A Survey of Generative Recommendation: Toward Next-Generation Recommender Paradigm",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "0409fa3e1ce4a145fbead8be4f0471e1360ea4a4": {
+    "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "691bfc69815cc764609a9f39d0d9cc43c93e73da": {
+    "title": "Dual-level semantic alignment with large language models for distantly supervised relation extraction",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "6711b9dd147cba02c5367a6e08d02275c60a18cf": {
+    "title": "Mapping claims to evidence in insurance AI: a case study of a prototype audit",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "5a4ff415466f04ccf0ce37fe00ff4985da6462e0": {
+    "title": "Travelling concepts and the ascent problem in large language models: between stochastic parrot and mindful machine",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "2e5155861f8731c014b9fedfed808d646e587159": {
+    "title": "Evaluating Large Language Model Capability in Vietnamese Fact-Checking Data Generation",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "93da67cfaab91e77b0d5af846b9b3786c160b050": {
+    "title": "Gen AI and the Compression Cycle: How Large Language Models Transform the Generative Origins of Human Inquiry",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "c491a78d00130994f7c75ac53f16b1bcba784500": {
+    "title": "RAPP3R: Reinforcing Object Relationship for Physically Plausible 3D Reconstruction",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "245bfe0dcbdfbd24ebf0c6fe7365219a52e2d7dd": {
+    "title": "When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "4ca8394f4058b12768dc4fb9b1658d7b1295814d": {
+    "title": "SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "e87f33910348179ffbee989728936f8033a9befc": {
+    "title": "Claiming to Detect AI-Written Texts: An Already Obsolete Conception of Working with LLMs? -Extended Bilingual Research Edition (L'Esprit d'Archim{\\`e}de, 2026, 16)",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "4fe7a73b116baa34e421fe81af546b1f31702e47": {
+    "title": "BiArbiter: Anchored One-Pass Bidirectional Multimodal Scoring for Unified Routing, Verification, and Decision-Making",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "dc35c49f51ef51108c31fcb4c1ae3c1cbd0f4fe0": {
+    "title": "SteeringFrames: Innocuous Changes that Steer Multimodal Language Models",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "286d735225ca346dabb00c2aa62fb7260084f03e": {
+    "title": "MLLM-as-an-Annotator: Online Video Annotation for On-Policy Self Distillation",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "a2a6ad288c7b80b56139374e96368f2478a87b2c": {
+    "title": "VaRL: Value-assisted Reinforcement Learning for Diffusion Post-Training",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "3138febb27dc6bba29cca80d9954c04b4062d3b2": {
+    "title": "Toward Multimodal Emotion Recognition and Generation with Large Language Models",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "bcdabb412c950e81ad2349efca7cb2bf226a2683": {
+    "title": "Unlearning Sycophancy Improves Machine Creativity in Large Language Models",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "fa7ebed6977f9821448e8617d07f12d84b8a1db9": {
+    "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "7ac10fdbfb13caa7de1139e0971390290df280ed": {
+    "title": "ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "7921fc07c13a103068c8c263733a1e1df8055ff3": {
+    "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+    "why": "attaches only through hub papers (ouyang2022); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "a3d43a0abba4a8f1d5813485f49d5753c1a3a4d7": {
+    "title": "Ultra-DPO: Reimagining LLM Alignment as a Semi-Supervised Task",
+    "why": "attaches only through hub papers (rafailov2024); no topical signal",
+    "seen": "2026-12-07"
+  },
+  "8863286905899efa6a3351e444b9193316b12898": {
+    "title": "Habituation and the Human Will: How Passive Reliance on Human-AI Collaboration Erodes Ethical Agency and how to Prevent It",
+    "why": "cites only bo2025; no velocity signal",
+    "seen": "2026-12-07"
+  },
+  "4c4ddf4d114977ea61921e5fc2299c9bf6be0a07": {
+    "title": "Deciding before AI advice: Greater perceived ownership, no later advantage in health-claim verification",
+    "why": "cites only bucinca2025; no velocity signal",
+    "seen": "2026-12-07"
+  },
+  "9b6524497d37306b1c37e1beb3a01a9d82bbdc1a": {
+    "title": "Examining Human-Like Behaviors in LLMs: A Multi-Dimensional Analysis of Model Behaviors, User Factors, and System Prompts",
+    "why": "cites only overreliance2025; no velocity signal",
+    "seen": "2026-12-07"
+  },
+  "03263f199dd213e9d89e43b694023f79e96366bd": {
+    "title": "A Reliance Index Framework for Proactive Disengagement in Conversational AI",
+    "why": "cites only liu2026; no velocity signal",
+    "seen": "2026-12-07"
+  },
+  "4de3f487f20919e5147492f94b428aa5ed761e09": {
+    "title": "Riesgos operativos y controles organizacionales de la inteligencia artificial generativa: Revisión crítica de evidencia laboral",
+    "why": "cites only blanchard2026; no velocity signal",
+    "seen": "2026-12-07"
+  },
+  "5f0cea050912059a377f8502accd81bebe05862e": {
+    "title": "It's the Writer, Not the Reader: Why Hidden-State Probes of Code Correctness Weaken on Chat-Format Instruct Models",
+    "why": "cites only zhu2026; no velocity signal",
+    "seen": "2026-12-07"
   }
 }
