@@ -1575,6 +1575,10 @@
     "kept": true,
     "seen": "2026-09-21"
   },
+  "arxiv:2605.09438": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
   "arxiv:2605.09504": {
     "kept": true,
     "seen": "2026-10-08"
@@ -2306,6 +2310,10 @@
   "arxiv:2606.18383": {
     "kept": true,
     "seen": "2026-09-29"
+  },
+  "arxiv:2606.18429": {
+    "kept": false,
+    "seen": "2026-12-07"
   },
   "arxiv:2606.18479": {
     "kept": false,
@@ -11903,6 +11911,138 @@
     "kept": false,
     "seen": "2026-12-04"
   },
+  "arxiv:2612.06331": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.06332": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.06349": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.06454": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.06516": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.06607": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.06778": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.06798": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.06816": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.06841": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.06911": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.06930": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.06988": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.06991": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07043": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07105": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07139": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07180": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07372": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07475": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07483": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07500": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07560": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07565": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07587": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07602": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07644": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07676": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07792": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07863": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07885": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07896": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "arxiv:2612.07926": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
   "ghrel:UKGovernmentBEIS/inspect_ai:0.3.278": {
     "kept": true,
     "seen": "2026-10-10"
@@ -14411,6 +14551,30 @@
     "kept": false,
     "seen": "2026-12-06"
   },
+  "hn:50783703": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "hn:50784182": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "hn:50785466": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "hn:50787125": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
+  "hn:50788769": {
+    "kept": true,
+    "seen": "2026-12-07"
+  },
+  "hn:50792703": {
+    "kept": false,
+    "seen": "2026-12-07"
+  },
   "pypi:deepeval:4.2.3": {
     "kept": false,
     "seen": "2026-09-14"
@@ -14618,6 +14782,10 @@
   "repo:MeteorNOX/DeepSeek-Balance-Whale-Widget": {
     "kept": false,
     "seen": "2026-09-13"
+  },
+  "repo:Minglink/dsh-jailbreak-workflow": {
+    "kept": false,
+    "seen": "2026-12-07"
   },
   "repo:N4darae/shrt": {
     "kept": true,
