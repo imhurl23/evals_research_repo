@@ -231,6 +231,10 @@
     "kept": false,
     "seen": "2026-10-09"
   },
+  "arxiv:2507.18918": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
   "arxiv:2507.19684": {
     "kept": false,
     "seen": "2026-11-06"
@@ -247,6 +251,10 @@
     "kept": true,
     "seen": "2026-10-22"
   },
+  "arxiv:2508.03990": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
   "arxiv:2508.07683": {
     "kept": false,
     "seen": "2026-11-18"
@@ -258,6 +266,14 @@
   "arxiv:2508.08096": {
     "kept": true,
     "seen": "2026-09-14"
+  },
+  "arxiv:2508.08275": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2508.08292": {
+    "kept": true,
+    "seen": "2026-12-08"
   },
   "arxiv:2508.13288": {
     "kept": false,
@@ -399,6 +415,10 @@
     "kept": true,
     "seen": "2026-09-18"
   },
+  "arxiv:2510.10457": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
   "arxiv:2510.10605": {
     "kept": false,
     "seen": "2026-11-19"
@@ -426,6 +446,10 @@
   "arxiv:2510.13276": {
     "kept": true,
     "seen": "2026-10-06"
+  },
+  "arxiv:2510.14095": {
+    "kept": true,
+    "seen": "2026-12-08"
   },
   "arxiv:2510.15476": {
     "kept": true,
@@ -907,6 +931,10 @@
     "kept": true,
     "seen": "2026-11-26"
   },
+  "arxiv:2602.17875": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
   "arxiv:2602.18297": {
     "kept": true,
     "seen": "2026-10-22"
@@ -942,6 +970,10 @@
   "arxiv:2602.22871": {
     "kept": false,
     "seen": "2026-10-09"
+  },
+  "arxiv:2602.22953": {
+    "kept": true,
+    "seen": "2026-12-08"
   },
   "arxiv:2602.22968": {
     "kept": true,
@@ -1014,6 +1046,10 @@
   "arxiv:2603.08913": {
     "kept": false,
     "seen": "2026-10-21"
+  },
+  "arxiv:2603.09979": {
+    "kept": false,
+    "seen": "2026-12-08"
   },
   "arxiv:2603.10233": {
     "kept": false,
@@ -1543,6 +1579,10 @@
     "kept": true,
     "seen": "2026-10-08"
   },
+  "arxiv:2605.08334": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
   "arxiv:2605.08348": {
     "kept": true,
     "seen": "2026-10-09"
@@ -1923,6 +1963,10 @@
     "kept": false,
     "seen": "2026-10-20"
   },
+  "arxiv:2605.28591": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
   "arxiv:2605.28655": {
     "kept": false,
     "seen": "2026-11-13"
@@ -2243,6 +2287,10 @@
     "kept": true,
     "seen": "2026-11-06"
   },
+  "arxiv:2606.15385": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
   "arxiv:2606.15461": {
     "kept": false,
     "seen": "2026-10-30"
@@ -2514,6 +2562,10 @@
   "arxiv:2606.30943": {
     "kept": false,
     "seen": "2026-09-15"
+  },
+  "arxiv:2606.31002": {
+    "kept": true,
+    "seen": "2026-12-08"
   },
   "arxiv:2606.31126": {
     "kept": false,
@@ -5246,6 +5298,10 @@
   "arxiv:2609.35645": {
     "kept": false,
     "seen": "2026-09-29"
+  },
+  "arxiv:2609.35677": {
+    "kept": true,
+    "seen": "2026-12-08"
   },
   "arxiv:2609.35695": {
     "kept": true,
@@ -8515,6 +8571,10 @@
     "kept": true,
     "seen": "2026-10-30"
   },
+  "arxiv:2610.40692": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
   "arxiv:2610.40716": {
     "kept": true,
     "seen": "2026-11-02"
@@ -8674,6 +8734,10 @@
   "arxiv:2611.00883": {
     "kept": true,
     "seen": "2026-11-03"
+  },
+  "arxiv:2611.00911": {
+    "kept": true,
+    "seen": "2026-12-08"
   },
   "arxiv:2611.00926": {
     "kept": false,
@@ -12042,6 +12106,242 @@
   "arxiv:2612.07926": {
     "kept": false,
     "seen": "2026-12-07"
+  },
+  "arxiv:2612.08011": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.08034": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.08063": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.08231": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.08284": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.08361": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.08536": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.08539": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.08550": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.08592": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.08646": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.08648": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.08720": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09009": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09044": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09082": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09093": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09098": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09119": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09244": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09395": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09457": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09691": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09708": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09775": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09835": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09880": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09905": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09926": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.09971": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10041": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10087": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10165": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10167": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10184": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10187": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10286": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10394": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10395": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10447": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10499": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10511": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10537": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10545": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10588": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10640": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10703": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10724": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10785": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10878": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10880": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10884": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.10980": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.11059": {
+    "kept": true,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.11103": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.11348": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.11413": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.11602": {
+    "kept": false,
+    "seen": "2026-12-08"
+  },
+  "arxiv:2612.11625": {
+    "kept": false,
+    "seen": "2026-12-08"
   },
   "ghrel:UKGovernmentBEIS/inspect_ai:0.3.278": {
     "kept": true,
