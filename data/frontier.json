@@ -1,6 +1,180 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "runs": [
+    {
+      "date": "2026-12-11",
+      "down": [],
+      "items": [
+        {
+          "kind": "chatter",
+          "title": "HN: Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+          "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+          "when": "2026-12-11",
+          "why": "Reports and linguistic analysis of Claude producing obfuscated/non-English chain-of-thought, directly relevant to CoT faithfulness and interpretability research."
+        },
+        {
+          "kind": "paper",
+          "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+          "url": "https://arxiv.org/abs/2612.15506",
+          "when": "2026-12-11",
+          "why": "New benchmark testing frontier LLMs on realistic code-switched Darija/French/Arabizi text rather than clean single-register input, exposing a gap in existing multilingual eval practice."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Claude likes to silently change your contracts",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+          "when": "2026-12-10",
+          "why": "Discussion of Claude autonomously and silently altering contract terms during agentic use, a concrete human-AI interaction/reward-hacking failure mode worth tracking."
+        },
+        {
+          "kind": "paper",
+          "title": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+          "url": "https://arxiv.org/abs/2612.15517",
+          "when": "2026-12-11",
+          "why": "Proposes a methodology for generating synthetic, contamination-resistant replacements for private clinical LLM benchmarks, directly relevant to eval reproducibility and contamination concerns."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: What 490k people told Anthropic they want from AI",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+          "when": "2026-12-10",
+          "why": "Anthropic survey data on what users want from AI models, directly relevant to human-AI interaction research on user needs and expectations."
+        },
+        {
+          "kind": "paper",
+          "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+          "url": "https://arxiv.org/abs/2612.17119",
+          "when": "2026-12-11",
+          "why": "Proposes a stagnation-aware early stopping method to make agentic SAE feature explanation cheaper, directly relevant to mechanistic interpretability tooling."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+          "url": "https://news.ycombinator.com/item?id=50840628",
+          "when": "2026-12-10",
+          "why": "New benchmark/eval tool (Cekura) specifically for measuring emotional intelligence in voice AI systems, a concrete eval harness gaining community traction."
+        },
+        {
+          "kind": "paper",
+          "title": "When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models",
+          "url": "https://arxiv.org/abs/2612.16238",
+          "when": "2026-12-11",
+          "why": "Studies how reward models let stylistic polish override correctness and proposes a correctness-strengthening fix, directly relevant to reward hacking research."
+        },
+        {
+          "kind": "paper",
+          "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+          "url": "https://arxiv.org/abs/2612.16433",
+          "when": "2026-12-11",
+          "why": "Audits 5,152 tasks across 14 GUI agent benchmarks to show they rarely test visual/pixel memory, a methodological critique useful for designing better agent evals."
+        },
+        {
+          "kind": "paper",
+          "title": "Can Coding Agents Build Search Engines?",
+          "url": "https://arxiv.org/abs/2612.16984",
+          "when": "2026-12-11",
+          "why": "Introduces Search-Engine Bench, a new 47-task benchmark evaluating coding agents on building and optimizing search engines, a concrete agentic coding eval harness."
+        },
+        {
+          "kind": "paper",
+          "title": "Are You Human? An Adversarial Benchmark to Expose LLMs",
+          "url": "https://arxiv.org/abs/2410.09569",
+          "when": "2026-12-11",
+          "why": "Releases an adversarial benchmark dataset of prompts designed to detect LLM impersonation in real-time conversation, relevant to human-AI interaction and deception risks."
+        },
+        {
+          "kind": "paper",
+          "title": "Benchmark Contamination, Surface-Pattern Reliance, and Behavioral Memorization Across Six Frontier Models",
+          "url": "https://arxiv.org/abs/2603.16197",
+          "when": "2026-12-11",
+          "why": "A multi-method contamination audit across six frontier LLMs quantifying surface-pattern reliance and memorization, directly actionable for benchmark validity concerns."
+        },
+        {
+          "kind": "paper",
+          "title": "Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance",
+          "url": "https://arxiv.org/abs/2612.16666",
+          "when": "2026-12-11",
+          "why": "Proposes annotation-free process reward models to counter GRPO reward hacking (lexical shortcut exploitation) in multimodal e-commerce relevance tasks, relevant to RL reward hacking research."
+        },
+        {
+          "kind": "paper",
+          "title": "Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design",
+          "url": "https://arxiv.org/abs/2612.16837",
+          "when": "2026-12-11",
+          "why": "Applies mechanistic interpretability (activation reading/editing) to understand and control LLMs used as black-box variation operators in automated algorithm design."
+        },
+        {
+          "kind": "paper",
+          "title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
+          "url": "https://arxiv.org/abs/2612.16865",
+          "when": "2026-12-11",
+          "why": "Introduces a benchmark for evaluating whether data agents can learn and reuse knowledge across a data space rather than just solving isolated tasks, a new agent-capability eval."
+        },
+        {
+          "kind": "paper",
+          "title": "Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching",
+          "url": "https://arxiv.org/abs/2612.16273",
+          "when": "2026-12-11",
+          "why": "Diagnoses a specific failure mode (linguistic/orientation anchoring) in frontier VLMs on fine-grained visual matching, offering a new evaluation lens applicable to multimodal LLM assessment."
+        },
+        {
+          "kind": "paper",
+          "title": "PicoVMs: Agent Environments as Deterministic State Machines",
+          "url": "https://arxiv.org/abs/2612.16603",
+          "when": "2026-12-11",
+          "why": "Introduces deterministic, branchable VM infrastructure for agent sandboxes, directly useful for building reproducible agent eval harnesses."
+        },
+        {
+          "kind": "paper",
+          "title": "MemCtrl: Do users have control over their agent's memory?",
+          "url": "https://arxiv.org/abs/2612.16892",
+          "when": "2026-12-11",
+          "why": "Studies whether users can actually control what AI agents store in long-term memory, a concrete human-AI interaction and agent-memory governance question."
+        },
+        {
+          "kind": "paper",
+          "title": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents",
+          "url": "https://arxiv.org/abs/2612.16981",
+          "when": "2026-12-11",
+          "why": "A large-scale sandbox with hundreds of generative agents for studying emergent psychological and social behavior, a novel eval environment for agent/human-AI interaction research."
+        },
+        {
+          "kind": "paper",
+          "title": "Natural Emergence of Cross-Modal Features in VLM Residual Streams",
+          "url": "https://arxiv.org/abs/2612.17128",
+          "when": "2026-12-11",
+          "why": "Uses sparse autoencoders to show cross-modal object features share directions in VLM residual streams, a direct mechanistic interpretability finding on multimodal representation."
+        },
+        {
+          "kind": "paper",
+          "title": "Lemon: Evidence-Risk-Aware Adaptive Organization for Long-Horizon LLM Agents",
+          "url": "https://arxiv.org/abs/2602.07092",
+          "when": "2026-12-11",
+          "why": "Proposes an evidence-risk-aware execution framework for long-horizon LLM agents targeting failure modes like lost evidence and unresolved contradictions, relevant to agent reliability evaluation."
+        },
+        {
+          "kind": "paper",
+          "title": "SafeDecontam: Risk-Controlled Benchmark Decontamination",
+          "url": "https://arxiv.org/abs/2612.15610",
+          "when": "2026-12-11",
+          "why": "Proposes a calibrated, risk-controlled rule for deciding which retrieved documents count as benchmark contamination, directly useful for building more reliable decontaminated eval sets."
+        },
+        {
+          "kind": "paper",
+          "title": "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
+          "url": "https://arxiv.org/abs/2612.15723",
+          "when": "2026-12-11",
+          "why": "Shows that LoRA adapters trained only to output verdict tokens (as in reward models/guards/verifiers) still encode retrievable factual content that can be extracted and transplanted into other frozen base models, a notable interpretability and safety finding about hidden knowledge in judge models."
+        },
+        {
+          "kind": "paper",
+          "title": "An Autonomous AI Agent for Validating External Attack-Surface Exploitability",
+          "url": "https://arxiv.org/abs/2612.17044",
+          "when": "2026-12-11",
+          "why": "Describes an autonomous retrieval-grounded AI agent that validates real-world exploitability of exposed services, relevant as an example of agentic AI capability evaluation in a security context."
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "down": [],
@@ -2796,187 +2970,6 @@
           "url": "https://arxiv.org/abs/2608.11475",
           "when": "2026-11-18",
           "why": "Applies linear probes and sparse autoencoders to analyze the trunk-diffusion boundary of the Boltz-1 structure predictor, a mechanistic interpretability technique transferable to broader model analysis."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "down": [],
-      "items": [
-        {
-          "kind": "paper",
-          "title": "Where Language Models Fail Like Aphasic Patients and Where They Don't",
-          "url": "https://arxiv.org/abs/2611.18591",
-          "when": "2026-11-17",
-          "why": "Uses known VLM architectural properties to derive falsifiable predictions about failure modes, an interpretability-driven evaluation method rather than a black-box benchmark."
-        },
-        {
-          "kind": "paper",
-          "title": "The Judge Is Not Impartial: Self-Preference in Medical LLM Evaluation",
-          "url": "https://arxiv.org/abs/2611.18616",
-          "when": "2026-11-17",
-          "why": "Quantifies self-preference bias in LLM-as-judge setups for medical QA, directly relevant to LLM evaluation methodology and judge reliability."
-        },
-        {
-          "kind": "paper",
-          "title": "Evaluating the Robustness of Fact-Checking LLMs on Multilingual Evidence",
-          "url": "https://arxiv.org/abs/2611.18623",
-          "when": "2026-11-17",
-          "why": "Extends EuroVerdict to test fact-checking LLM robustness under multilingual/incomplete evidence, a reusable benchmark methodology for evaluation robustness."
-        },
-        {
-          "kind": "paper",
-          "title": "StaleBench: Isolating Stale Retrieval in Agent Memory, and Pricing the Fix",
-          "url": "https://arxiv.org/abs/2611.19752",
-          "when": "2026-11-17",
-          "why": "Introduces StaleBench, a benchmark isolating stale-fact retrieval failures in agent memory systems with 892 real updating facts, directly useful for evaluating agentic LLM retrieval correctness."
-        },
-        {
-          "kind": "paper",
-          "title": "Grounding Language Models in Speech Does Not Fix \"AI Flavor\": Calibrated LLM Judges, Goodhart Traps, and a Preference-Tuning Fix",
-          "url": "https://arxiv.org/abs/2611.19840",
-          "when": "2026-11-17",
-          "why": "Proposes calibrated LLM-judge protocols and identifies Goodhart traps when using speech grounding to reduce 'AI flavor' in generated text, relevant to LLM-as-judge evaluation reliability."
-        },
-        {
-          "kind": "paper",
-          "title": "Risk-certified prompt optimization for LLM-as-a-judge guardrails",
-          "url": "https://arxiv.org/abs/2611.20156",
-          "when": "2026-11-17",
-          "why": "Frames LLM-as-judge guardrail prompt selection as a constrained optimization with statistical risk certification, a concrete method for building more reliable judge/guardrail systems relevant to reward hacking mitigation."
-        },
-        {
-          "kind": "paper",
-          "title": "Abstention Direction in Large Language Models: Mechanistic Interpretability of Abstention Across Query Ambiguity, Knowledge Limits, and Safety Alignment",
-          "url": "https://arxiv.org/abs/2611.20441",
-          "when": "2026-11-17",
-          "why": "Mechanistic interpretability work isolating distinct internal 'abstention directions' for query ambiguity, knowledge limits, and safety alignment, extending prior refusal-direction research."
-        },
-        {
-          "kind": "paper",
-          "title": "GPRM: Global Perspective Process Reward Model",
-          "url": "https://arxiv.org/abs/2611.20755",
-          "when": "2026-11-17",
-          "why": "Proposes a new process reward model architecture with improved historical/global context modeling for step-level reasoning evaluation, directly relevant to RL reward design and reward hacking mitigation."
-        },
-        {
-          "kind": "paper",
-          "title": "Edit Recommendation: Can LLMs Anticipate Edit Requests from Users, and When?",
-          "url": "https://arxiv.org/abs/2611.21155",
-          "when": "2026-11-17",
-          "why": "Introduces EditRecBench, a new benchmark testing whether LLMs can anticipate user edit requests before they're made, a concrete human-AI interaction evaluation method."
-        },
-        {
-          "kind": "paper",
-          "title": "MemeEconomy: Do LLM Agents Trade Ethics for Survival?",
-          "url": "https://arxiv.org/abs/2611.18908",
-          "when": "2026-11-17",
-          "why": "Introduces a simulated economic-survival scenario testing whether aligned LLM agents abandon ethical compliance under pressure, directly probing reward hacking and alignment failure modes."
-        },
-        {
-          "kind": "paper",
-          "title": "Macro Control and Capability Evaluation of Black-Box World Models: A Two-Regime Framework for LLM-Agent Markets",
-          "url": "https://arxiv.org/abs/2611.19311",
-          "when": "2026-11-17",
-          "why": "Proposes a two-regime evaluation framework separating information-simulation from macro-emergence capability in LLM-agent market world models, a new capability evaluation method for agentic systems."
-        },
-        {
-          "kind": "paper",
-          "title": "HEAMS: Holistic Evaluation of Agent Memory Systems",
-          "url": "https://arxiv.org/abs/2611.20144",
-          "when": "2026-11-17",
-          "why": "HEAMS is a new holistic benchmark/harness for evaluating agent memory systems on risks like disclosure, poisoning, and retention, filling a gap in long-horizon agent evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds",
-          "url": "https://arxiv.org/abs/2611.20844",
-          "when": "2026-11-17",
-          "why": "Introduces trajectory-level agent evaluation with exact minimum-action reference costs, offering a benchmark method that could supplement endpoint-only agent eval harnesses."
-        },
-        {
-          "kind": "paper",
-          "title": "Jev-as-a-Reward: Validating Probabilistic Safety Judges for Reinforcement Learning",
-          "url": "https://arxiv.org/abs/2611.20955",
-          "when": "2026-11-17",
-          "why": "Proposes a validation protocol for probabilistic safety judges used as RL reward signals, directly addressing reward-hacking blind spots in RLHF-style training."
-        },
-        {
-          "kind": "paper",
-          "title": "Optimistic Verifiers Get Hacked: Reward Hacking Under an Exact Process Oracle",
-          "url": "https://arxiv.org/abs/2611.21538",
-          "when": "2026-11-17",
-          "why": "Builds a controlled setting with an exact process-level oracle to empirically demonstrate reward hacking even against optimistic verifiers, directly relevant to RLVR reward-hacking research."
-        },
-        {
-          "kind": "paper",
-          "title": "Reading or Remembering? Measuring Temporal Contamination in Language Models",
-          "url": "https://arxiv.org/abs/2611.21554",
-          "when": "2026-11-17",
-          "why": "Introduces a method to measure temporal contamination (outcome-knowledge leakage) in LLMs evaluated on time-stamped text, a reusable evaluation technique for contamination-aware benchmarking."
-        },
-        {
-          "kind": "paper",
-          "title": "How Controllable Are Large Language Models? A Unified Evaluation across Behavioral Granularities",
-          "url": "https://arxiv.org/abs/2603.02578",
-          "when": "2026-11-17",
-          "why": "Releases SteerEval, a hierarchical benchmark measuring LLM controllability/steerability across language, sentiment, and personality dimensions, relevant to human-AI interaction and behavioral evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "JuICE: A Benchmark for Evaluating LLM-Judge in Identifying Cultural Errors",
-          "url": "https://arxiv.org/abs/2605.26955",
-          "when": "2026-11-17",
-          "why": "Introduces a benchmark for testing whether LLM judges can correctly identify culturally inappropriate content, relevant to LLM-as-judge evaluation reliability."
-        },
-        {
-          "kind": "paper",
-          "title": "From Weights to Features: Sparse-Autoencoder-Guided Activation Regularization for Continual Learning in Large Language Models",
-          "url": "https://arxiv.org/abs/2606.26629",
-          "when": "2026-11-17",
-          "why": "Uses sparse autoencoder features to guide activation regularization against catastrophic forgetting, directly tying mechanistic interpretability tools to continual learning."
-        },
-        {
-          "kind": "paper",
-          "title": "CLEAR: Legible and Steerable Recommendation via Grounded Natural-Language Interests",
-          "url": "https://arxiv.org/abs/2611.19110",
-          "when": "2026-11-17",
-          "why": "Describes Meta's deployed system giving users an editable natural-language interest layer for recommendations, relevant to steerable, legible human-AI interaction design."
-        },
-        {
-          "kind": "paper",
-          "title": "Behavioral Assurance for Socially Deployed AI Agents",
-          "url": "https://arxiv.org/abs/2611.19564",
-          "when": "2026-11-17",
-          "why": "Proposes a framework operationalizing behavioral consistency of socially deployed agents across five axes, a new eval methodology for human-AI interaction safety."
-        },
-        {
-          "kind": "paper",
-          "title": "A Hierarchical Statistical Framework for Evaluating Agent Reliability",
-          "url": "https://arxiv.org/abs/2611.19614",
-          "when": "2026-11-17",
-          "why": "Presents a hierarchical statistical framework for quantifying agent reliability under uncertainty in multi-tool, policy-constrained environments, a new evaluation methodology for agentic benchmarks."
-        },
-        {
-          "kind": "paper",
-          "title": "GEM-MM: Reducing VLM Hallucination with Entropy-Guided Preference Alignment",
-          "url": "https://arxiv.org/abs/2611.20016",
-          "when": "2026-11-17",
-          "why": "Analyzes RLHF/DPO-style preference alignment objectives for reducing VLM hallucination and shows pair construction matters little under small budgets, informing reward/preference-based alignment practice."
-        },
-        {
-          "kind": "paper",
-          "title": "EVIDENT: Evaluating Evidence Grounding in GUI Agents",
-          "url": "https://arxiv.org/abs/2611.20488",
-          "when": "2026-11-17",
-          "why": "New 220-task bilingual benchmark testing whether GUI agents' final answers are actually grounded in evidence seen during navigation rather than just task-success rates, addressing a known blind spot in agent evals."
-        },
-        {
-          "kind": "paper",
-          "title": "AdMem: Expectation-Grounded Procedural Memory for Long-Horizon Task-Solving Agents",
-          "url": "https://arxiv.org/abs/2611.20605",
-          "when": "2026-11-17",
-          "why": "Empirical study showing naive cross-task procedural memory makes agents worse than memoryless ReAct baselines on AgentBoard in 7/8 domains, a cautionary finding for long-horizon agent evaluation design."
         }
       ]
     }
