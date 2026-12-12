@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "runs": [
+    {
+      "date": "2026-12-12",
+      "down": [],
+      "items": [
+        {
+          "kind": "chatter",
+          "title": "HN: GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "when": "2026-12-11",
+          "why": "Head-to-head cost/performance comparison between GPT-6.3 Astra and Claude Fable 5.2 is directly relevant frontier-model eval chatter."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "when": "2026-12-11",
+          "why": "Major HN thread on the GPT-6.3 Astra launch, a new frontier model release worth tracking."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "url": "https://arxiv.org/abs/2509.24372",
+          "when": "2026-12-11",
+          "why": "Discussion of evolution strategies as an alternative to RL for LLM fine-tuning, directly relevant to RL/reward-hacking research interests."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "when": "2026-12-11",
+          "why": "Anecdote of Claude self-terminating a session over suspected DRM circumvention, a concrete human-AI interaction/alignment behavior case."
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "down": [],

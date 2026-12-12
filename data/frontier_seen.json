@@ -12867,6 +12867,10 @@
     "kept": true,
     "seen": "2026-12-10"
   },
+  "hf:CohereLabs/North-Mini-Code-1.0-dspark": {
+    "kept": false,
+    "seen": "2026-12-12"
+  },
   "hf:CohereLabs/tiny-aya-base-32K": {
     "kept": false,
     "seen": "2026-09-10"
@@ -13122,6 +13126,10 @@
   "hf:nvidia/Muse-Spark-Open-816B-A42B-DFlash2": {
     "kept": false,
     "seen": "2026-10-16"
+  },
+  "hf:nvidia/NV-KERMT-70M-v2-1": {
+    "kept": false,
+    "seen": "2026-12-12"
   },
   "hf:nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16": {
     "kept": true,
@@ -15466,6 +15474,30 @@
   "hn:50848000": {
     "kept": false,
     "seen": "2026-12-11"
+  },
+  "hn:50852005": {
+    "kept": false,
+    "seen": "2026-12-12"
+  },
+  "hn:50855390": {
+    "kept": true,
+    "seen": "2026-12-12"
+  },
+  "hn:50855968": {
+    "kept": true,
+    "seen": "2026-12-12"
+  },
+  "hn:50857431": {
+    "kept": true,
+    "seen": "2026-12-12"
+  },
+  "hn:50858149": {
+    "kept": false,
+    "seen": "2026-12-12"
+  },
+  "hn:50859326": {
+    "kept": true,
+    "seen": "2026-12-12"
   },
   "pypi:deepeval:4.2.3": {
     "kept": false,
