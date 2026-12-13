@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "runs": [
+    {
+      "date": "2026-12-13",
+      "down": [],
+      "items": [
+        {
+          "kind": "chatter",
+          "title": "HN: One-shot fifteen minute game creation as an AI benchmark",
+          "url": "https://news.ycombinator.com/item?id=50864361",
+          "when": "2026-12-12",
+          "why": "Proposes a new benchmark concept (one-shot 15-minute game creation) for assessing LLM agentic/coding capability, directly relevant to eval method tracking."
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "down": [],
