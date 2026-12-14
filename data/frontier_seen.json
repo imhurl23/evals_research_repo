@@ -479,6 +479,10 @@
     "kept": true,
     "seen": "2026-10-20"
   },
+  "arxiv:2510.17256": {
+    "kept": false,
+    "seen": "2026-12-14"
+  },
   "arxiv:2510.17753": {
     "kept": false,
     "seen": "2026-10-26"
@@ -934,6 +938,10 @@
   "arxiv:2602.12660": {
     "kept": true,
     "seen": "2026-10-14"
+  },
+  "arxiv:2602.13214": {
+    "kept": true,
+    "seen": "2026-12-14"
   },
   "arxiv:2602.13483": {
     "kept": true,
@@ -2071,6 +2079,10 @@
     "kept": true,
     "seen": "2026-10-07"
   },
+  "arxiv:2605.30808": {
+    "kept": false,
+    "seen": "2026-12-14"
+  },
   "arxiv:2605.31196": {
     "kept": false,
     "seen": "2026-10-26"
@@ -2767,6 +2779,10 @@
     "kept": true,
     "seen": "2026-09-23"
   },
+  "arxiv:2607.16062": {
+    "kept": true,
+    "seen": "2026-12-14"
+  },
   "arxiv:2607.16716": {
     "kept": true,
     "seen": "2026-12-01"
@@ -2934,6 +2950,10 @@
   "arxiv:2608.03507": {
     "kept": false,
     "seen": "2026-12-04"
+  },
+  "arxiv:2608.03591": {
+    "kept": false,
+    "seen": "2026-12-14"
   },
   "arxiv:2608.03874": {
     "kept": true,
@@ -3210,6 +3230,10 @@
   "arxiv:2608.26550": {
     "kept": true,
     "seen": "2026-10-14"
+  },
+  "arxiv:2608.26962": {
+    "kept": false,
+    "seen": "2026-12-14"
   },
   "arxiv:2608.27141": {
     "kept": true,
@@ -10299,6 +10323,10 @@
     "kept": false,
     "seen": "2026-11-18"
   },
+  "arxiv:2611.22485": {
+    "kept": true,
+    "seen": "2026-12-14"
+  },
   "arxiv:2611.22490": {
     "kept": true,
     "seen": "2026-11-18"
@@ -12787,6 +12815,86 @@
     "kept": false,
     "seen": "2026-12-11"
   },
+  "arxiv:2612.17370": {
+    "kept": true,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.17422": {
+    "kept": true,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.17720": {
+    "kept": true,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.17797": {
+    "kept": false,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.17893": {
+    "kept": false,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.17958": {
+    "kept": false,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.18013": {
+    "kept": true,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.18046": {
+    "kept": false,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.18102": {
+    "kept": false,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.18134": {
+    "kept": true,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.18142": {
+    "kept": true,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.18168": {
+    "kept": false,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.18217": {
+    "kept": true,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.18374": {
+    "kept": false,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.18466": {
+    "kept": true,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.18566": {
+    "kept": false,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.18644": {
+    "kept": true,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.18756": {
+    "kept": true,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.18769": {
+    "kept": true,
+    "seen": "2026-12-14"
+  },
+  "arxiv:2612.19015": {
+    "kept": false,
+    "seen": "2026-12-14"
+  },
   "ghrel:UKGovernmentBEIS/inspect_ai:0.3.278": {
     "kept": true,
     "seen": "2026-10-10"
@@ -12946,6 +13054,10 @@
   "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017": {
     "kept": true,
     "seen": "2026-10-17"
+  },
+  "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+    "kept": false,
+    "seen": "2026-12-14"
   },
   "hf:google/DiarizationLM-Gemma-4-E4B-v1": {
     "kept": false,
@@ -15530,6 +15642,14 @@
   "hn:50869920": {
     "kept": false,
     "seen": "2026-12-13"
+  },
+  "hn:50876719": {
+    "kept": false,
+    "seen": "2026-12-14"
+  },
+  "hn:50876782": {
+    "kept": false,
+    "seen": "2026-12-14"
   },
   "pypi:deepeval:4.2.3": {
     "kept": false,

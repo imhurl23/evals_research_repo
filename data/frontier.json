@@ -1,6 +1,110 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "runs": [
+    {
+      "date": "2026-12-14",
+      "down": [],
+      "items": [
+        {
+          "kind": "paper",
+          "title": "ADMIT: Support-Gated Memory-Write Admission for Document QA Agents",
+          "url": "https://arxiv.org/abs/2612.18217",
+          "when": "2026-12-14",
+          "why": "Proposes a formal admission criterion (ECMA/ADMIT) to prevent agents from writing unverified intermediate answers to memory, directly relevant to agentic eval and reward-hacking-style error propagation."
+        },
+        {
+          "kind": "paper",
+          "title": "Poisoning Preference Learning through Indirect Behavioral Comparisons",
+          "url": "https://arxiv.org/abs/2612.17720",
+          "when": "2026-12-14",
+          "why": "Shows RLHF preference datasets can be poisoned via indirect behavioral comparisons to make models refuse less without detectable unsafe-preferred pairs, a concrete reward-hacking/safety attack on post-training data."
+        },
+        {
+          "kind": "paper",
+          "title": "Active Preference Learning Under Deployment Shift and Ties",
+          "url": "https://arxiv.org/abs/2612.18466",
+          "when": "2026-12-14",
+          "why": "Extends active preference learning to handle disagreeing rater groups, deployment shift, and ties, addressing a core assumption gap in reward model training methodology."
+        },
+        {
+          "kind": "paper",
+          "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+          "url": "https://arxiv.org/abs/2612.18769",
+          "when": "2026-12-14",
+          "why": "Introduces an extensible benchmark framework specifically for measuring agentic self-improvement and recursive self-improvement on long-horizon research tasks, a new eval harness for frontier agent capability."
+        },
+        {
+          "kind": "paper",
+          "title": "Growing Clusters Lower the Bar: Profile Accretion in LLM-Based Incremental Entity Resolution",
+          "url": "https://arxiv.org/abs/2611.22485",
+          "when": "2026-12-14",
+          "why": "Empirically demonstrates that LLM-based entity resolution matchers systematically lower their matching threshold as cluster profiles grow, a concrete bias finding relevant to designing reliable LLM-as-judge evaluation pipelines."
+        },
+        {
+          "kind": "paper",
+          "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+          "url": "https://arxiv.org/abs/2612.17422",
+          "when": "2026-12-14",
+          "why": "Introduces a controlled eval disentangling RAG answer correctness from citation/provenance verifiability on Qwen3-14B, a reusable methodology for auditing hallucinated citations in RAG systems."
+        },
+        {
+          "kind": "paper",
+          "title": "MERGE: Learning Multidimensional Generative Rewards for Emotional Support Conversations",
+          "url": "https://arxiv.org/abs/2612.18013",
+          "when": "2026-12-14",
+          "why": "Proposes a multidimensional generative reward model for emotional support dialogue, relevant to reward design and human-AI interaction evaluation."
+        },
+        {
+          "kind": "paper",
+          "title": "GenByCode: Can Coding Agents Do the Job of Image Generation Models?",
+          "url": "https://arxiv.org/abs/2612.18142",
+          "when": "2026-12-14",
+          "why": "New benchmark (GenByCode) comparing coding agents against image generation models on programmatic image creation, enabling direct cross-paradigm capability comparison."
+        },
+        {
+          "kind": "paper",
+          "title": "A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability",
+          "url": "https://arxiv.org/abs/2612.18644",
+          "when": "2026-12-14",
+          "why": "Proposes a two-axis trustworthiness metric for sparse autoencoder interpretability outputs, directly relevant to mech interp evaluation methodology."
+        },
+        {
+          "kind": "paper",
+          "title": "MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders",
+          "url": "https://arxiv.org/abs/2612.18756",
+          "when": "2026-12-14",
+          "why": "Applies sparse autoencoders to mechanistically audit gender bias in asylum-adjudication AI, a concrete interpretability-for-fairness use case."
+        },
+        {
+          "kind": "paper",
+          "title": "From Critique to Credit: Grounding VLM Feedback for Image Editing",
+          "url": "https://arxiv.org/abs/2612.18134",
+          "when": "2026-12-14",
+          "why": "Proposes grounding VLM-based reward feedback to localized image regions for RL post-training of editing models, directly relevant to reward model design and credit assignment issues tied to reward hacking research."
+        },
+        {
+          "kind": "paper",
+          "title": "BotzoneBench: Calibrated External Anchors for Evaluating LLM Strategic Agents",
+          "url": "https://arxiv.org/abs/2602.13214",
+          "when": "2026-12-14",
+          "why": "Introduces an anchored benchmark (BotzoneBench) for evaluating LLM strategic agents against calibrated external baselines rather than shifting closed-pool rankings, a reusable eval methodology for agentic LLM assessment."
+        },
+        {
+          "kind": "paper",
+          "title": "When Model Merging Rivals Joint Multi-Task Reinforcement Learning: A Task-Vector Geometry Analysis",
+          "url": "https://arxiv.org/abs/2607.16062",
+          "when": "2026-12-14",
+          "why": "Empirically compares model merging against true joint multi-task RL training using task-vector geometry on Qwen3-8B agents, directly testing a common RL/agent-building shortcut against its intended replacement."
+        },
+        {
+          "kind": "paper",
+          "title": "Beyond performance: selecting fit-for-purpose large language models for materials research",
+          "url": "https://arxiv.org/abs/2612.17370",
+          "when": "2026-12-14",
+          "why": "Introduces COSTA, a cost-aware framework for selecting LLMs based on validity, repeatability and cost in scientific tasks—a transferable model-selection evaluation methodology."
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "down": [],
