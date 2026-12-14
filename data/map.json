@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "clusters": {
     "eval": {
       "name": "Evaluation methodology",
@@ -654,6 +654,19 @@
       "s2": "a8056da2164e281406f4c2c45bdb5122c28b5793",
       "isNew": true,
       "added": "2026-12-07"
+    },
+    {
+      "id": "bykov2026",
+      "t": "The PFAD Not Taken: Characterizing Polysemanticity via Feature Affine Decomposition",
+      "a": "K. Bykov, M. A. Bravo, Laura Kopf, Zeynep Akata",
+      "y": 2026,
+      "v": "preprint",
+      "c": "interp",
+      "url": "https://arxiv.org/abs/2612.12690",
+      "n": "Introduces PFAD, a method that fits hard-routed affine mixture models to decompose polysemantic neural features into component responses, going beyond top-activation inspection to catch moderate-strength patterns. Proposes an Effective Decomposition Rank metric validated on controlled synthetic mixtures, extending mechanistic interpretability tools for feature analysis (building on minegishi2025's related decomposition work).",
+      "s2": "f557069af212d445fc5e08946eba2066a7bbbceb",
+      "isNew": true,
+      "added": "2026-12-14"
     }
   ],
   "edges": [
@@ -1035,6 +1048,11 @@
     {
       "source": "cheng2026",
       "target": "bucinca2025",
+      "confidence": "v"
+    },
+    {
+      "source": "bykov2026",
+      "target": "minegishi2025",
       "confidence": "v"
     }
   ]
