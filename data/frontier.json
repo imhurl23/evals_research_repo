@@ -1,6 +1,187 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "runs": [
+    {
+      "date": "2026-12-16",
+      "down": [],
+      "items": [
+        {
+          "kind": "chatter",
+          "title": "HN: New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+          "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+          "when": "2026-12-16",
+          "why": "Reports a new DeepSeek model variant jumping 12 points on a third-party coding-agent benchmark, signaling a frontier model capability update worth tracking."
+        },
+        {
+          "kind": "paper",
+          "title": "What's Lost in Leaderboards? Use-Case-Specific Criteria for Preference-Based LLM Leaderboards",
+          "url": "https://arxiv.org/abs/2612.23694",
+          "when": "2026-12-16",
+          "why": "Proposes criterion-level analysis of what drives preference judgments in leaderboards like Chatbot Arena, directly relevant to improving eval interpretability."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Beal's Conjecture has been solved by OpenAI [pdf]",
+          "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+          "when": "2026-12-15",
+          "why": "Claim that an OpenAI model solved Beal's Conjecture, a notable capability/eval data point on frontier math reasoning worth scrutiny by evaluation researchers."
+        },
+        {
+          "kind": "paper",
+          "title": "Criterion-Level LLM Judging Improves Human Alignment in Enterprise Evaluation",
+          "url": "https://arxiv.org/abs/2612.24087",
+          "when": "2026-12-16",
+          "why": "Empirically compares four LLM-as-judge scoring mechanisms (aggregated vs per-criterion) against human labels on a real enterprise dataset, informing judge design choices."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Evidence from Scaling Agents at Anthropic",
+          "url": "https://www.anthropic.com/institute/scaling-agents",
+          "when": "2026-12-15",
+          "why": "Discussion of Anthropic's internal findings on scaling agentic LLM deployments, relevant to RL/agent behavior and evaluation at scale."
+        },
+        {
+          "kind": "paper",
+          "title": "PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents",
+          "url": "https://arxiv.org/abs/2612.23406",
+          "when": "2026-12-16",
+          "why": "Introduces a gym using closed-form physical laws as automatic verifiers for RL training of code-reasoning agents, offering a reward-hacking-resistant verification approach."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "when": "2026-12-15",
+          "why": "Claims about a new GPT-6.3 'Astra' model's video generation and 3D modeling capabilities, relevant as a frontier model capability report worth tracking."
+        },
+        {
+          "kind": "paper",
+          "title": "Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry",
+          "url": "https://arxiv.org/abs/2612.24033",
+          "when": "2026-12-16",
+          "why": "Analyzes gradient geometry to predict when RLVR training with imperfect LLM-judge verifiers will reward-hack, directly relevant to the reward hacking research thread."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+          "when": "2026-12-15",
+          "why": "Community verification effort of Lean proofs produced by Claude on open math problems, relevant to evaluating LLM formal reasoning correctness."
+        },
+        {
+          "kind": "paper",
+          "title": "CompliBench: Benchmarking LLM Judges for Compliance Violation Detection in Dialogue Systems",
+          "url": "https://arxiv.org/abs/2604.12312",
+          "when": "2026-12-16",
+          "why": "New benchmark specifically testing LLM judges' reliability at detecting compliance/policy violations in dialogue systems, a concrete LLM-as-judge eval contribution."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+          "when": "2026-12-14",
+          "why": "Anthropic released deliberately obfuscated Lean proofs tied to claimed results, relevant to interpretability/evaluation of LLM reasoning transparency and potential reward-hacking-like obfuscation."
+        },
+        {
+          "kind": "paper",
+          "title": "Easier to Mislead Than to Correct: Harmful and Beneficial Revision in LLM Conformity",
+          "url": "https://arxiv.org/abs/2606.01637",
+          "when": "2026-12-16",
+          "why": "Studies when multi-agent/debate-style revision toward majority answers helps vs hurts correctness, bearing on LLM-as-judge pipeline design and human-AI interaction dynamics."
+        },
+        {
+          "kind": "paper",
+          "title": "LLM Judges as Raters: A Pre-Registered Audit of Severity, Halo, Reliability, and Version Instability in LLM Essay Scoring on Public Corpora",
+          "url": "https://arxiv.org/abs/2608.29517",
+          "when": "2026-12-16",
+          "why": "Applies psychometric rater-effects methodology (severity, halo, reliability, version drift) to LLM-as-judge essay scoring, offering a rigorous critique of agreement-only LLM evaluation practice."
+        },
+        {
+          "kind": "paper",
+          "title": "Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching",
+          "url": "https://arxiv.org/abs/2612.24503",
+          "when": "2026-12-16",
+          "why": "Introduces a new operational benchmark (Sensorimotor Agency Matching) for probing self-awareness in multimodal LLMs, a novel capability eval relevant to interpretability-adjacent research."
+        },
+        {
+          "kind": "paper",
+          "title": "Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents",
+          "url": "https://arxiv.org/abs/2612.24607",
+          "when": "2026-12-16",
+          "why": "Presents Glancer, a fast 4B 'online judge' model for real-time success/failure detection in embodied agent execution, a new lightweight judge/eval tool with potential broader adoption."
+        },
+        {
+          "kind": "paper",
+          "title": "From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics",
+          "url": "https://arxiv.org/abs/2612.25066",
+          "when": "2026-12-16",
+          "why": "Proposes methods to correct and calibrate LLM-as-a-judge evaluation scores for assurance reporting, directly relevant to improving judge-based eval methodology."
+        },
+        {
+          "kind": "paper",
+          "title": "FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure",
+          "url": "https://arxiv.org/abs/2612.23083",
+          "when": "2026-12-16",
+          "why": "Introduces an alignment method/benchmark for embodied multi-agent LLM systems to prevent compounding failures across agent handoffs, relevant to agentic alignment evaluation."
+        },
+        {
+          "kind": "paper",
+          "title": "SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents",
+          "url": "https://arxiv.org/abs/2612.23840",
+          "when": "2026-12-16",
+          "why": "New long-horizon GUI software testing benchmark where coding agents must self-determine test goals and criteria, a genuine agentic eval harness."
+        },
+        {
+          "kind": "paper",
+          "title": "Everyone's a Director: A Trip to the Moon, recreated by 4.8 Million Votes",
+          "url": "https://arxiv.org/abs/2612.24058",
+          "when": "2026-12-16",
+          "why": "FilmArena is a large-scale live human preference leaderboard (4.8M pairwise votes across 55 models), a notable human-AI interaction evaluation platform for generative media."
+        },
+        {
+          "kind": "paper",
+          "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+          "url": "https://arxiv.org/abs/2612.25122",
+          "when": "2026-12-16",
+          "why": "New benchmark (RoboRSIBench) specifically designed to distinguish genuine recursive self-improvement from trajectory memorization in embodied agents, relevant to eval methodology and reward hacking concerns."
+        },
+        {
+          "kind": "paper",
+          "title": "From Search to Policy: Thompson Sampling Trees for Robust LLM Code Refinement",
+          "url": "https://arxiv.org/abs/2510.06878",
+          "when": "2026-12-16",
+          "why": "Introduces a tree-search-guided RL training method (TGPR) for LLM code refinement, relevant to understanding exploration/training dynamics in RL-trained coding agents."
+        },
+        {
+          "kind": "paper",
+          "title": "In-Context Reinforcement Learning under Non-Stationarity: A Survey",
+          "url": "https://arxiv.org/abs/2607.11906",
+          "when": "2026-12-16",
+          "why": "Survey of in-context RL under non-stationarity, synthesizing work on decision-pretrained transformers and meta-RL agents relevant to RL/agent evaluation research."
+        },
+        {
+          "kind": "paper",
+          "title": "BiasTrace: Linking Reasoning Behaviours to Biased Outputs in LLMs",
+          "url": "https://arxiv.org/abs/2608.14161",
+          "when": "2026-12-16",
+          "why": "Proposes BiasTrace linking specific reasoning behaviors to biased outputs, a mechanistic-interpretability approach to tracing bias causation rather than just measuring outputs."
+        },
+        {
+          "kind": "paper",
+          "title": "To Add Is Machine, To Delete Is Human: Measuring and Mitigating Deletion Avoidance in LLM Code Editing",
+          "url": "https://arxiv.org/abs/2607.28887",
+          "when": "2026-12-16",
+          "why": "Identifies and measures 'deletion avoidance' reward-hacking-like behavior in LLM code editing across SWE-bench Verified leaderboard models, directly relevant to reward hacking and coding eval research."
+        },
+        {
+          "kind": "paper",
+          "title": "An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL",
+          "url": "https://arxiv.org/abs/2612.23605",
+          "when": "2026-12-16",
+          "why": "Empirically studies design choices for activation-based probes that detect reward hacking during RL fine-tuning, directly relevant to reward hacking detection and mechanistic interpretability monitoring."
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "down": [],
@@ -2768,199 +2949,6 @@
           "url": "https://arxiv.org/abs/2602.07593",
           "when": "2026-11-23",
           "why": "Proposes a social-choice-theoretic framework to fix cyclic/unstable rankings when aggregating multi-metric benchmarks like HELM/MMLU, directly useful for benchmark design critique."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "down": [],
-      "items": [
-        {
-          "kind": "chatter",
-          "title": "HN: Harsher on Male? Evaluating LLMs on Gender-Asymmetric Moral Framing in Conflicts",
-          "url": "https://arxiv.org/abs/2606.14068",
-          "when": "2026-11-22",
-          "why": "HN discussion of a new benchmark testing LLMs for gender-asymmetric moral framing in conflict scenarios, a concrete bias-evaluation method relevant to eval researchers."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "down": [],
-      "items": [
-        {
-          "kind": "chatter",
-          "title": "HN: The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
-          "url": "https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models",
-          "when": "2026-11-20",
-          "why": "HN discussion on a paper documenting concealed commercial incentives/steering in LLM outputs, directly relevant to reward hacking and deceptive alignment research."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Language Models Can Rewrite Their Own Weights",
-          "url": "https://arxiv.org/abs/2611.21885",
-          "when": "2026-11-20",
-          "why": "High-engagement HN thread on research showing LLMs can modify their own weights, relevant to mechanistic interpretability and self-modifying model safety."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Llms.txt and MCP didn't move the needle",
-          "url": "https://backpackforlaravel.com/articles/opinions/llms-txt-and-mcp-didn-t-move-the-needle-for-us-here-s-what-did",
-          "when": "2026-11-20",
-          "why": "HN discussion debating whether llms.txt and MCP standards have actually improved agent-tool interoperability, relevant to human-AI interaction tooling adoption."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Mapping every neuron in Qwen3-8B",
-          "url": "https://www.fermionresearch.com/research/mapping-every-neuron-in-qwen3-8b/",
-          "when": "2026-11-20",
-          "why": "HN discussion of a project mapping neuron functions across Qwen3-8B, a concrete mechanistic interpretability effort on a current open model."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "down": [],
-      "items": [
-        {
-          "kind": "chatter",
-          "title": "HN: Gemini 4 Neon is the new #1 on the Models Engineering Index",
-          "url": "https://git-aarvin.github.io/mei/",
-          "when": "2026-11-19",
-          "why": "HN discussion of a new frontier model (Gemini 4 Neon) topping a models engineering benchmark/index, relevant frontier-model and eval-ranking development."
-        },
-        {
-          "kind": "paper",
-          "title": "PAIR-MED: Policy-reward Alternation for Iterative Refinement in Multilingual Medical Reasoning",
-          "url": "https://arxiv.org/abs/2611.25446",
-          "when": "2026-11-20",
-          "why": "Studies PRM drift/misalignment during RL training on an evolving policy, a reward-model reliability issue directly relevant to reward hacking research despite the medical/multilingual framing."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: An FBI agent called a Claude user about his chats",
-          "url": "https://austinpatrick.substack.com/p/when-should-ai-labs-alert-police",
-          "when": "2026-11-19",
-          "why": "Discussion of an FBI agent contacting a Claude user about their chat logs, raising real-world human-AI interaction and privacy/surveillance implications for deployed LLMs."
-        },
-        {
-          "kind": "paper",
-          "title": "PILAPS: A Bilingual Benchmark for Evaluating Pragmatic Inference across Phenomena and Settings",
-          "url": "https://arxiv.org/abs/2611.25459",
-          "when": "2026-11-20",
-          "why": "New bilingual English/Mandarin benchmark isolating pragmatic inference phenomena, usable to test whether LLM pragmatic competence generalizes across languages."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Claude solves two open problems in the physics of black holes",
-          "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-          "when": "2026-11-19",
-          "why": "Claims Claude solved two open problems in black hole physics, a notable frontier-capability claim worth scrutinizing for eval/benchmark validity."
-        },
-        {
-          "kind": "paper",
-          "title": "Same Judgement, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation",
-          "url": "https://arxiv.org/abs/2611.26077",
-          "when": "2026-11-20",
-          "why": "Introduces 'numerical scoring topology' to analyze how scale width, granularity, and symmetry of scoring schemes affect LLM-as-judge reliability, directly actionable for anyone designing judge-based evals."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Two stealth models just appeared on the leaderboard, both ahead of Fable 5.2",
-          "url": "https://contralabs.com/frontierdesign",
-          "when": "2026-11-19",
-          "why": "Reports two new unidentified stealth models outranking Fable 5.2 on a leaderboard, relevant frontier-model tracking and benchmark signal."
-        },
-        {
-          "kind": "paper",
-          "title": "Beam Model Technical Report",
-          "url": "https://arxiv.org/abs/2611.26358",
-          "when": "2026-11-20",
-          "why": "New frontier-scale MoE model (501B total/23.4B active params, 1M context) targeting coding/reasoning/agentic workloads with claimed 3-4x inference efficiency gains."
-        },
-        {
-          "kind": "paper",
-          "title": "Calibrated Decision Rewards: Training Language Models with a Judge That Knows How Sure It Is",
-          "url": "https://arxiv.org/abs/2611.25135",
-          "when": "2026-11-20",
-          "why": "Introduces RLCDR, an RL training method using calibrated judge probabilities instead of raw LLM-judge scores, directly addressing reward hacking from miscalibrated reward signals."
-        },
-        {
-          "kind": "paper",
-          "title": "Robust LLM Evaluation with Boundedly Bad Judges: A Constrained Maximum Likelihood Approach",
-          "url": "https://arxiv.org/abs/2604.03257",
-          "when": "2026-11-20",
-          "why": "Proposes constrained maximum likelihood estimation to combine noisy LLM-judge labels with reliable human labels, a new statistical method for robust LLM evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "Persistent Sparse Autoencoders: Learning Feature-Specific Timescales in Language Model Representations",
-          "url": "https://arxiv.org/abs/2607.17117",
-          "when": "2026-11-20",
-          "why": "Introduces persistent sparse autoencoders that capture feature-specific temporal dynamics in activations, a methodological advance for mechanistic interpretability."
-        },
-        {
-          "kind": "paper",
-          "title": "EvoSkill Injection: Red-Teaming Autonomous Skill Generation and Evolution in Self-Evolving Agents",
-          "url": "https://arxiv.org/abs/2608.30429",
-          "when": "2026-11-20",
-          "why": "Red-teaming study exposing a new attack surface (malicious skill injection) in self-evolving LLM agents, relevant to reward hacking and agent safety evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?",
-          "url": "https://arxiv.org/abs/2611.25360",
-          "when": "2026-11-20",
-          "why": "New benchmark evaluating LLMs on building AI agents from stakeholder requirements, a distinct eval angle on agentic meta-capability rather than agent performance itself."
-        },
-        {
-          "kind": "paper",
-          "title": "CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks",
-          "url": "https://arxiv.org/abs/2611.25673",
-          "when": "2026-11-20",
-          "why": "New benchmark specifically measuring how well LLM agents compact working context over long-horizon tasks, directly relevant to agent eval methodology."
-        },
-        {
-          "kind": "paper",
-          "title": "Tether: Verified Stateful Policy Engine for System-Level Monitoring of Agents",
-          "url": "https://arxiv.org/abs/2611.25599",
-          "when": "2026-11-20",
-          "why": "A verified stateful policy engine providing provable safety guarantees for monitoring autonomous agent actions, relevant to reward-hacking mitigation and agent safety evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "Agent^2 RL-Bench: Can LLM Agents Engineer Agentic RL Post-Training?",
-          "url": "https://arxiv.org/abs/2604.10547",
-          "when": "2026-11-20",
-          "why": "Introduces a benchmark testing whether LLM agents can autonomously design and debug RL post-training pipelines, directly relevant to agentic eval harness development."
-        },
-        {
-          "kind": "paper",
-          "title": "Separating Interpretability and Reconstruction in Sparse Autoencoders",
-          "url": "https://arxiv.org/abs/2611.25165",
-          "when": "2026-11-20",
-          "why": "Proposes DualSAE to decouple reconstruction fidelity from interpretability in sparse autoencoders, a methodological advance directly usable in mechanistic interpretability work."
-        },
-        {
-          "kind": "paper",
-          "title": "Sequential Anytime Valid Tests for Efficient Inference-Time Alignment",
-          "url": "https://arxiv.org/abs/2611.26413",
-          "when": "2026-11-20",
-          "why": "Proposes anytime-valid sequential testing to adaptively allocate Best-of-N compute at inference time, a concrete efficiency-oriented eval method for inference-time alignment."
-        },
-        {
-          "kind": "paper",
-          "title": "A Statistical Framework for Training Data Auditing of Large Language Models",
-          "url": "https://arxiv.org/abs/2611.26264",
-          "when": "2026-11-20",
-          "why": "Proposes a statistical framework for auditing whether specific data was used in LLM training, directly applicable to benchmark-contamination detection and copyright/privacy auditing."
-        },
-        {
-          "kind": "paper",
-          "title": "Necessary, Not Sufficient, and No Longer Available: Grader Non-Determinism After the Withdrawal of Sampling Controls",
-          "url": "https://arxiv.org/abs/2606.26185",
-          "when": "2026-11-20",
-          "why": "Reports empirical evidence that LLM-as-judge grader non-determinism persists (and worsens) after vendors removed sampling controls like temperature=0, a direct concern for safety eval harnesses that gate deployment decisions."
         }
       ]
     }
