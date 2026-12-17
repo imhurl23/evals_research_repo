@@ -991,6 +991,10 @@
     "kept": true,
     "seen": "2026-11-26"
   },
+  "arxiv:2602.16131": {
+    "kept": true,
+    "seen": "2026-12-17"
+  },
   "arxiv:2602.16543": {
     "kept": false,
     "seen": "2026-10-05"
@@ -1326,6 +1330,10 @@
   "arxiv:2604.03257": {
     "kept": true,
     "seen": "2026-11-20"
+  },
+  "arxiv:2604.04261": {
+    "kept": true,
+    "seen": "2026-12-17"
   },
   "arxiv:2604.04720": {
     "kept": true,
@@ -1710,6 +1718,10 @@
   "arxiv:2605.08625": {
     "kept": false,
     "seen": "2026-10-19"
+  },
+  "arxiv:2605.08678": {
+    "kept": true,
+    "seen": "2026-12-17"
   },
   "arxiv:2605.08703": {
     "kept": true,
@@ -2723,6 +2735,10 @@
     "kept": true,
     "seen": "2026-12-08"
   },
+  "arxiv:2606.31041": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
   "arxiv:2606.31126": {
     "kept": false,
     "seen": "2026-11-26"
@@ -3035,6 +3051,10 @@
     "kept": false,
     "seen": "2026-09-29"
   },
+  "arxiv:2608.02966": {
+    "kept": true,
+    "seen": "2026-12-17"
+  },
   "arxiv:2608.02985": {
     "kept": true,
     "seen": "2026-11-13"
@@ -3130,6 +3150,10 @@
   "arxiv:2608.08077": {
     "kept": false,
     "seen": "2026-11-18"
+  },
+  "arxiv:2608.08224": {
+    "kept": true,
+    "seen": "2026-12-17"
   },
   "arxiv:2608.08485": {
     "kept": true,
@@ -3542,6 +3566,10 @@
   "arxiv:2609.06296": {
     "kept": false,
     "seen": "2026-10-19"
+  },
+  "arxiv:2609.06649": {
+    "kept": true,
+    "seen": "2026-12-17"
   },
   "arxiv:2609.06771": {
     "kept": false,
@@ -5598,6 +5626,10 @@
   "arxiv:2609.36987": {
     "kept": false,
     "seen": "2026-10-01"
+  },
+  "arxiv:2609.37053": {
+    "kept": false,
+    "seen": "2026-12-17"
   },
   "arxiv:2609.37236": {
     "kept": true,
@@ -13347,6 +13379,106 @@
     "kept": true,
     "seen": "2026-12-16"
   },
+  "arxiv:2612.25198": {
+    "kept": true,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.25235": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.25436": {
+    "kept": true,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.25477": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.25570": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.25620": {
+    "kept": true,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.25663": {
+    "kept": true,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.25726": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.25779": {
+    "kept": true,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.25964": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.26047": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.26048": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.26113": {
+    "kept": true,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.26162": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.26400": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.26525": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.26537": {
+    "kept": true,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.26688": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.26783": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.26895": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.26959": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.26960": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.26969": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.27086": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "arxiv:2612.27114": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
   "ghrel:UKGovernmentBEIS/inspect_ai:0.3.278": {
     "kept": true,
     "seen": "2026-10-10"
@@ -13427,6 +13559,10 @@
     "kept": true,
     "seen": "2026-12-10"
   },
+  "ghrel:UKGovernmentBEIS/inspect_ai:0.3.298": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
   "hf:CohereLabs/North-Mini-Code-1.0-dspark": {
     "kept": false,
     "seen": "2026-12-12"
@@ -13475,6 +13611,10 @@
     "kept": true,
     "seen": "2026-12-04"
   },
+  "hf:allenai/SamudrACE2-CM4": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
   "hf:allenai/maniflow-tb": {
     "kept": false,
     "seen": "2026-11-06"
@@ -13514,6 +13654,18 @@
   "hf:google/DiarizationLM-Gemma-4-E4B-v1": {
     "kept": false,
     "seen": "2026-10-05"
+  },
+  "hf:google/glr-v4": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "hf:google/gmr-v4": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "hf:google/gnm-expression-mapper-v4": {
+    "kept": false,
+    "seen": "2026-12-17"
   },
   "hf:google/magenta-realtime-3": {
     "kept": false,
@@ -16171,9 +16323,49 @@
     "kept": false,
     "seen": "2026-12-16"
   },
+  "hn:50914919": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
   "hn:50916885": {
     "kept": true,
     "seen": "2026-12-16"
+  },
+  "hn:50920909": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "hn:50921547": {
+    "kept": true,
+    "seen": "2026-12-17"
+  },
+  "hn:50922254": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "hn:50922761": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "hn:50923471": {
+    "kept": true,
+    "seen": "2026-12-17"
+  },
+  "hn:50924467": {
+    "kept": true,
+    "seen": "2026-12-17"
+  },
+  "hn:50925298": {
+    "kept": true,
+    "seen": "2026-12-17"
+  },
+  "hn:50927814": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
+  "hn:50930674": {
+    "kept": false,
+    "seen": "2026-12-17"
   },
   "pypi:deepeval:4.2.3": {
     "kept": false,
@@ -16339,6 +16531,10 @@
     "kept": false,
     "seen": "2026-12-10"
   },
+  "pypi:inspect-ai:0.3.298": {
+    "kept": false,
+    "seen": "2026-12-17"
+  },
   "pypi:promptfoo:0.2.0": {
     "kept": false,
     "seen": "2026-09-19"
@@ -16390,6 +16586,10 @@
   "repo:MeteorNOX/DeepSeek-Balance-Whale-Widget": {
     "kept": false,
     "seen": "2026-09-13"
+  },
+  "repo:Minglink/dsh-infinite-gen-n": {
+    "kept": false,
+    "seen": "2026-12-17"
   },
   "repo:Minglink/dsh-jailbreak-workflow": {
     "kept": false,
