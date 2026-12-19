@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "runs": [
+    {
+      "date": "2026-12-19",
+      "down": [],
+      "items": [
+        {
+          "kind": "model",
+          "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "when": "2026-12-18",
+          "why": "New Nvidia MoE reasoning model (30B total/A3B active) release that could warrant capability and reward-hacking evals against existing open models."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: I resigned from Google today. I ran the AI interpretability team for 3 years",
+          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "when": "2026-12-18",
+          "why": "HN discussion of a departing Google AI interpretability team lead's reflections, likely surfacing insider perspective on the state and direction of industrial mech interp research."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "when": "2026-12-18",
+          "why": "HN discussion thread (725 points) about 'Gemini Helium', apparently a new Google Gemini model/codename surfacing, relevant as a potential new frontier model release worth tracking for eval and capability comparisons."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Gemini Helium",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+          "when": "2026-12-18",
+          "why": "HN discussion about 'Gemini Helium,' apparently a codename for an unreleased/upcoming Gemini model, relevant as early signal of a new frontier model from Google before official announcement."
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "down": [],

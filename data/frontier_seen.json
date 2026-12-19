@@ -14083,6 +14083,10 @@
     "kept": false,
     "seen": "2026-10-16"
   },
+  "hf:nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
+    "kept": true,
+    "seen": "2026-12-19"
+  },
   "hf:nvidia/PixelDiT2-ImageNet": {
     "kept": false,
     "seen": "2026-10-02"
@@ -16623,6 +16627,10 @@
     "kept": false,
     "seen": "2026-12-18"
   },
+  "hn:50946711": {
+    "kept": false,
+    "seen": "2026-12-19"
+  },
   "hn:50947359": {
     "kept": false,
     "seen": "2026-12-18"
@@ -16630,6 +16638,34 @@
   "hn:50948647": {
     "kept": false,
     "seen": "2026-12-18"
+  },
+  "hn:50951473": {
+    "kept": false,
+    "seen": "2026-12-19"
+  },
+  "hn:50953345": {
+    "kept": false,
+    "seen": "2026-12-19"
+  },
+  "hn:50953462": {
+    "kept": true,
+    "seen": "2026-12-19"
+  },
+  "hn:50953587": {
+    "kept": true,
+    "seen": "2026-12-19"
+  },
+  "hn:50956530": {
+    "kept": false,
+    "seen": "2026-12-19"
+  },
+  "hn:50956920": {
+    "kept": true,
+    "seen": "2026-12-19"
+  },
+  "hn:50958822": {
+    "kept": false,
+    "seen": "2026-12-19"
   },
   "pypi:deepeval:4.2.3": {
     "kept": false,
