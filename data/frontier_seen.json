@@ -1419,6 +1419,14 @@
     "kept": false,
     "seen": "2026-12-04"
   },
+  "arxiv:2604.13828": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2604.15494": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
   "arxiv:2604.16056": {
     "kept": false,
     "seen": "2026-12-15"
@@ -1938,6 +1946,10 @@
   "arxiv:2605.20525": {
     "kept": false,
     "seen": "2026-12-15"
+  },
+  "arxiv:2605.21303": {
+    "kept": true,
+    "seen": "2026-12-21"
   },
   "arxiv:2605.21849": {
     "kept": true,
@@ -3127,6 +3139,10 @@
     "kept": true,
     "seen": "2026-10-14"
   },
+  "arxiv:2608.04926": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
   "arxiv:2608.04939": {
     "kept": false,
     "seen": "2026-10-14"
@@ -3207,6 +3223,10 @@
     "kept": true,
     "seen": "2026-10-23"
   },
+  "arxiv:2608.10567": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
   "arxiv:2608.10875": {
     "kept": true,
     "seen": "2026-11-09"
@@ -3214,6 +3234,10 @@
   "arxiv:2608.11025": {
     "kept": true,
     "seen": "2026-09-15"
+  },
+  "arxiv:2608.11197": {
+    "kept": true,
+    "seen": "2026-12-21"
   },
   "arxiv:2608.11234": {
     "kept": true,
@@ -3246,6 +3270,10 @@
   "arxiv:2608.11755": {
     "kept": false,
     "seen": "2026-10-02"
+  },
+  "arxiv:2608.11907": {
+    "kept": true,
+    "seen": "2026-12-21"
   },
   "arxiv:2608.12334": {
     "kept": true,
@@ -3546,6 +3574,10 @@
   "arxiv:2609.02459": {
     "kept": true,
     "seen": "2026-11-05"
+  },
+  "arxiv:2609.02652": {
+    "kept": false,
+    "seen": "2026-12-21"
   },
   "arxiv:2609.02766": {
     "kept": false,
@@ -8799,6 +8831,10 @@
     "kept": true,
     "seen": "2026-10-30"
   },
+  "arxiv:2610.39070": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
   "arxiv:2610.39182": {
     "kept": true,
     "seen": "2026-10-30"
@@ -9858,6 +9894,10 @@
   "arxiv:2611.13150": {
     "kept": true,
     "seen": "2026-11-11"
+  },
+  "arxiv:2611.13217": {
+    "kept": true,
+    "seen": "2026-12-21"
   },
   "arxiv:2611.13218": {
     "kept": true,
@@ -13683,6 +13723,114 @@
     "kept": false,
     "seen": "2026-12-18"
   },
+  "arxiv:2612.29645": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.29722": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.29861": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.29963": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30014": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30044": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30148": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30162": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30189": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30197": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30229": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30271": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30279": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30302": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30317": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30496": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30546": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30575": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30580": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30583": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30709": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.30813": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.31031": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.31107": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.31173": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.31328": {
+    "kept": true,
+    "seen": "2026-12-21"
+  },
+  "arxiv:2612.31361": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
   "ghrel:UKGovernmentBEIS/inspect_ai:0.3.278": {
     "kept": true,
     "seen": "2026-10-10"
@@ -16703,6 +16851,10 @@
     "kept": false,
     "seen": "2026-12-20"
   },
+  "hn:50970628": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
   "hn:50971112": {
     "kept": false,
     "seen": "2026-12-20"
@@ -16718,6 +16870,58 @@
   "hn:50973966": {
     "kept": false,
     "seen": "2026-12-20"
+  },
+  "hn:50976255": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "hn:50976694": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "hn:50977005": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "hn:50980473": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "hn:50980549": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "hn:50980867": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "hn:50983207": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "hn:50983657": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "hn:50983734": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "hn:50984048": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "hn:50984133": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "hn:50984921": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
+  "hn:50988103": {
+    "kept": false,
+    "seen": "2026-12-21"
   },
   "pypi:deepeval:4.2.3": {
     "kept": false,
@@ -16899,6 +17103,10 @@
     "kept": false,
     "seen": "2026-11-13"
   },
+  "repo:CallMeGuLab/dsh-purge-safe": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
   "repo:DSH-APP/DSHA": {
     "kept": false,
     "seen": "2026-11-11"
@@ -17071,6 +17279,10 @@
     "kept": true,
     "seen": "2026-12-05"
   },
+  "repo:miuuyy/Octopus-SI-OS": {
+    "kept": false,
+    "seen": "2026-12-21"
+  },
   "repo:mmparko/dsh-purge": {
     "kept": false,
     "seen": "2026-11-09"
@@ -17086,6 +17298,10 @@
   "repo:phone-harness/phone-harness": {
     "kept": true,
     "seen": "2026-11-02"
+  },
+  "repo:reacher-z/Awesome-CUA": {
+    "kept": false,
+    "seen": "2026-12-21"
   },
   "repo:shaobeichen/dsh-pocket": {
     "kept": false,

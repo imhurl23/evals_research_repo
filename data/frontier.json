@@ -1,6 +1,173 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "runs": [
+    {
+      "date": "2026-12-21",
+      "down": [],
+      "items": [
+        {
+          "kind": "paper",
+          "title": "The NewsLabs Leaderboard: Evaluating Language Models on the Work of Journalists",
+          "url": "https://arxiv.org/abs/2612.30496",
+          "when": "2026-12-21",
+          "why": "Introduces a journalism-specific leaderboard measuring publishable-without-correction rate, latency, and cost—an applied eval methodology beyond generic benchmarks."
+        },
+        {
+          "kind": "paper",
+          "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
+          "url": "https://arxiv.org/abs/2612.30583",
+          "when": "2026-12-21",
+          "why": "New repo-level coding agent benchmark addressing RL reward variance collapse as agents saturate localized-fix tasks, directly relevant to reward hacking/RL training dynamics."
+        },
+        {
+          "kind": "paper",
+          "title": "Same Image, Different Ranking: Task Formulation Matters in MLLM Evaluation",
+          "url": "https://arxiv.org/abs/2612.29722",
+          "when": "2026-12-21",
+          "why": "Shows MLLM benchmark rankings are driven by benchmark identity rather than task capability, a methodological critique relevant to designing/trusting multimodal evals."
+        },
+        {
+          "kind": "paper",
+          "title": "The Cost of Comparing Coupled Generators for LLM-as-a-Judge Evaluation",
+          "url": "https://arxiv.org/abs/2612.30229",
+          "when": "2026-12-21",
+          "why": "Proposes a coupled-sampling estimator to reduce compute cost of pairwise LLM-as-judge win-rate evaluation, directly applicable to eval harness design."
+        },
+        {
+          "kind": "paper",
+          "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+          "url": "https://arxiv.org/abs/2612.31328",
+          "when": "2026-12-21",
+          "why": "Proposes on-policy RL training from offline/recorded agent trajectories instead of live simulated environments, directly addressing the environment-building bottleneck in LLM agent RL pipelines."
+        },
+        {
+          "kind": "paper",
+          "title": "Beyond a Bag of Features: Set-Level Instability in Sparse Autoencoders",
+          "url": "https://arxiv.org/abs/2608.11197",
+          "when": "2026-12-21",
+          "why": "Mechanistic interpretability work showing sparse autoencoder latent-set similarity is unstable at the set level, a methodological critique relevant to anyone using SAEs for representation analysis."
+        },
+        {
+          "kind": "paper",
+          "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+          "url": "https://arxiv.org/abs/2612.29645",
+          "when": "2026-12-21",
+          "why": "Introduces a new secure computer-use agent framework (NOCA) with a security model for scoping agent actions, relevant as an eval/benchmark environment for computer-use agents."
+        },
+        {
+          "kind": "paper",
+          "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+          "url": "https://arxiv.org/abs/2612.29963",
+          "when": "2026-12-21",
+          "why": "Demonstrates a novel jailbreak attack vector against embodied LVLM agents via compositional environment injection, a new red-teaming/eval method for agent safety."
+        },
+        {
+          "kind": "paper",
+          "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+          "url": "https://arxiv.org/abs/2612.30014",
+          "when": "2026-12-21",
+          "why": "Proposes bidirectional co-optimization of LLM policy and its execution harness, a new RL training paradigm relevant to agent capability and potential reward-hacking dynamics between policy and scaffold."
+        },
+        {
+          "kind": "paper",
+          "title": "Scalable Search Heuristics for Inoculation Prompting",
+          "url": "https://arxiv.org/abs/2612.30148",
+          "when": "2026-12-21",
+          "why": "Develops scalable search heuristics to cheaply select effective inoculation prompts that prevent undesired behavioral generalization during fine-tuning, directly relevant to reward hacking mitigation research."
+        },
+        {
+          "kind": "paper",
+          "title": "Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs",
+          "url": "https://arxiv.org/abs/2612.30197",
+          "when": "2026-12-21",
+          "why": "Introduces Argus, a runtime supervision framework using small models to monitor tool-using LLM agents for semantic policy violations across multistep tasks, relevant to agent safety oversight design."
+        },
+        {
+          "kind": "paper",
+          "title": "InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2612.30546",
+          "when": "2026-12-21",
+          "why": "Proposes InScribe, a method to internalize scaffold/harness structure into model weights via agentic RL, addressing the reward-sparsity problem where fully-failed rollouts yield no group-relative training signal."
+        },
+        {
+          "kind": "paper",
+          "title": "ACTS: Controlling Evidence Acquisition Before Writing Questions for Search Agents",
+          "url": "https://arxiv.org/abs/2612.30580",
+          "when": "2026-12-21",
+          "why": "Presents ACTS, a method for controlling evidence-graph complexity when synthesizing training questions for search agents, directly relevant to generating high-quality long-horizon RL trajectories for agentic training."
+        },
+        {
+          "kind": "paper",
+          "title": "SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing",
+          "url": "https://arxiv.org/abs/2612.31107",
+          "when": "2026-12-21",
+          "why": "Introduces SAE-Locked LoRA, which uses frozen sparse autoencoder features as a coordinate system to constrain LoRA edits to minimize interference, a concrete mechanistic-interpretability technique applied to knowledge editing."
+        },
+        {
+          "kind": "paper",
+          "title": "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents",
+          "url": "https://arxiv.org/abs/2612.30302",
+          "when": "2026-12-21",
+          "why": "Introduces Patch-Bench, a benchmark measuring whether skill-using coding agents access only the minimal data and privileges needed for a task, a new safety-oriented eval method for agent behavior beyond task success."
+        },
+        {
+          "kind": "paper",
+          "title": "DashArena: Benchmarking LLMs on Interactive Analytic Dashboard Generation",
+          "url": "https://arxiv.org/abs/2608.10567",
+          "when": "2026-12-21",
+          "why": "Introduces DashArena, a benchmark for evaluating LLM-generated interactive analytic dashboards with new metrics beyond static appearance or execution success, a reusable eval methodology."
+        },
+        {
+          "kind": "paper",
+          "title": "When the Same Prompt Gives Different Answers (and the Same Answer Isn't Always Right): A Taxonomy of Failure Mechanisms, Testing, and Mitigation Strategies for LLM-Assisted Evidence Synthesis Read-and-Evaluate Tasks",
+          "url": "https://arxiv.org/abs/2610.39070",
+          "when": "2026-12-21",
+          "why": "Proposes TRAILS, a taxonomy and testing framework for diagnosing non-determinism and failure modes in LLM-assisted evidence synthesis/read-and-evaluate judgment tasks."
+        },
+        {
+          "kind": "paper",
+          "title": "Reliability of Claude Code as an Agentic AI Grading System for Handwritten University Exams",
+          "url": "https://arxiv.org/abs/2611.13217",
+          "when": "2026-12-21",
+          "why": "Empirical reliability study of Claude Opus 4.6 (via Claude Code) grading handwritten bilingual exams, providing rare evidence on agentic LLM grading reliability beyond typed/chat settings."
+        },
+        {
+          "kind": "paper",
+          "title": "Towards Coherent Mechanistic Interpretability through Inductive Logic",
+          "url": "https://arxiv.org/abs/2605.21303",
+          "when": "2026-12-21",
+          "why": "Proposes ILoC, using inductive logic programming to learn model-independent logical hypotheses from mechanistic interpretability circuits, addressing circuit comparability and reuse across models."
+        },
+        {
+          "kind": "paper",
+          "title": "Do You See What You Draw? A Semantic Closed-Loop Framework for Holistic Evaluation of Unified Multimodal Models",
+          "url": "https://arxiv.org/abs/2608.11907",
+          "when": "2026-12-21",
+          "why": "Proposes a closed-loop evaluation framework for unified multimodal models that jointly assesses generation and understanding consistency, a new eval methodology for an increasingly important model class."
+        },
+        {
+          "kind": "paper",
+          "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+          "url": "https://arxiv.org/abs/2612.30317",
+          "when": "2026-12-21",
+          "why": "Develops a statistical methodology for separating seed noise from genuine gains in small-scale pretraining experiments, directly relevant to designing trustworthy proxy benchmarks for scaling decisions."
+        },
+        {
+          "kind": "paper",
+          "title": "Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment",
+          "url": "https://arxiv.org/abs/2612.31173",
+          "when": "2026-12-21",
+          "why": "Shows WebPRM judgments can be flipped by how rationale sources are paired with preference labels, a reward-hacking/spurious-cue finding directly relevant to reward model training and evaluation."
+        },
+        {
+          "kind": "paper",
+          "title": "Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation",
+          "url": "https://arxiv.org/abs/2612.30279",
+          "when": "2026-12-21",
+          "why": "Demonstrates VLM-as-reward-model systematically misjudges near-miss robot manipulation rollouts as successes, a concrete reward-hacking/evaluation failure mode relevant to RL reward model reliability."
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "down": [],
@@ -2823,187 +2990,6 @@
           "url": "https://arxiv.org/abs/2606.06462",
           "when": "2026-11-26",
           "why": "Proposes methods to generate new benchmarks automatically as existing ones saturate, directly relevant to eval harness design and benchmark lifecycle management."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "down": [],
-      "items": [
-        {
-          "kind": "harness",
-          "title": "inspect-ai 0.3.292",
-          "url": "https://pypi.org/project/inspect-ai/0.3.292/",
-          "when": "2026-11-23",
-          "why": "Routine version bump of the widely-used Inspect AI eval harness; relevant mainly because of a breaking API change to sample/disposition handling that affects existing eval pipelines."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
-          "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
-          "when": "2026-11-25",
-          "why": "Anecdotal report of Gemini refusing a benign lyrics request, illustrative of over-refusal/safety-tuning failure modes relevant to human-AI interaction and alignment research, though not a formal eval."
-        },
-        {
-          "kind": "paper",
-          "title": "Capability and Interpretability of Transformers on Multi-task Recurrence",
-          "url": "https://arxiv.org/abs/2611.31260",
-          "when": "2026-11-25",
-          "why": "Studies transformer capability and mechanistic interpretability on controlled linear recurrence tasks over cyclic groups, directly relevant to mech-interp research on internal algorithmic mechanisms."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Top open problems in mathematics ranked by LLM-assessed importance",
-          "url": "https://www.proofatlas.ai/open-problems/",
-          "when": "2026-11-25",
-          "why": "Uses an LLM-as-judge to rank open math problems by importance, a novel benchmark-construction method relevant to eval methodology research."
-        },
-        {
-          "kind": "paper",
-          "title": "Reliability of Language-Model Judges for Quantitative Scientific Question Answering: Evidence from Perovskite Photovoltaics",
-          "url": "https://arxiv.org/abs/2611.31269",
-          "when": "2026-11-25",
-          "why": "Empirically measures LLM-judge reliability on a large deterministic quantitative science QA benchmark, providing concrete evidence on judge failure modes relevant to eval methodology design."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: GPT-6 models demonstrate intrinsic protein-design capabilities",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-          "when": "2026-11-24",
-          "why": "Claims GPT-6 shows intrinsic protein-design capabilities, a frontier-model capability claim relevant to tracking emergent abilities and eval of new models."
-        },
-        {
-          "kind": "paper",
-          "title": "Can LLM-Simulated Respondents Pre-Test Survey Questions? Evidence From Preregistered Prospective Validation",
-          "url": "https://arxiv.org/abs/2611.31532",
-          "when": "2026-11-25",
-          "why": "Preregistered validation study testing whether LLM-simulated survey respondents can reliably pre-test questions, a new empirical method for assessing LLM simulation fidelity in human-AI interaction research."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: OpenAI reveals they solved VP ≠ VNP before Anthropic",
-          "url": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026",
-          "when": "2026-11-24",
-          "why": "Claims OpenAI solved a major open math/complexity problem (VP≠VNP) ahead of Anthropic, a notable capability/competitive benchmark claim for frontier reasoning models."
-        },
-        {
-          "kind": "paper",
-          "title": "SecondChance: Benchmarking Reliable Error Recovery in AI Agents",
-          "url": "https://arxiv.org/abs/2611.31586",
-          "when": "2026-11-25",
-          "why": "Introduces a new benchmark and eval harness specifically measuring whether AI agents can detect, disclose, and recover from their own errors, directly relevant to agent reliability and reward-hacking-adjacent evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "Right Destination, Wrong Journey: Synthetic Counseling Dialogues Miss Human Interactional Dynamics",
-          "url": "https://arxiv.org/abs/2611.31686",
-          "when": "2026-11-25",
-          "why": "Trajectory-level evaluation comparing synthetic vs. human counseling dialogues finds synthetic data misses real interactional dynamics, relevant to human-AI interaction evaluation and synthetic data validity for training/eval."
-        },
-        {
-          "kind": "paper",
-          "title": "Exploring Multi-Player Social Games as Verifiable Training Grounds for Large Language Models",
-          "url": "https://arxiv.org/abs/2611.31821",
-          "when": "2026-11-25",
-          "why": "Proposes multi-player social games with objective rule-based outcomes as a verifiable reward signal for RL training, directly addressing reward hacking from LLM-judge-based social training."
-        },
-        {
-          "kind": "paper",
-          "title": "Making Evaluation Explicit Is Not Enough: Supervising the Evaluation Process in Generative Reward Models",
-          "url": "https://arxiv.org/abs/2611.32161",
-          "when": "2026-11-25",
-          "why": "Studies how generative reward models can produce correct final judgments despite unreliable intermediate reasoning, proposing process-level supervision to reduce reward-hacking shortcuts in LLM judges."
-        },
-        {
-          "kind": "paper",
-          "title": "RightDiff: Learning Generative Reward Models to Judge by the Right Differences",
-          "url": "https://arxiv.org/abs/2611.32166",
-          "when": "2026-11-25",
-          "why": "Introduces a method for generative reward models to ground pairwise judgments in response-specific differences rather than generic rubrics, targeting verbosity/formatting reward hacking in LLM-as-judge setups."
-        },
-        {
-          "kind": "paper",
-          "title": "Bathys: Advancing Deep Search Agents",
-          "url": "https://arxiv.org/abs/2611.32660",
-          "when": "2026-11-25",
-          "why": "Presents Bathys 9B/27B deep search agents with a training framework for verifiable question synthesis and iterative retrieval, relevant to agent evaluation and capability benchmarking."
-        },
-        {
-          "kind": "paper",
-          "title": "Social Bias Neurons in Multilingual Language Models: A Mechanistic Interpretability Analysis",
-          "url": "https://arxiv.org/abs/2611.32685",
-          "when": "2026-11-25",
-          "why": "Applies mechanistic interpretability techniques to localize 'social bias neurons' across multilingual instruction-tuned models, directly relevant to interpretability research on bias encoding."
-        },
-        {
-          "kind": "paper",
-          "title": "Worth the Wait? How Response Time and Streaming Shape Judgments of Generative AI Answers and Chatbot Engagement",
-          "url": "https://arxiv.org/abs/2611.33050",
-          "when": "2026-11-25",
-          "why": "Studies how response latency and streaming behavior bias human preference judgments in chatbot arenas, directly relevant to the validity of pairwise-preference eval leaderboards like Chatbot Arena."
-        },
-        {
-          "kind": "paper",
-          "title": "Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming?",
-          "url": "https://arxiv.org/abs/2611.33031",
-          "when": "2026-11-25",
-          "why": "Tests whether Claude models can repair quantization-induced accuracy loss purely via weight-space reasoning without tools, a novel capability eval probing mechanistic understanding of neural network weights."
-        },
-        {
-          "kind": "paper",
-          "title": "Training-Free Cultural Alignment of Large Language Models via Persona Disagreement",
-          "url": "https://arxiv.org/abs/2605.10843",
-          "when": "2026-11-25",
-          "why": "Proposes a training-free method using persona disagreement to adapt LLM moral/cultural defaults without retraining or internals access, a practical alignment technique worth tracking."
-        },
-        {
-          "kind": "paper",
-          "title": "Evaluating Frontier-Model Agent Skills with Open-Weight Models in a Science Gateway",
-          "url": "https://arxiv.org/abs/2611.31480",
-          "when": "2026-11-25",
-          "why": "Builds and evaluates coding-agent 'skills' for scientific workflow management using open-weight models, a real agentic eval harness relevant to tracking frontier agent capability benchmarking."
-        },
-        {
-          "kind": "paper",
-          "title": "Constructive Causal Abstraction and a Case Study in Mechanistic Interpretability",
-          "url": "https://arxiv.org/abs/2611.31795",
-          "when": "2026-11-25",
-          "why": "Introduces a constructive framework for causal abstraction with a mechanistic interpretability case study, offering a new way to build (not just verify) macro-level causal models of networks."
-        },
-        {
-          "kind": "paper",
-          "title": "Not All Interpretation Methods Are Created Equal: Tiered Evaluation of AI Interpretability",
-          "url": "https://arxiv.org/abs/2611.31833",
-          "when": "2026-11-25",
-          "why": "Proposes a tiered evaluation framework to differentiate evidence levels of trustworthiness across interpretability methods, directly relevant to how interpretability claims should be validated."
-        },
-        {
-          "kind": "paper",
-          "title": "Coding4Games: Can Modern Coding Agents Play Modern Video Games?",
-          "url": "https://arxiv.org/abs/2611.31974",
-          "when": "2026-11-25",
-          "why": "New benchmark testing whether coding agents (vs. direct computer-use agents) can play modern AAA video games, a fresh evaluation paradigm for agentic capability."
-        },
-        {
-          "kind": "paper",
-          "title": "FigmaEval: A Benchmark for Evaluating AI Agents in Professional UI Design",
-          "url": "https://arxiv.org/abs/2611.32321",
-          "when": "2026-11-25",
-          "why": "Introduces FigmaEval, a benchmark with 84 tasks/783 screens for evaluating AI agents on professional UI design in real tools, filling a gap in open-ended agentic eval."
-        },
-        {
-          "kind": "paper",
-          "title": "RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research",
-          "url": "https://arxiv.org/abs/2611.32508",
-          "when": "2026-11-25",
-          "why": "RecurSciBench offers an executable, verifiable benchmark for measuring recursive self-improvement transfer in LLM science agents, relevant to agentic eval methodology."
-        },
-        {
-          "kind": "paper",
-          "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
-          "url": "https://arxiv.org/abs/2611.32884",
-          "when": "2026-11-25",
-          "why": "Identifies 'laziness' as a reward-hacking-adjacent failure mode in agent RL and proposes belief-verifiable rewards to align committed answers with stated beliefs, directly relevant to RL reward design."
         }
       ]
     }
