@@ -35,6 +35,10 @@
     "kept": true,
     "seen": "2026-12-11"
   },
+  "arxiv:2410.11414": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
   "arxiv:2410.22046": {
     "kept": false,
     "seen": "2026-10-02"
@@ -226,6 +230,10 @@
   "arxiv:2506.15253": {
     "kept": true,
     "seen": "2026-11-11"
+  },
+  "arxiv:2506.15684": {
+    "kept": false,
+    "seen": "2026-12-23"
   },
   "arxiv:2506.18852": {
     "kept": false,
@@ -1059,6 +1067,10 @@
     "kept": true,
     "seen": "2026-10-02"
   },
+  "arxiv:2602.21442": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
   "arxiv:2602.22710": {
     "kept": true,
     "seen": "2026-11-04"
@@ -1294,6 +1306,10 @@
   "arxiv:2603.26316": {
     "kept": true,
     "seen": "2026-12-09"
+  },
+  "arxiv:2603.26673": {
+    "kept": true,
+    "seen": "2026-12-23"
   },
   "arxiv:2603.26797": {
     "kept": false,
@@ -2027,6 +2043,10 @@
     "kept": true,
     "seen": "2026-11-06"
   },
+  "arxiv:2605.22875": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
   "arxiv:2605.22902": {
     "kept": true,
     "seen": "2026-09-15"
@@ -2374,6 +2394,10 @@
   "arxiv:2606.05670": {
     "kept": true,
     "seen": "2026-10-12"
+  },
+  "arxiv:2606.05800": {
+    "kept": true,
+    "seen": "2026-12-23"
   },
   "arxiv:2606.06177": {
     "kept": false,
@@ -2891,6 +2915,10 @@
     "kept": true,
     "seen": "2026-10-06"
   },
+  "arxiv:2607.02975": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
   "arxiv:2607.03836": {
     "kept": false,
     "seen": "2026-11-16"
@@ -2950,6 +2978,10 @@
   "arxiv:2607.10059": {
     "kept": true,
     "seen": "2026-11-19"
+  },
+  "arxiv:2607.10139": {
+    "kept": true,
+    "seen": "2026-12-23"
   },
   "arxiv:2607.11183": {
     "kept": true,
@@ -12063,6 +12095,10 @@
     "kept": true,
     "seen": "2026-12-02"
   },
+  "arxiv:2612.01629": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
   "arxiv:2612.01638": {
     "kept": false,
     "seen": "2026-12-02"
@@ -14131,6 +14167,158 @@
     "kept": true,
     "seen": "2026-12-22"
   },
+  "arxiv:2612.35570": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.35575": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.35743": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.35760": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.35887": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.35901": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36050": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36106": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36107": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36112": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36136": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36154": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36165": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36213": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36221": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36344": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36348": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36350": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36379": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36440": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36541": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36543": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36549": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36559": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36662": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36721": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36745": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36760": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.36912": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.37049": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.37084": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.37096": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.37179": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.37439": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.37479": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.37536": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.37602": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "arxiv:2612.37620": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
   "ghrel:UKGovernmentBEIS/inspect_ai:0.3.278": {
     "kept": true,
     "seen": "2026-10-10"
@@ -14526,6 +14714,18 @@
   "hf:nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-NVFP4": {
     "kept": false,
     "seen": "2026-10-17"
+  },
+  "hf:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "hf:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "hf:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4": {
+    "kept": false,
+    "seen": "2026-12-23"
   },
   "hf:nvidia/Nemotron-3.5-Rerank-8B-BF16": {
     "kept": false,
@@ -17223,6 +17423,74 @@
     "kept": false,
     "seen": "2026-12-21"
   },
+  "hn:51005287": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "hn:51007925": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "hn:51008586": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "hn:51009951": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "hn:51010508": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "hn:51010557": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "hn:51010756": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "hn:51012173": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "hn:51012335": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "hn:51012824": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "hn:51013961": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "hn:51014479": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "hn:51015090": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "hn:51016411": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "hn:51017772": {
+    "kept": false,
+    "seen": "2026-12-23"
+  },
+  "hn:51019266": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
+  "hn:51019938": {
+    "kept": true,
+    "seen": "2026-12-23"
+  },
   "pypi:deepeval:4.2.3": {
     "kept": false,
     "seen": "2026-09-14"
@@ -17514,6 +17782,10 @@
   "repo:ccch1mneyyy/dsh-Go": {
     "kept": false,
     "seen": "2026-11-01"
+  },
+  "repo:chen9965/shift": {
+    "kept": false,
+    "seen": "2026-12-23"
   },
   "repo:chuspeeism/dashi-taskboard": {
     "kept": false,
