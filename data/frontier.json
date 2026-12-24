@@ -1,6 +1,152 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "runs": [
+    {
+      "date": "2026-12-24",
+      "down": [],
+      "items": [
+        {
+          "kind": "chatter",
+          "title": "HN: Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "when": "2026-12-24",
+          "why": "Nvidia's Nemotron Dory2.0 4B uses a looped/recurrent architecture claimed to match much larger Gemma and Qwen models, a notable architecture-efficiency result worth checking against standard benchmarks."
+        },
+        {
+          "kind": "paper",
+          "title": "Multilingual LLM Judges Reward Agreement with the Prompt's Language",
+          "url": "https://arxiv.org/abs/2612.39126",
+          "when": "2026-12-24",
+          "why": "Controlled study showing LLM-as-judge preference scores track the prompt's language rather than content quality, a methodological flaw relevant to cross-lingual eval harness design."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Neon vs. Opus: we measured what benchmarks can't tell you",
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "when": "2026-12-23",
+          "why": "A head-to-head comparison of Neon vs Opus arguing standard benchmarks fail to capture real differences, relevant to researchers interested in benchmark validity and eval methodology gaps."
+        },
+        {
+          "kind": "paper",
+          "title": "Investigating Shared Safety Representations Across Languages and Modalities via Mechanistic Interpretability",
+          "url": "https://arxiv.org/abs/2612.39152",
+          "when": "2026-12-24",
+          "why": "Mechanistic interpretability study probing whether safety alignment creates a shared cross-lingual/cross-modal subspace in multimodal models, directly relevant to interpretability research."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Anthropic's \"shadow company\" of AI agents",
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+          "when": "2026-12-23",
+          "why": "Discussion of Anthropic running a 'shadow company' of autonomous AI agents internally, directly relevant to human-AI interaction and agentic deployment research."
+        },
+        {
+          "kind": "paper",
+          "title": "The Limits of PCA for Interpreting Binary Human Preferences",
+          "url": "https://arxiv.org/abs/2612.38089",
+          "when": "2026-12-24",
+          "why": "Tests whether PCA on reward-model representation differences actually recovers interpretable preference factors like clarity or safety, a reward-modeling interpretability method with direct bearing on reward hacking diagnostics."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "when": "2026-12-23",
+          "why": "HN discussion on Claude 5.6 removing guaranteed structured/JSON output mode and charging for failed generations, a capability regression directly affecting eval harnesses and tool-use benchmarks that rely on reliable structured outputs."
+        },
+        {
+          "kind": "paper",
+          "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+          "url": "https://arxiv.org/abs/2612.38990",
+          "when": "2026-12-24",
+          "why": "A new multi-agent adversarial harness measuring whether LLM agents behave differently under evaluation awareness (Hawthorne effect), directly relevant to eval validity and strategic/reward-hacking behavior."
+        },
+        {
+          "kind": "paper",
+          "title": "$\\tau^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+          "url": "https://arxiv.org/abs/2506.07982",
+          "when": "2026-12-24",
+          "why": "Introduces a new benchmark and harness for dual-control conversational agents where the user can also act on shared state, filling a gap in existing agent eval suites."
+        },
+        {
+          "kind": "paper",
+          "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+          "url": "https://arxiv.org/abs/2612.38007",
+          "when": "2026-12-24",
+          "why": "Presents a reusable three-level evaluation framework that mines production resolution records as free ground truth for diagnosing errors in deployed multi-agent systems."
+        },
+        {
+          "kind": "paper",
+          "title": "Capabilities of Gemini 4 in Medicine",
+          "url": "https://arxiv.org/abs/2612.38225",
+          "when": "2026-12-24",
+          "why": "Evaluates a new frontier model (Gemini 4) on real-world medical workflows including EHR retrieval, multimodal reasoning, and clinical tool use, extending eval beyond static benchmarks."
+        },
+        {
+          "kind": "paper",
+          "title": "Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents",
+          "url": "https://arxiv.org/abs/2612.38804",
+          "when": "2026-12-24",
+          "why": "Introduces 'Agentic Sentinel,' a runtime monitoring framework for detecting and correcting goal/intent drift in LLM agents, relevant as a safety eval/monitoring tool."
+        },
+        {
+          "kind": "paper",
+          "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
+          "url": "https://arxiv.org/abs/2612.39085",
+          "when": "2026-12-24",
+          "why": "Shows that deleting an LLM agent's memory can paradoxically leak more privacy than retaining it by breaking consistency against linking adversaries, a novel human-AI interaction/privacy finding."
+        },
+        {
+          "kind": "paper",
+          "title": "The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains",
+          "url": "https://arxiv.org/abs/2612.39507",
+          "when": "2026-12-24",
+          "why": "Audits 20 agent benchmarks with a human-verified Oracle and finds official graders reject 31% of valid solutions, directly quantifying Goodharting and inflated optimization gains in agentic eval pipelines."
+        },
+        {
+          "kind": "paper",
+          "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+          "url": "https://arxiv.org/abs/2612.37946",
+          "when": "2026-12-24",
+          "why": "Proposes information-flow control defenses against prompt infection propagating across multi-agent LLM systems, extending work like FIDES/CaMeL on agentic security."
+        },
+        {
+          "kind": "paper",
+          "title": "Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)",
+          "url": "https://arxiv.org/abs/2612.39595",
+          "when": "2026-12-24",
+          "why": "Theoretical analysis of when sparse/regularized autoencoders recover identifiable principal components, directly bearing on interpretability claims made about SAEs used in mech interp."
+        },
+        {
+          "kind": "paper",
+          "title": "WSDM Cup: Writing Agents for Community Notes",
+          "url": "https://arxiv.org/abs/2612.39668",
+          "when": "2026-12-24",
+          "why": "A competition benchmark for LLM agents writing Community Notes, testing human-AI collaborative fact-checking generation and rating dynamics."
+        },
+        {
+          "kind": "paper",
+          "title": "ACE: Self-Evolving LLM Coding Framework via Adversarial Unit Test Generation and Preference Optimization",
+          "url": "https://arxiv.org/abs/2605.16299",
+          "when": "2026-12-24",
+          "why": "Introduces adversarial unit-test generation with preference optimization to counter solver-verifier reward hacking in coding agents as they get stronger."
+        },
+        {
+          "kind": "paper",
+          "title": "Training Variability as a Threat to Conclusion Validity: A Variance-Aware Evaluation Methodology Illustrated on the CPC18 Choice Prediction Benchmark",
+          "url": "https://arxiv.org/abs/2612.38976",
+          "when": "2026-12-24",
+          "why": "Introduces a variance-aware evaluation methodology using shared-seed factorial runs to separate randomness sources from true effects, a transferable statistical rigor technique for benchmark/model-comparison validity relevant to LLM eval practice."
+        },
+        {
+          "kind": "paper",
+          "title": "Finding the Zeitgeist in Time Series Foundation Models",
+          "url": "https://arxiv.org/abs/2612.39630",
+          "when": "2026-12-24",
+          "why": "First large-scale application of sparse autoencoders to interpret internal representations of time series foundation models, extending mech-interp SAE methodology beyond language/vision domains."
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "down": [],
