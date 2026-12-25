@@ -1367,6 +1367,10 @@
     "kept": false,
     "seen": "2026-10-30"
   },
+  "arxiv:2604.01128": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
   "arxiv:2604.01151": {
     "kept": true,
     "seen": "2026-10-02"
@@ -2151,6 +2155,10 @@
     "kept": false,
     "seen": "2026-11-11"
   },
+  "arxiv:2605.26161": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
   "arxiv:2605.26279": {
     "kept": false,
     "seen": "2026-10-12"
@@ -2715,6 +2723,10 @@
     "kept": true,
     "seen": "2026-10-26"
   },
+  "arxiv:2606.21126": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
   "arxiv:2606.21666": {
     "kept": true,
     "seen": "2026-11-13"
@@ -3058,6 +3070,10 @@
   "arxiv:2607.17674": {
     "kept": true,
     "seen": "2026-12-18"
+  },
+  "arxiv:2607.17782": {
+    "kept": false,
+    "seen": "2026-12-25"
   },
   "arxiv:2607.18068": {
     "kept": true,
@@ -7862,6 +7878,10 @@
   "arxiv:2610.22894": {
     "kept": true,
     "seen": "2026-10-19"
+  },
+  "arxiv:2610.23060": {
+    "kept": false,
+    "seen": "2026-12-25"
   },
   "arxiv:2610.23181": {
     "kept": true,
@@ -14451,6 +14471,118 @@
     "kept": true,
     "seen": "2026-12-24"
   },
+  "arxiv:2612.39779": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.39880": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40235": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40318": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40361": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40380": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40391": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40399": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40457": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40512": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40584": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40629": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40634": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40659": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40707": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40708": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40728": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40730": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40841": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40958": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40974": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.40984": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.41009": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.41020": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.41118": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.41246": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.41344": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "arxiv:2612.41429": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
   "ghrel:UKGovernmentBEIS/inspect_ai:0.3.278": {
     "kept": true,
     "seen": "2026-10-10"
@@ -17675,6 +17807,10 @@
     "kept": false,
     "seen": "2026-12-24"
   },
+  "hn:51028616": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
   "hn:51028795": {
     "kept": true,
     "seen": "2026-12-24"
@@ -17694,6 +17830,22 @@
   "hn:51034514": {
     "kept": false,
     "seen": "2026-12-24"
+  },
+  "hn:51036911": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "hn:51042083": {
+    "kept": true,
+    "seen": "2026-12-25"
+  },
+  "hn:51042829": {
+    "kept": false,
+    "seen": "2026-12-25"
+  },
+  "hn:51043481": {
+    "kept": false,
+    "seen": "2026-12-25"
   },
   "pypi:deepeval:4.2.3": {
     "kept": false,
@@ -18130,6 +18282,10 @@
   "repo:yc-software/qm": {
     "kept": false,
     "seen": "2026-09-10"
+  },
+  "repo:yetone/alma": {
+    "kept": false,
+    "seen": "2026-12-25"
   },
   "repo:zai-org/ZCode": {
     "kept": true,

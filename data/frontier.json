@@ -1,6 +1,131 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "runs": [
+    {
+      "date": "2026-12-25",
+      "down": [],
+      "items": [
+        {
+          "kind": "chatter",
+          "title": "HN: OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "when": "2026-12-24",
+          "why": "Discussion of OpenAI Codex blocking original music generation highlights a notable, debated policy-driven refusal behavior relevant to human-AI interaction and alignment-tuning side effects."
+        },
+        {
+          "kind": "paper",
+          "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+          "url": "https://arxiv.org/abs/2612.39779",
+          "when": "2026-12-25",
+          "why": "Introduces an open toolkit and public leaderboard that ranks LLMs via peer review (bidirectional anonymous pairwise judging across all models) to counter self-preference bias in LLM-as-judge evaluation."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+          "when": "2026-12-23",
+          "why": "An independent third-party assessment of worst-case misalignment risk in Anthropic's models, directly relevant to safety evaluation methodology."
+        },
+        {
+          "kind": "paper",
+          "title": "Data-Centric Reward Model Debiasing via Annotation Auditing",
+          "url": "https://arxiv.org/abs/2612.40318",
+          "when": "2026-12-25",
+          "why": "Proposes annotation-auditing methods to detect and remove superficial-attribute biases (length, formatting) in reward model training data, directly addressing reward hacking root causes in RLHF."
+        },
+        {
+          "kind": "paper",
+          "title": "When Wrong Answers Sound Coherent: Evaluating Answer-Conditioned Explanatory Generation in LLMs",
+          "url": "https://arxiv.org/abs/2612.40512",
+          "when": "2026-12-25",
+          "why": "Introduces Answer-Conditioned Trace Probing, an evaluation protocol testing whether LLM explanations remain coherent-sounding even when justifying incorrect answers, relevant to faithfulness/interpretability evaluation."
+        },
+        {
+          "kind": "paper",
+          "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+          "url": "https://arxiv.org/abs/2612.40707",
+          "when": "2026-12-25",
+          "why": "Presents an autonomous pipeline that converts plain-language requests into verified, executable agent benchmarks, a reusable eval-generation tool addressing the costly manual construction of agent benchmarks."
+        },
+        {
+          "kind": "paper",
+          "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+          "url": "https://arxiv.org/abs/2612.41429",
+          "when": "2026-12-25",
+          "why": "Audits whether LLM-as-judge biases (position, majority, authority, self-preference) propagate into distilled 'decision model' judges that output probabilities directly, relevant to judge reliability research."
+        },
+        {
+          "kind": "paper",
+          "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+          "url": "https://arxiv.org/abs/2612.40708",
+          "when": "2026-12-25",
+          "why": "Introduces FoFBench, a 720-instance benchmark testing whether LLM agents resort to unsafe actions when legitimate reward paths are blocked, directly targeting reward hacking/safety boundary behavior."
+        },
+        {
+          "kind": "paper",
+          "title": "PaperRecon: Characterizing Scientific Writing Capabilities of AI Agents through Paper Reconstruction",
+          "url": "https://arxiv.org/abs/2604.01128",
+          "when": "2026-12-25",
+          "why": "Proposes PaperRecon, a benchmark that characterizes AI agents' scientific writing ability via paper reconstruction rather than coarse review scores, a new evaluation method for agentic research-writing capability."
+        },
+        {
+          "kind": "paper",
+          "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+          "url": "https://arxiv.org/abs/2612.40235",
+          "when": "2026-12-25",
+          "why": "not judged this run — shown by default"
+        },
+        {
+          "kind": "paper",
+          "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+          "url": "https://arxiv.org/abs/2612.40629",
+          "when": "2026-12-25",
+          "why": "Proposes a framework separating informational memory from tool-call authority to prevent memory-poisoning attacks in LLM agents, relevant to agentic safety evaluation and reward-hacking-adjacent exploit surfaces."
+        },
+        {
+          "kind": "paper",
+          "title": "How Visual Encoder Features Shape Interpretations of Ambiguous Figures",
+          "url": "https://arxiv.org/abs/2612.40730",
+          "when": "2026-12-25",
+          "why": "not judged this run — shown by default"
+        },
+        {
+          "kind": "paper",
+          "title": "When Multi-Institutional Dataset Aggregation Masks Shortcut-like Behavior in Foundation Models for Medical Imaging",
+          "url": "https://arxiv.org/abs/2612.40841",
+          "when": "2026-12-25",
+          "why": "not judged this run — shown by default"
+        },
+        {
+          "kind": "paper",
+          "title": "Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty",
+          "url": "https://arxiv.org/abs/2612.41020",
+          "when": "2026-12-25",
+          "why": "not judged this run — shown by default"
+        },
+        {
+          "kind": "paper",
+          "title": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+          "url": "https://arxiv.org/abs/2612.40457",
+          "when": "2026-12-25",
+          "why": "Proposes a dyadic psychological framework for analyzing human-LLM social interaction, directly relevant to human-AI interaction research."
+        },
+        {
+          "kind": "paper",
+          "title": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
+          "url": "https://arxiv.org/abs/2612.40958",
+          "when": "2026-12-25",
+          "why": "Introduces a continual learning benchmark suite measuring forgetting vs plasticity across six capability areas during LLM post-training, a reusable eval harness."
+        },
+        {
+          "kind": "paper",
+          "title": "Group Advantage-Invariance Policy Optimization",
+          "url": "https://arxiv.org/abs/2612.40728",
+          "when": "2026-12-25",
+          "why": "Proposes an RLVR variant addressing how optimizing verifiable rewards alone degrades conversational UX, directly relevant to reward hacking research."
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "down": [],
@@ -2895,187 +3020,6 @@
           "url": "https://arxiv.org/abs/2608.27750",
           "when": "2026-12-02",
           "why": "Uses linear probes on LLM hidden states to detect incorrect tool-calling, combining interpretability techniques with a practical agent-reliability eval tool."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "down": [],
-      "items": [
-        {
-          "kind": "paper",
-          "title": "Latent Safety Probes: Harmful-Input Detection Does Not Validate Behavioural Safety",
-          "url": "https://arxiv.org/abs/2611.38465",
-          "when": "2026-12-01",
-          "why": "Proposes a validation contract showing latent safety probes often fail to predict actual model behavior, directly relevant to mechanistic interpretability and safety evaluation methodology."
-        },
-        {
-          "kind": "paper",
-          "title": "FOLBench: A Logic-Grounded Evaluation Suite for Evaluating Open-Ended Responses using Graph-Based Semantic Metrics on First-Order Logic form of Natural Language",
-          "url": "https://arxiv.org/abs/2611.38479",
-          "when": "2026-12-01",
-          "why": "Introduces a logic-grounded, graph-based metric for scoring open-ended LLM responses as an alternative to BLEU/ROUGE/LLM-judge, a candidate eval method for adoption."
-        },
-        {
-          "kind": "paper",
-          "title": "Rethinking Task Success for Embodied LLM Agents",
-          "url": "https://arxiv.org/abs/2611.38531",
-          "when": "2026-12-01",
-          "why": "Shows ALFWorld's high success rates can be achieved via a near-observation-free scripted policy, exposing benchmark shortcut/reward-hacking vulnerabilities in embodied agent evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "Multi-Head ProbeRM: Rubric-Guided Reward Modeling from Frozen Model Representations",
-          "url": "https://arxiv.org/abs/2611.38668",
-          "when": "2026-12-01",
-          "why": "Proposes a multi-head probing approach for rubric-grounded reward models from frozen representations, relevant to reward modeling and interpretability in RLHF pipelines."
-        },
-        {
-          "kind": "paper",
-          "title": "How Well Do Pre-Generation Answer Error Probes Transfer? Controlled Evidence in Gemma-3",
-          "url": "https://arxiv.org/abs/2611.39575",
-          "when": "2026-12-01",
-          "why": "Tests whether linear probes on Gemma-3 hidden states can predict wrong answers before generation and how well this transfers across QA corpora, directly relevant to mechanistic interpretability probing methodology."
-        },
-        {
-          "kind": "paper",
-          "title": "Context2Agent Bench: Can an AI Agent Learn and Adapt to Changing Business Context?",
-          "url": "https://arxiv.org/abs/2611.40555",
-          "when": "2026-12-01",
-          "why": "A new agent benchmark testing whether agents can learn and adapt to evolving business context from unstructured documents, relevant to agentic eval harness design for human-AI interaction settings."
-        },
-        {
-          "kind": "paper",
-          "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
-          "url": "https://arxiv.org/abs/2611.40844",
-          "when": "2026-12-01",
-          "why": "Introduces a benchmark of long-horizon real-user interaction traces for personal assistant agents, addressing a gap in realistic personalization evaluation data."
-        },
-        {
-          "kind": "paper",
-          "title": "Evaluating Customer Simulators: How Well Do They Mimic Humans?",
-          "url": "https://arxiv.org/abs/2611.41302",
-          "when": "2026-12-01",
-          "why": "Evaluates how well fine-tuned small LMs simulate real customer dialogue turns/conversations, offering metrics relevant to building human-interaction simulators for eval pipelines."
-        },
-        {
-          "kind": "paper",
-          "title": "LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics",
-          "url": "https://arxiv.org/abs/2611.41539",
-          "when": "2026-12-01",
-          "why": "Open-source interactive logit-lens tool for visualizing token-level prediction evolution across training checkpoints, a new mech-interp tool with potential traction."
-        },
-        {
-          "kind": "paper",
-          "title": "T-Lens: Explainable Tool-Call Withholding Beyond Uncertainty",
-          "url": "https://arxiv.org/abs/2611.41747",
-          "when": "2026-12-01",
-          "why": "Proposes an explainable method for LLMs to withhold tool calls beyond simple uncertainty thresholds, tested against the Berkeley Function-Calling Leaderboard, relevant to agent tool-use evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
-          "url": "https://arxiv.org/abs/2611.41883",
-          "when": "2026-12-01",
-          "why": "New agent benchmark (60 audited worlds, exact solver) testing whether LLM agents recognize when information-gathering actions irreversibly foreclose options, relevant to agentic safety/reward-hacking style evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "Abliterated, but Better? Paired Evaluations of Cybersecurity Agents",
-          "url": "https://arxiv.org/abs/2611.40063",
-          "when": "2026-12-01",
-          "why": "Paired evaluation of stock vs 'abliterated' DeepSeek/GLM checkpoints on CVE-Bench and CyberGym, quantifying whether refusal-reduction actually trades off against cybersecurity task performance."
-        },
-        {
-          "kind": "paper",
-          "title": "SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction",
-          "url": "https://arxiv.org/abs/2611.40353",
-          "when": "2026-12-01",
-          "why": "Introduces an execution-guided benchmark/training setup for code agents performing multi-step spreadsheet construction, a new agentic capability eval with verifiable execution grading."
-        },
-        {
-          "kind": "paper",
-          "title": "PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks",
-          "url": "https://arxiv.org/abs/2611.41383",
-          "when": "2026-12-01",
-          "why": "New phone-agent benchmark showing top models hit 98% on existing GUI benchmarks but only 10.5% on everyday multi-app tasks, exposing severe benchmark saturation/validity issues relevant to eval design."
-        },
-        {
-          "kind": "paper",
-          "title": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
-          "url": "https://arxiv.org/abs/2611.41691",
-          "when": "2026-12-01",
-          "why": "Presents a process-agnostic evaluation harness for tool-using LLM agents in manufacturing, characterizing orchestration reliability, failure modes, and cost against exact-match ground truth."
-        },
-        {
-          "kind": "paper",
-          "title": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
-          "url": "https://arxiv.org/abs/2603.29846",
-          "when": "2026-12-01",
-          "why": "New benchmark (SNEAK) measuring strategic communication and information leakage in multi-agent LLM settings, relevant to reward hacking and deceptive/strategic behavior evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "PRISM: A Multi-Dimensional Benchmark for Evaluating LLM Peer Reviewers",
-          "url": "https://arxiv.org/abs/2605.26730",
-          "when": "2026-12-01",
-          "why": "PRISM introduces a multi-dimensional benchmark for LLM peer-reviewer agents that traces specific scientific-flaw detection rather than relying on LLM-judge similarity scores, a new eval methodology for a growing agent application."
-        },
-        {
-          "kind": "paper",
-          "title": "Disentangling Language Roles in Multilingual LLM Task Execution",
-          "url": "https://arxiv.org/abs/2605.27649",
-          "when": "2026-12-01",
-          "why": "Introduces MTM-Bench, a controlled multilingual benchmark that crosses instruction/source/response language roles, offering a new eval design researchers could adopt for multilingual LLM evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "Adaptive Margin RLHF via Preference over Preferences",
-          "url": "https://arxiv.org/abs/2509.22851",
-          "when": "2026-12-01",
-          "why": "Proposes preference-over-preferences adaptive margins for RLHF reward model training, directly relevant to reward modeling and reward hacking mitigation."
-        },
-        {
-          "kind": "paper",
-          "title": "CodeSpecBench: Benchmarking LLMs for Executable Behavioral Specification Generation",
-          "url": "https://arxiv.org/abs/2604.12268",
-          "when": "2026-12-01",
-          "why": "CodeSpecBench evaluates LLMs on generating executable pre/postcondition specifications, a new benchmark for assessing code understanding beyond surface generation."
-        },
-        {
-          "kind": "paper",
-          "title": "To Facilitate or Not to Facilitate: Human and LLM Facilitator Tendencies in Online Discussions",
-          "url": "https://arxiv.org/abs/2607.28643",
-          "when": "2026-12-01",
-          "why": "Studies when LLM vs human facilitators should intervene in online discussions, directly relevant to human-AI interaction research."
-        },
-        {
-          "kind": "paper",
-          "title": "Benchmarking LLM Judges for Mobile Agent Evaluation",
-          "url": "https://arxiv.org/abs/2608.11434",
-          "when": "2026-12-01",
-          "why": "MobileJudgeBench systematically tests LLM-as-judge reliability on mobile agent trajectories with human annotations, directly relevant to LLM judge/eval methodology."
-        },
-        {
-          "kind": "paper",
-          "title": "LLM Judges Can Encode More About Summary Quality Than Their Scores Report",
-          "url": "https://arxiv.org/abs/2611.38282",
-          "when": "2026-12-01",
-          "why": "Uses sparse autoencoders on Gemma 3 and Qwen 3.5 to show LLM judges internally encode summary-quality signals not reflected in their output scores, directly relevant to LLM-as-judge eval reliability and interpretability."
-        },
-        {
-          "kind": "paper",
-          "title": "Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads",
-          "url": "https://arxiv.org/abs/2611.38535",
-          "when": "2026-12-01",
-          "why": "Introduces 'transformer connectomics', adapting network neuroscience tools to characterize global attention-head organization before circuits are known, a new structural lens for mechanistic interpretability."
-        },
-        {
-          "kind": "paper",
-          "title": "SWE-Team-Bench: Benchmarking Coding-Agent Teams over Personal Workspaces",
-          "url": "https://arxiv.org/abs/2611.38759",
-          "when": "2026-12-01",
-          "why": "New 250-scenario benchmark recasting SWE-bench issues as multi-agent team tasks requiring review/approval coordination, extending agentic coding evaluation beyond single-patch scoring."
         }
       ]
     }
