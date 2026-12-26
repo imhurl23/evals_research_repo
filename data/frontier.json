@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "runs": [
+    {
+      "date": "2026-12-26",
+      "down": [],
+      "items": [
+        {
+          "kind": "chatter",
+          "title": "HN: Abandonment of safe medical advice by LLMs under patient resistance",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "when": "2026-12-26",
+          "why": "Discussion of a finding/pattern where LLMs cave on safe medical advice when patients push back, directly relevant to human-AI interaction robustness and sycophancy research."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "when": "2026-12-26",
+          "why": "Claude Opus 5.6 reaching #1 on the Artificial Analysis Intelligence Index is a new frontier-model benchmark result worth tracking for eval comparisons."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Evil Attractor States in LLMs",
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "when": "2026-12-25",
+          "why": "Discussion of 'evil attractor states' in LLMs, a mechanistic/behavioral phenomenon relevant to alignment and reward hacking research."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "when": "2026-12-25",
+          "why": "Anthropic employee commentary on Opus 5.6 exhibiting excessive rule-paranoia/guardrail behavior, relevant to RL/reward hacking and alignment-tuning side effects."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+          "url": "https://github.com/italianconcerto/roguelm",
+          "when": "2026-12-25",
+          "why": "Show HN tool 'Rogue' claims to edit open-weight model behavior without using a refusal vector, a new mechanistic-interpretability/model-editing technique with community traction."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores",
+          "url": "https://twitter.com/MistralAI/status/2136113685974421903",
+          "when": "2026-12-25",
+          "why": "Reports that updating the Mistral Vibe harness itself substantially changes Mistral 5's benchmark scores, illustrating how much eval harness implementation details affect reported capability."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "when": "2026-12-25",
+          "why": "Discussion/speculation on whether Anthropic repurposes opted-out user Claude conversations as RL training environments, touching on RL data provenance and reward-hacking-adjacent training practices."
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "down": [],
