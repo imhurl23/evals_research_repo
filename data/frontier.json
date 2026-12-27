@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "runs": [
+    {
+      "date": "2026-12-27",
+      "down": [],
+      "items": [
+        {
+          "kind": "chatter",
+          "title": "HN: Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "when": "2026-12-26",
+          "why": "not judged this run — shown by default"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "down": [],
