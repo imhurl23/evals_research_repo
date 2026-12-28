@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "runs": [
+    {
+      "date": "2026-12-28",
+      "down": [],
+      "items": [
+        {
+          "kind": "chatter",
+          "title": "HN: Researchers use RH lean formalization to leap frog Qwens's math abilities",
+          "url": "https://arxiv.org/abs/2612.32252",
+          "when": "2026-12-28",
+          "why": "Reports researchers using Lean-based formal proof verification to boost Qwen's math reasoning, a concrete technique relevant to reward hacking mitigation and math benchmark improvement."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Rust's LLM policy doesn't work",
+          "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+          "when": "2026-12-27",
+          "why": "not judged this run — shown by default"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "down": [],
