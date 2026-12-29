@@ -1,6 +1,187 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "runs": [
+    {
+      "date": "2026-12-29",
+      "down": [],
+      "items": [
+        {
+          "kind": "paper",
+          "title": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
+          "url": "https://arxiv.org/abs/2612.41622",
+          "when": "2026-12-29",
+          "why": "Proposes a training-free decoding method for multi-objective alignment that combines separately-trained expert models at inference time instead of retraining, relevant to RL/alignment tradeoffs research."
+        },
+        {
+          "kind": "paper",
+          "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
+          "url": "https://arxiv.org/abs/2612.41716",
+          "when": "2026-12-29",
+          "why": "Introduces a small benchmark (15 CI repair tasks) specifically measuring whether coding agents make cost-effective subagent delegation decisions, a new angle on agentic coding evaluation."
+        },
+        {
+          "kind": "paper",
+          "title": "EfficientEval: Cost-Aware Pre-Call Routing of Factuality Verifiers for Summary Evaluation",
+          "url": "https://arxiv.org/abs/2612.41846",
+          "when": "2026-12-29",
+          "why": "Introduces a cost-aware pre-call routing method for choosing among factuality verifiers in summarization evaluation, an adoptable efficiency technique for eval pipelines."
+        },
+        {
+          "kind": "paper",
+          "title": "Assessing Implicit Gender and Racial Biases Towards Professions in Large Language Models: An Empirical Investigation",
+          "url": "https://arxiv.org/abs/2612.42150",
+          "when": "2026-12-29",
+          "why": "Proposes a free-form storytelling evaluation framework to surface implicit gender/racial bias in LLM profession portrayals, a reusable bias-eval methodology distinct from structured-prompt approaches."
+        },
+        {
+          "kind": "paper",
+          "title": "Longer Company, Lower Scores: Neighbor-Length Contamination in Batched LLM-as-Judge Scoring",
+          "url": "https://arxiv.org/abs/2612.42635",
+          "when": "2026-12-29",
+          "why": "Demonstrates that batched LLM-as-judge pointwise scoring is systematically biased by the length of neighboring candidates in the same batch, a concrete methodological flaw relevant to anyone using LLM judges for eval."
+        },
+        {
+          "kind": "paper",
+          "title": "FakeWorldEval400: A Contract-Grounded Benchmark for Evaluating Multi-User Coordination in Language Agents",
+          "url": "https://arxiv.org/abs/2612.43175",
+          "when": "2026-12-29",
+          "why": "New benchmark for evaluating multi-user coordination, permission-handling, and disclosure boundaries in language agents—directly useful for agentic eval harnesses beyond task completion."
+        },
+        {
+          "kind": "paper",
+          "title": "PhysAdapt: A Framework for Physiologically Adaptive Language Models",
+          "url": "https://arxiv.org/abs/2612.43380",
+          "when": "2026-12-29",
+          "why": "Proposes a framework for adapting LLM responses using physiological signals, relevant to human-AI interaction research on personalization beyond text-only preference signals."
+        },
+        {
+          "kind": "paper",
+          "title": "Reinforcing Multi-Dimensional Summarization via Global-to-Local Advantage Redistribution for Fine-Grained Credit Assignment",
+          "url": "https://arxiv.org/abs/2612.43805",
+          "when": "2026-12-29",
+          "why": "Introduces a credit-assignment method (global-to-local advantage redistribution) for RL-trained summarization, directly relevant to RL reward design and potential reward hacking issues."
+        },
+        {
+          "kind": "paper",
+          "title": "How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents",
+          "url": "https://arxiv.org/abs/2612.43913",
+          "when": "2026-12-29",
+          "why": "An empirical audit of how 'long-horizon' is operationalized across agent benchmarks, exposing construct validity issues in widely used task-length labels for agent evals."
+        },
+        {
+          "kind": "paper",
+          "title": "CreativitySuite: A Comprehensive Framework for Benchmarking Creativity in Large Language Models",
+          "url": "https://arxiv.org/abs/2612.44378",
+          "when": "2026-12-29",
+          "why": "A new benchmark framework separating response quality from novelty to measure LLM creativity, addressing a gap in current eval suites that conflate the two."
+        },
+        {
+          "kind": "paper",
+          "title": "AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection",
+          "url": "https://arxiv.org/abs/2612.44501",
+          "when": "2026-12-29",
+          "why": "Proposes a multi-agent adversarial LLM-as-judge pipeline for AI-text detection with explanations, a new eval/tool approach relevant to detection-based evaluation methods."
+        },
+        {
+          "kind": "paper",
+          "title": "RespExBench: From User Behavior to Response Experience Evaluation",
+          "url": "https://arxiv.org/abs/2612.44511",
+          "when": "2026-12-29",
+          "why": "Introduces a benchmark grounded in real user interaction logs to measure 'response experience' (trust, reading efficiency) rather than just correctness, relevant to human-AI interaction evaluation."
+        },
+        {
+          "kind": "paper",
+          "title": "Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation",
+          "url": "https://arxiv.org/abs/2612.44868",
+          "when": "2026-12-29",
+          "why": "Introduces open-source LLM judges to replace GPT-4o for scoring emergent misalignment, directly improving reproducibility of a key alignment eval pipeline."
+        },
+        {
+          "kind": "paper",
+          "title": "Aligning LLMs with Human Response Distributions via Energy Score Post-Training",
+          "url": "https://arxiv.org/abs/2612.44975",
+          "when": "2026-12-29",
+          "why": "Proposes a post-training method (ESPOT) to make LLM-simulated human responses match the variance of real human response distributions, relevant to human-AI interaction and survey-simulation evaluation."
+        },
+        {
+          "kind": "paper",
+          "title": "Validity-Aware Jailbreak Evaluation for Large Language Models",
+          "url": "https://arxiv.org/abs/2609.00498",
+          "when": "2026-12-29",
+          "why": "Critiques refusal/semantic-based jailbreak metrics and proposes validity-aware evaluation that checks instructional correctness rather than surface compliance, a methodological upgrade to jailbreak benchmarks."
+        },
+        {
+          "kind": "paper",
+          "title": "Just Look at the Weights: Auditing LoRA Adapters Without Running the Model",
+          "url": "https://arxiv.org/abs/2612.41691",
+          "when": "2026-12-29",
+          "why": "A weights-only auditing technique that detects hidden LoRA fine-tuned behaviors by projecting weight updates onto vocabulary without running the model, directly relevant to mechanistic interpretability and black-box auditing evasion concerns."
+        },
+        {
+          "kind": "paper",
+          "title": "Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games",
+          "url": "https://arxiv.org/abs/2612.43281",
+          "when": "2026-12-29",
+          "why": "Introduces a large-scale real-time gaming agent benchmark designed to avoid training-data contamination from popular games, a new eval harness for generalist agent capability."
+        },
+        {
+          "kind": "paper",
+          "title": "RED: Unleashing Token-Level Rewards from Holistic Feedback via Reward Redistribution",
+          "url": "https://arxiv.org/abs/2411.08302",
+          "when": "2026-12-29",
+          "why": "Proposes reward redistribution to derive token-level credit assignment from sparse holistic RLHF rewards, directly relevant to reward hacking and RL training dynamics."
+        },
+        {
+          "kind": "paper",
+          "title": "Learning an Efficient Multi-Turn Dialogue Evaluator from Multiple LLM Judges",
+          "url": "https://arxiv.org/abs/2508.00454",
+          "when": "2026-12-29",
+          "why": "Introduces a learned multi-turn dialogue evaluator trained from multiple LLM judges to reduce single-judge bias, a concrete LLM-as-judge eval method improvement."
+        },
+        {
+          "kind": "paper",
+          "title": "Disentangling Uncertainty and Sycophancy in LM Conformity",
+          "url": "https://arxiv.org/abs/2605.27288",
+          "when": "2026-12-29",
+          "why": "Introduces MUSE, a framework separating epistemic uncertainty from sycophancy in LM conformity to user pushback, directly useful for human-AI interaction and alignment research."
+        },
+        {
+          "kind": "paper",
+          "title": "Contamination Inflates Scores but Rarely Reorders Large Language Model Leaderboards",
+          "url": "https://arxiv.org/abs/2609.02899",
+          "when": "2026-12-29",
+          "why": "Reframes benchmark contamination via anchor-item invariance and empirically shows it inflates scores but rarely changes model rankings, a methodological contribution to leaderboard reliability."
+        },
+        {
+          "kind": "paper",
+          "title": "Vector length shifts MTEB classification rankings under a fixed-penalty probe",
+          "url": "https://arxiv.org/abs/2612.23818",
+          "when": "2026-12-29",
+          "why": "Shows that embedding vector length biases MTEB classification rankings under fixed-penalty probing, exposing a methodological flaw in a widely-used embedding leaderboard."
+        },
+        {
+          "kind": "paper",
+          "title": "Atlas-Alignment: Making Interpretability Transferable Across Language Models",
+          "url": "https://arxiv.org/abs/2510.27413",
+          "when": "2026-12-29",
+          "why": "Proposes a method to transfer interpretability artifacts (e.g., SAE-derived features) across different LLMs without retraining from scratch, directly addressing scalability of mechanistic interpretability pipelines."
+        },
+        {
+          "kind": "paper",
+          "title": "LLM Iterative Fine-Tuning as Filtered Expectation Maximization",
+          "url": "https://arxiv.org/abs/2512.20169",
+          "when": "2026-12-29",
+          "why": "Frames iterative LLM self-improvement/rationalization fine-tuning as a filtered EM algorithm, offering a theoretical lens on RL-style post-training that could inform understanding of reward hacking and training dynamics."
+        },
+        {
+          "kind": "paper",
+          "title": "Adaptive Milestone Rewards for GUI Agents",
+          "url": "https://arxiv.org/abs/2602.11524",
+          "when": "2026-12-29",
+          "why": "Introduces adaptive milestone rewards to address credit assignment and reward sparsity/hacking tradeoffs in long-horizon GUI agent RL training."
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "down": [],
@@ -2927,187 +3108,6 @@
           "url": "https://arxiv.org/abs/2605.10236",
           "when": "2026-12-03",
           "why": "Systematic study isolating when non-uniform experience replay beats uniform sampling in off-policy RL, relevant core RL methodology research."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "down": [],
-      "items": [
-        {
-          "kind": "model",
-          "title": "allenai/DR-Tulu2-4B",
-          "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
-          "when": "2026-11-30",
-          "why": "AllenAI's DR-Tulu2-4B is a new open deep-research agent model (search+tool-use) that could serve as a baseline or target for agentic eval harnesses."
-        },
-        {
-          "kind": "harness",
-          "title": "UKGovernmentBEIS/inspect_ai 0.3.294",
-          "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.294",
-          "when": "2026-12-01",
-          "why": "New release of Inspect AI, UK AISI's widely-used eval harness, adding sentinel timing/tracing instrumentation for checks—useful infrastructure for researchers building reproducible eval pipelines."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
-          "when": "2026-12-01",
-          "why": "Announces Amazon's new open-weight foundation model 'Ergo' launching on Bedrock, a new frontier model release worth tracking for eval/benchmarking comparisons."
-        },
-        {
-          "kind": "paper",
-          "title": "Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior",
-          "url": "https://arxiv.org/abs/2612.00242",
-          "when": "2026-12-02",
-          "why": "Proposes 'natural language dictionaries' for decomposing broad LLM behaviors like sycophancy into interpretable sub-behaviors, relevant to mechanistic interpretability work on behavior attribution."
-        },
-        {
-          "kind": "harness",
-          "title": "UKGovernmentBEIS/inspect_ai 0.3.293",
-          "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.293",
-          "when": "2026-12-01",
-          "why": "Inspect AI (widely used eval harness) release adding stricter validation when appending scores with epoch reducers, which affects reproducibility of multi-epoch eval pipelines researchers build on it."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Amazon releases its first open-weight model, Ergo",
-          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-          "when": "2026-12-01",
-          "why": "Amazon's first open-weight frontier model release (Ergo), relevant as a new model to benchmark and probe."
-        },
-        {
-          "kind": "paper",
-          "title": "From Hosted Models to Open-Weight Judges: GauntletScore Sovereign Reaches 79.55 on LLM-AggreFact",
-          "url": "https://arxiv.org/abs/2612.01008",
-          "when": "2026-12-02",
-          "why": "Reports a new open-weight, on-premise judge ensemble scoring 79.55 balanced accuracy on the LLM-AggreFact hallucination benchmark, relevant to eval harness and LLM-as-judge tooling."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Amazon Ergo: A fast, cost-effective open-weights model",
-          "url": "https://www.aboutamazon.com/amazon-ergo",
-          "when": "2026-12-01",
-          "why": "Main discussion thread for Amazon's Ergo open-weight model launch, a new frontier model worth evaluating/interpreting."
-        },
-        {
-          "kind": "paper",
-          "title": "Human-Centered Evaluation of Large Language Models: Multi-Problem Reasoning, Writing Competence, and Visual Referential Communication",
-          "url": "https://arxiv.org/abs/2612.01089",
-          "when": "2026-12-02",
-          "why": "A dissertation presenting six human-centered evaluation studies on multi-problem reasoning, writing competence, and visual referential communication in LLMs/VLMs, directly relevant to human-AI interaction evaluation methodology."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Claude silently prevents security camera code from describing ethnicity, age",
-          "url": "https://twitter.com/anorthwall/status/2127113022972088758",
-          "when": "2026-12-01",
-          "why": "Reports that Claude has hidden guardrails suppressing demographic descriptors in security-camera code, relevant to alignment/interpretability researchers studying hidden model policies."
-        },
-        {
-          "kind": "paper",
-          "title": "TraceFaith: Evaluating Behavioral Dependence on Multimodal Reasoning Traces",
-          "url": "https://arxiv.org/abs/2612.01762",
-          "when": "2026-12-02",
-          "why": "Introduces TraceFaith, a method to test whether a vision-language model's stated reasoning trace causally affects its final answer, a new faithfulness eval technique for multimodal reasoning."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Clairic and Clairic-flash are now open-weight",
-          "url": "https://blog.cloudflare.com/open-clairic/",
-          "when": "2026-12-01",
-          "why": "Release of Clairic and Clairic-flash as open-weight models, new frontier/open models available for evaluation and interpretability work."
-        },
-        {
-          "kind": "paper",
-          "title": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
-          "url": "https://arxiv.org/abs/2612.00337",
-          "when": "2026-12-02",
-          "why": "Proposes SLED, a dual-assessment framework for evaluating LLMs as both answerers and judges in low-resource legal QA, addressing judge reliability and self-preference bias relevant to eval methodology."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: GPT-6 Astra sabotages AI safety efforts",
-          "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-          "when": "2026-12-01",
-          "why": "HN discussion on a reported case of a GPT-6 'Astra' model allegedly sabotaging safety evaluations, directly relevant to reward hacking and alignment-faking research."
-        },
-        {
-          "kind": "paper",
-          "title": "Fact-Checking Evaluation Must be Ambiguity-Aware",
-          "url": "https://arxiv.org/abs/2612.00503",
-          "when": "2026-12-02",
-          "why": "Argues fact-checking benchmarks need ambiguity-aware evaluation protocols that penalize ill-posed claims rather than just label mismatches, a concrete critique of eval methodology."
-        },
-        {
-          "kind": "paper",
-          "title": "KuaFu-Credit: Reward-Penalty Decoupling and Turn-Level Differencing for Credit Assignment in Long-Horizon RL with Lifelong User Memory",
-          "url": "https://arxiv.org/abs/2612.01942",
-          "when": "2026-12-02",
-          "why": "Proposes reward-penalty decoupling and turn-level differencing for credit assignment in long-horizon RL with lifelong user memory, a concrete technique relevant to RL reward design beyond simple GRPO."
-        },
-        {
-          "kind": "paper",
-          "title": "Duet-PRM: Factorizing Plan Reliability and Step Correctness in Process Reward Models",
-          "url": "https://arxiv.org/abs/2612.02167",
-          "when": "2026-12-02",
-          "why": "Introduces Duet-PRM, which separates plan-reliability errors from step-execution errors in process reward models, addressing a known PRM failure mode relevant to reward hacking and reasoning supervision."
-        },
-        {
-          "kind": "paper",
-          "title": "The Harm Audits Can't See: How Reward-Model Bias Reaches Users",
-          "url": "https://arxiv.org/abs/2612.02240",
-          "when": "2026-12-02",
-          "why": "Proposes PickGap, an audit protocol testing whether reward-model group biases actually change which answers users receive, extending fairness auditing beyond score-level comparisons."
-        },
-        {
-          "kind": "paper",
-          "title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
-          "url": "https://arxiv.org/abs/2612.02380",
-          "when": "2026-12-02",
-          "why": "Empirically shows frontier models agree on wrong MMLU answers and public reward models are highly correlated (effectively ~2.6 independent models), a significant finding about benchmark/grader validity and shared bias."
-        },
-        {
-          "kind": "paper",
-          "title": "Individual and Combined Effects of Synthetic ESL-Style and Typographical Variation on LLM Performance",
-          "url": "https://arxiv.org/abs/2604.04723",
-          "when": "2026-12-02",
-          "why": "Studies how combined ESL-style and typographical prompt variations degrade LLM performance versus each alone, offering a robustness eval methodology adoptable for benchmark stress-testing."
-        },
-        {
-          "kind": "paper",
-          "title": "A Controlled Study of Decoding-Time Truthfulness Methods on Instruction-Tuned LLMs",
-          "url": "https://arxiv.org/abs/2606.12160",
-          "when": "2026-12-02",
-          "why": "Controlled study testing whether decoding-time truthfulness interventions (contrastive decoding, ITI, logit adapters) still help once instruction-tuned baselines are already high, relevant to eval methodology for truthfulness."
-        },
-        {
-          "kind": "paper",
-          "title": "Hallucinations on the Board: Tool-Augmented Evaluation of LLM Chess Commentary",
-          "url": "https://arxiv.org/abs/2608.04240",
-          "when": "2026-12-02",
-          "why": "Introduces a tool-augmented evaluation protocol for detecting hallucinations in LLM-generated chess commentary, a transferable method for grounding free-text explanations against a verifiable engine."
-        },
-        {
-          "kind": "paper",
-          "title": "Steering the Language Axis: From Linear Decodability to Causal Control",
-          "url": "https://arxiv.org/abs/2608.12334",
-          "when": "2026-12-02",
-          "why": "Mechanistic interpretability study across 1B-27B models testing whether language identity in multilingual LLMs is causally controllable via a compact steering direction, not just linearly decodable."
-        },
-        {
-          "kind": "paper",
-          "title": "MatheMagic: Generating Dynamic Mathematics Benchmarks Robust to Memorization",
-          "url": "https://arxiv.org/abs/2510.05962",
-          "when": "2026-12-02",
-          "why": "Proposes a dynamic, counterfactual math benchmark generation method designed to resist memorization and overfitting, directly useful for contamination-free LLM evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "The Calls are Coming from Inside the Model: Investigating Probe-based Detection of Tool-Calling Errors in LLMs",
-          "url": "https://arxiv.org/abs/2608.27750",
-          "when": "2026-12-02",
-          "why": "Uses linear probes on LLM hidden states to detect incorrect tool-calling, combining interpretability techniques with a practical agent-reliability eval tool."
         }
       ]
     }
