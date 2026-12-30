@@ -223,6 +223,10 @@
     "kept": false,
     "seen": "2026-10-14"
   },
+  "arxiv:2506.04650": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
   "arxiv:2506.06361": {
     "kept": false,
     "seen": "2026-11-10"
@@ -839,6 +843,10 @@
     "kept": false,
     "seen": "2026-11-16"
   },
+  "arxiv:2601.10527": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
   "arxiv:2601.11420": {
     "kept": false,
     "seen": "2026-11-04"
@@ -950,6 +958,10 @@
   "arxiv:2602.01990": {
     "kept": false,
     "seen": "2026-11-23"
+  },
+  "arxiv:2602.02045": {
+    "kept": false,
+    "seen": "2026-12-30"
   },
   "arxiv:2602.02132": {
     "kept": true,
@@ -1743,6 +1755,10 @@
     "kept": false,
     "seen": "2026-10-19"
   },
+  "arxiv:2605.04956": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
   "arxiv:2605.05003": {
     "kept": true,
     "seen": "2026-10-26"
@@ -2334,6 +2350,10 @@
   "arxiv:2605.29532": {
     "kept": true,
     "seen": "2026-10-30"
+  },
+  "arxiv:2605.29800": {
+    "kept": true,
+    "seen": "2026-12-30"
   },
   "arxiv:2605.30018": {
     "kept": true,
@@ -3127,9 +3147,17 @@
     "kept": true,
     "seen": "2026-12-14"
   },
+  "arxiv:2607.16693": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
   "arxiv:2607.16716": {
     "kept": true,
     "seen": "2026-12-01"
+  },
+  "arxiv:2607.16777": {
+    "kept": false,
+    "seen": "2026-12-30"
   },
   "arxiv:2607.17117": {
     "kept": true,
@@ -4018,6 +4046,10 @@
   "arxiv:2609.09349v1": {
     "kept": false,
     "seen": "2026-09-10"
+  },
+  "arxiv:2609.09372": {
+    "kept": true,
+    "seen": "2026-12-30"
   },
   "arxiv:2609.09396v1": {
     "kept": false,
@@ -12051,6 +12083,10 @@
     "kept": false,
     "seen": "2026-12-01"
   },
+  "arxiv:2611.40278": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
   "arxiv:2611.40344": {
     "kept": false,
     "seen": "2026-12-01"
@@ -14827,6 +14863,10 @@
     "kept": false,
     "seen": "2026-12-29"
   },
+  "arxiv:2612.43893": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
   "arxiv:2612.43913": {
     "kept": true,
     "seen": "2026-12-29"
@@ -14882,6 +14922,74 @@
   "arxiv:2612.44975": {
     "kept": true,
     "seen": "2026-12-29"
+  },
+  "arxiv:2612.45402": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.45628": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.45723": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.45866": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.46050": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.46110": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.46127": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.46161": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.46224": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.46241": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.46468": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.46636": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.46940": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.46964": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.47046": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.47059": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "arxiv:2612.47169": {
+    "kept": false,
+    "seen": "2026-12-30"
   },
   "ghrel:UKGovernmentBEIS/inspect_ai:0.3.278": {
     "kept": true,
@@ -14966,6 +15074,10 @@
   "ghrel:UKGovernmentBEIS/inspect_ai:0.3.298": {
     "kept": false,
     "seen": "2026-12-17"
+  },
+  "ghrel:UKGovernmentBEIS/inspect_ai:0.3.299": {
+    "kept": true,
+    "seen": "2026-12-30"
   },
   "hf:CohereLabs/North-Mini-Code-1.0-dspark": {
     "kept": false,
@@ -15290,6 +15402,10 @@
   "hf:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4": {
     "kept": false,
     "seen": "2026-12-23"
+  },
+  "hf:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF": {
+    "kept": false,
+    "seen": "2026-12-30"
   },
   "hf:nvidia/Nemotron-3.5-Rerank-8B-BF16": {
     "kept": false,
@@ -18275,6 +18391,94 @@
     "kept": false,
     "seen": "2026-12-28"
   },
+  "hn:51098368": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51099141": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51100230": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51100913": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51101800": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51101985": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
+  "hn:51104148": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51104172": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51104907": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
+  "hn:51105330": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51105698": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
+  "hn:51106023": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51107845": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51108219": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51109643": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51109718": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51110632": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51111320": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51111464": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51114459": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
+  "hn:51114779": {
+    "kept": true,
+    "seen": "2026-12-30"
+  },
+  "hn:51114987": {
+    "kept": false,
+    "seen": "2026-12-30"
+  },
   "pypi:deepeval:4.2.3": {
     "kept": false,
     "seen": "2026-09-14"
@@ -18442,6 +18646,10 @@
   "pypi:inspect-ai:0.3.298": {
     "kept": false,
     "seen": "2026-12-17"
+  },
+  "pypi:inspect-ai:0.3.299": {
+    "kept": true,
+    "seen": "2026-12-30"
   },
   "pypi:promptfoo:0.2.0": {
     "kept": false,

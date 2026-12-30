@@ -1,6 +1,166 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "runs": [
+    {
+      "date": "2026-12-30",
+      "down": [],
+      "items": [
+        {
+          "kind": "harness",
+          "title": "inspect-ai 0.3.299",
+          "url": "https://pypi.org/project/inspect-ai/0.3.299/",
+          "when": "2026-12-29",
+          "why": "Routine version bump of the widely-used Inspect AI evaluation framework, relevant to track for harness capability changes."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Anthropic removes hidden Claude Desktop system scanner after backlash",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+          "when": "2026-12-30",
+          "why": "Reports Anthropic silently added then removed a system-scanning feature in Claude Desktop after user backlash, a concrete transparency/trust incident relevant to human-AI interaction research."
+        },
+        {
+          "kind": "paper",
+          "title": "Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges",
+          "url": "https://arxiv.org/abs/2612.45628",
+          "when": "2026-12-30",
+          "why": "Preregistered experiments showing LLM-as-a-judge novelty scores are swayed by presentation/surface specificity rather than true novelty, directly bearing on LLM-as-judge eval validity."
+        },
+        {
+          "kind": "harness",
+          "title": "UKGovernmentBEIS/inspect_ai 0.3.299",
+          "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.299",
+          "when": "2026-12-29",
+          "why": "Changelog detail for the same inspect_ai 0.3.299 release noting a breaking change in log-writing behavior on symlinked paths, useful for anyone running eval pipelines on this harness."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Anthropic ignores training opt-out if your account is flagged for safety review",
+          "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+          "when": "2026-12-29",
+          "why": "Reports that Anthropic continues training on data from accounts flagged for safety review despite opt-out settings, a concrete trust/data-governance issue relevant to human-AI interaction and safety researchers."
+        },
+        {
+          "kind": "paper",
+          "title": "MISROUTE: Calibrated Evaluation of User-Conditioned Tool-Use Trajectories",
+          "url": "https://arxiv.org/abs/2612.45866",
+          "when": "2026-12-30",
+          "why": "Introduces MISROUTE, an equivalence-test-based protocol for evaluating tool-use agent trajectories beyond outcome-only scoring, a new eval method for agentic/tool-use settings relevant to reward hacking analysis."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+          "when": "2026-12-29",
+          "why": "Community investigation into a mysterious internal codename/string surfacing in Claude outputs, potentially revealing hidden model fingerprinting or internal tooling relevant to interpretability research."
+        },
+        {
+          "kind": "paper",
+          "title": "OpenGradeBench: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading",
+          "url": "https://arxiv.org/abs/2612.46110",
+          "when": "2026-12-30",
+          "why": "Proposes OpenGradeBench, a rubric-based benchmark for grading open-ended multimodal responses, adoptable for LLM-as-judge and process reward model evaluation."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Anthropic removes Claude feature that silently scanned your devices",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "when": "2026-12-29",
+          "why": "Reports Anthropic silently removed a Claude feature that was scanning users' devices, a concrete safety/privacy incident relevant to human-AI interaction trust research."
+        },
+        {
+          "kind": "paper",
+          "title": "Zero-Shot Evaluation of Originality in Fluent Creative Writing",
+          "url": "https://arxiv.org/abs/2612.46127",
+          "when": "2026-12-30",
+          "why": "Proposes CRS, a zero-shot metric repurposing RLHF reward models to score creative-writing originality, a new evaluation method with implications for reward model biases."
+        },
+        {
+          "kind": "paper",
+          "title": "InStep: Inline Non-intrusive Step Token for Error Prediction",
+          "url": "https://arxiv.org/abs/2612.46940",
+          "when": "2026-12-30",
+          "why": "Proposes extracting error signals from the generator's own hidden states via inline step tokens instead of a separate PRM, relevant to reward-model/verifier design and reward hacking mitigation."
+        },
+        {
+          "kind": "paper",
+          "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+          "url": "https://arxiv.org/abs/2612.46964",
+          "when": "2026-12-30",
+          "why": "New interactive coding-agent benchmark built from 100 real contributor-agent sessions with evolving multi-turn requirements, addressing the gap between static coding benchmarks and real deployment conditions."
+        },
+        {
+          "kind": "paper",
+          "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+          "url": "https://arxiv.org/abs/2612.47046",
+          "when": "2026-12-30",
+          "why": "Introduces a unified evaluation suite for comparing LLMs used as dynamic benchmark generators, targeting the data-contamination problem in standard static benchmarks."
+        },
+        {
+          "kind": "paper",
+          "title": "Reflection-Conditioned Teacher-Student Test-Time Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2612.46050",
+          "when": "2026-12-30",
+          "why": "Proposes a teacher-student test-time RL method to fix fragile self-consistency reward signals when adapting LLMs without ground-truth labels, directly relevant to reward hacking in RL training."
+        },
+        {
+          "kind": "paper",
+          "title": "Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels",
+          "url": "https://arxiv.org/abs/2605.29800",
+          "when": "2026-12-30",
+          "why": "Quantifies correlated errors across 9 frontier LLM judges showing panels have far less independent signal than assumed, a concrete finding for anyone designing LLM-as-judge evaluation pipelines."
+        },
+        {
+          "kind": "paper",
+          "title": "Are Arithmetic Heuristic Neurons Form-Invariant? A Mechanistic Analysis of Symbols, Text, and Code in LLMs",
+          "url": "https://arxiv.org/abs/2607.16693",
+          "when": "2026-12-30",
+          "why": "Mechanistic interpretability study testing whether arithmetic-related MLP neurons are shared circuits or format-specific across symbolic, text, and code representations."
+        },
+        {
+          "kind": "paper",
+          "title": "What Does MMLU Actually Measure? A Psychometric Audit of Difficulty Structure in Aggregate Benchmark Scores",
+          "url": "https://arxiv.org/abs/2609.09372",
+          "when": "2026-12-30",
+          "why": "Uses Item Response Theory across 1,000 models and 14k MMLU items to show the benchmark mainly measures factual retrieval rather than reasoning, a reusable psychometric critique of a widely-cited benchmark."
+        },
+        {
+          "kind": "paper",
+          "title": "A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5",
+          "url": "https://arxiv.org/abs/2601.10527",
+          "when": "2026-12-30",
+          "why": "Cross-model safety evaluation spanning GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast and image/video models, giving comparative frontier-model safety eval data across modalities."
+        },
+        {
+          "kind": "paper",
+          "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+          "url": "https://arxiv.org/abs/2612.43893",
+          "when": "2026-12-30",
+          "why": "New multimodal agentic frontier model (HyperCLOVA X OMNI) with tool-use/vision agent capabilities benchmarked on a real web-agent task suite, relevant as a new model plus agent eval harness."
+        },
+        {
+          "kind": "paper",
+          "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+          "url": "https://arxiv.org/abs/2612.45723",
+          "when": "2026-12-30",
+          "why": "Introduces MASRange, an evaluation framework for cross-agent attack propagation in multi-agent LLM systems that goes beyond simple attack success rate metrics, relevant to reward-hacking/agent-safety eval design."
+        },
+        {
+          "kind": "paper",
+          "title": "KernelBenchX: A Comprehensive Benchmark for Evaluating LLM-Generated GPU Kernels",
+          "url": "https://arxiv.org/abs/2605.04956",
+          "when": "2026-12-30",
+          "why": "Introduces KernelBenchX, a 176-task benchmark diagnosing where LLM-generated GPU kernel synthesis breaks down on correctness and efficiency, a concrete new eval harness for LLM coding capability."
+        },
+        {
+          "kind": "paper",
+          "title": "Black-Box Test-Time Personalization: Optimality and Collaboration",
+          "url": "https://arxiv.org/abs/2611.40278",
+          "when": "2026-12-30",
+          "why": "Proposes a bandit-based framework for black-box LLM personalization via online best-of-K selection without a reward model, directly relevant to reward-model-free RL and human-AI interaction research."
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "down": [],
@@ -2927,187 +3087,6 @@
           "url": "https://arxiv.org/abs/2612.05271",
           "when": "2026-12-04",
           "why": "New benchmark (VeilPRBench) testing whether code-review agents catch vulnerabilities hidden in pull requests that nominally fix the reported issue, a concrete agentic-eval contribution."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "down": [],
-      "items": [
-        {
-          "kind": "model",
-          "title": "allenai/molmoweb2_4B",
-          "url": "https://huggingface.co/allenai/molmoweb2_4B",
-          "when": "2026-11-30",
-          "why": "New open-weight web-agent/computer-use multimodal model (4B) from AllenAI, relevant for agentic/browser-automation evaluation benchmarks a researcher might test against."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Anthropic and OpenAI should release their secret internal models",
-          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-          "when": "2026-12-02",
-          "why": "High-engagement HN discussion debating whether Anthropic/OpenAI should release secret internal models, relevant to tracking frontier model transparency norms."
-        },
-        {
-          "kind": "paper",
-          "title": "UI-Redline-bench: A Benchmark for Web UI Code Modification based on Redline Instructions",
-          "url": "https://arxiv.org/abs/2612.03171",
-          "when": "2026-12-03",
-          "why": "Introduces a new VLM benchmark testing whether models can interpret sketch-like 'redline' annotations to modify web UI code, a concrete adoptable capability eval."
-        },
-        {
-          "kind": "model",
-          "title": "allenai/molmoweb2_9B",
-          "url": "https://huggingface.co/allenai/molmoweb2_9B",
-          "when": "2026-11-30",
-          "why": "Larger 9B variant of the same new molmoweb2 web-agent model family, useful as a frontier baseline for computer-use/browser-automation evals."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Gemini 4 Live and Gemini 4 Live Translate",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-          "when": "2026-12-02",
-          "why": "Community discussion of Gemini 4 Live and Live Translate, new frontier model capabilities worth tracking."
-        },
-        {
-          "kind": "paper",
-          "title": "Web-to-Table: A Comparison of RAG Pipelines for Web-based Table Completion",
-          "url": "https://arxiv.org/abs/2612.03623",
-          "when": "2026-12-03",
-          "why": "Compares RAG pipeline designs for filling tables from live web data with evidence linking, relevant to RAG system evaluation methodology."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: SubQSavant: 4M Context Window LLM",
-          "url": "https://subq.ai/",
-          "when": "2026-12-02",
-          "why": "HN discussion of a claimed 4M-token context window LLM, relevant to tracking frontier model capability claims."
-        },
-        {
-          "kind": "paper",
-          "title": "Pessimistic Process Supervision for Medical Reasoning",
-          "url": "https://arxiv.org/abs/2612.04036",
-          "when": "2026-12-03",
-          "why": "Proposes a pessimistic process reward model that tracks error propagation and attribution across reasoning steps, relevant to RL/reward-model design and reward hacking mitigation."
-        },
-        {
-          "kind": "paper",
-          "title": "Auditing VideoQA Benchmarks",
-          "url": "https://arxiv.org/abs/2612.02628",
-          "when": "2026-12-03",
-          "why": "Audits quality flaws in existing VideoQA benchmarks themselves rather than model scores, a benchmark-validity methodology directly relevant to eval researchers."
-        },
-        {
-          "kind": "paper",
-          "title": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
-          "url": "https://arxiv.org/abs/2612.02844",
-          "when": "2026-12-03",
-          "why": "Examines how static/agentic eval harnesses fail to transfer to production contexts and proposes policy-design guardrails, bearing directly on eval methodology and human-AI interaction nuances."
-        },
-        {
-          "kind": "paper",
-          "title": "Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation",
-          "url": "https://arxiv.org/abs/2612.03587",
-          "when": "2026-12-03",
-          "why": "Proposes a new decoding method and framing for measuring/improving output diversity in open-ended generation, relevant to eval of creativity beyond scaling laws."
-        },
-        {
-          "kind": "paper",
-          "title": "Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents",
-          "url": "https://arxiv.org/abs/2612.03696",
-          "when": "2026-12-03",
-          "why": "Introduces a role-conditioned benchmark testing whether agents can reason about operational context the way different enterprise roles would, a new eval harness for agent judgment."
-        },
-        {
-          "kind": "paper",
-          "title": "Grounded Policy Learning for Computer Use Agents",
-          "url": "https://arxiv.org/abs/2612.04357",
-          "when": "2026-12-03",
-          "why": "Identifies and addresses a grounding failure mode in computer-use agents trained via imitation learning, relevant to agent reliability and reward/behavior hacking in long-horizon tasks."
-        },
-        {
-          "kind": "paper",
-          "title": "SLMJury: Can Small Language Models Judge as Well as Large Ones?",
-          "url": "https://arxiv.org/abs/2606.07810",
-          "when": "2026-12-03",
-          "why": "Benchmarks small vs large LLMs as judges across 10 benchmarks with 64k+ judgments, directly useful for researchers evaluating cheaper LLM-as-judge setups."
-        },
-        {
-          "kind": "paper",
-          "title": "AROMA: Adaptive Representation-Oriented Multimodal Actuation for Vision-Language Model Control",
-          "url": "https://arxiv.org/abs/2611.15041",
-          "when": "2026-12-03",
-          "why": "A mechanistic interpretability framework that converts localized causal components in a frozen VLM into an actual controller, bridging interpretability and control."
-        },
-        {
-          "kind": "paper",
-          "title": "Target-Entropy Direct Preference Optimization",
-          "url": "https://arxiv.org/abs/2612.03195",
-          "when": "2026-12-03",
-          "why": "Proposes an entropy-regularized DPO variant to prevent overconfident preference optimization, relevant to RL/alignment training dynamics and reward hacking via distribution sharpening."
-        },
-        {
-          "kind": "paper",
-          "title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
-          "url": "https://arxiv.org/abs/2612.03381",
-          "when": "2026-12-03",
-          "why": "New benchmark (47 tasks) specifically testing whether coding agents can faithfully reproduce published AI research results under resource constraints, directly useful for agent eval harness design."
-        },
-        {
-          "kind": "paper",
-          "title": "RankCert: Certifying Close Comparisons in AI Leaderboards with FDR-Controlled Deployment Decisions",
-          "url": "https://arxiv.org/abs/2612.04061",
-          "when": "2026-12-03",
-          "why": "Introduces a distribution-free statistical framework (FDR control) for certifying whether close leaderboard score differences are trustworthy, directly applicable to improving benchmark/leaderboard rigor."
-        },
-        {
-          "kind": "paper",
-          "title": "CrossIRT: From Fragmented Agent Leaderboards to Transferable Process Signals",
-          "url": "https://arxiv.org/abs/2612.04148",
-          "when": "2026-12-03",
-          "why": "An IRT-based framework to determine which agent benchmark signals generalize across evaluation regimes versus being task-specific, useful for benchmark design and cross-benchmark validity analysis."
-        },
-        {
-          "kind": "paper",
-          "title": "What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment",
-          "url": "https://arxiv.org/abs/2612.02930",
-          "when": "2026-12-03",
-          "why": "Audits a code-as-policy robotics benchmark to show success-rate leaderboards obscure deployment-relevant tradeoffs for smaller open-weight models, a methodological critique of benchmark reporting practices."
-        },
-        {
-          "kind": "paper",
-          "title": "PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries",
-          "url": "https://arxiv.org/abs/2612.03088",
-          "when": "2026-12-03",
-          "why": "New coding-agent benchmark testing whether LLMs can implement NIST post-quantum crypto standards into working, conforming library patches, a concrete real-world coding-agent capability eval."
-        },
-        {
-          "kind": "paper",
-          "title": "Beyond Visual Hallucinations: Benchmarking Video Understanding via Knowledge Conflicts",
-          "url": "https://arxiv.org/abs/2612.03202",
-          "when": "2026-12-03",
-          "why": "Introduces a video-LLM benchmark using knowledge-conflict counterfactuals to separate genuine visual understanding from memorized-knowledge shortcuts, a reusable multimodal eval methodology."
-        },
-        {
-          "kind": "paper",
-          "title": "Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries",
-          "url": "https://arxiv.org/abs/2612.03557",
-          "when": "2026-12-03",
-          "why": "Proposes formal capability boundaries between coding agents and the OS kernel via MCP, relevant to agent safety/security evaluation and monitoring of agentic tool use."
-        },
-        {
-          "kind": "paper",
-          "title": "AutoAlphaBench: Can an Agent Find Alpha that Survives the Future?",
-          "url": "https://arxiv.org/abs/2611.37610",
-          "when": "2026-12-03",
-          "why": "New benchmark (AutoAlphaBench) evaluating whether LLM research agents can autonomously choose and validate financial alpha hypotheses that generalize to future data, a real agent-research capability eval."
-        },
-        {
-          "kind": "paper",
-          "title": "When Does Non-Uniform Replay Matter in Reinforcement Learning?",
-          "url": "https://arxiv.org/abs/2605.10236",
-          "when": "2026-12-03",
-          "why": "Systematic study isolating when non-uniform experience replay beats uniform sampling in off-policy RL, relevant core RL methodology research."
         }
       ]
     }
