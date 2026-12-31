@@ -1,6 +1,138 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "runs": [
+    {
+      "date": "2026-12-31",
+      "down": [],
+      "items": [
+        {
+          "kind": "chatter",
+          "title": "HN: Claude is refusing to do a ton of math now",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "when": "2026-12-30",
+          "why": "User reports of Claude over-refusing math tasks are a real-world behavioral signal relevant to RLHF side-effects and over-refusal/safety-tuning tradeoffs the researcher tracks."
+        },
+        {
+          "kind": "paper",
+          "title": "Where Multilingual Rule Portability Fractures: Which Directives Survive Translation and Which Stop Binding?",
+          "url": "https://arxiv.org/abs/2612.47707",
+          "when": "2026-12-31",
+          "why": "Tests instruction-following/rule adherence across ten languages and rule categories, revealing non-monotonic multilingual degradation patterns relevant to cross-lingual eval design."
+        },
+        {
+          "kind": "paper",
+          "title": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions",
+          "url": "https://arxiv.org/abs/2612.48528",
+          "when": "2026-12-31",
+          "why": "Shows RL training doesn't newly induce CoT unfaithfulness but merely preserves pre-existing verbalization gaps, directly bearing on CoT-monitoring reliability for detecting reward hacking."
+        },
+        {
+          "kind": "paper",
+          "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
+          "url": "https://arxiv.org/abs/2612.48948",
+          "when": "2026-12-31",
+          "why": "Controlled study on BFCL and tau-bench isolating when and what pre-execution 'second look' checks help tool-using agents, a concrete agent-eval methodology finding."
+        },
+        {
+          "kind": "paper",
+          "title": "PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders",
+          "url": "https://arxiv.org/abs/2612.48374",
+          "when": "2026-12-31",
+          "why": "Uses sparse autoencoders to audit residual privacy leakage in obfuscated text, an interpretability-based evaluation tool for a real risk (inference-time privacy)."
+        },
+        {
+          "kind": "paper",
+          "title": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
+          "url": "https://arxiv.org/abs/2612.48971",
+          "when": "2026-12-31",
+          "why": "Compares LLM-vs-human grader agreement against the human-human agreement ceiling across five frontier models, a methodological finding for LLM-as-judge/autograding evaluation."
+        },
+        {
+          "kind": "paper",
+          "title": "Contrastive Weak-to-strong Generalization",
+          "url": "https://arxiv.org/abs/2510.07884",
+          "when": "2026-12-31",
+          "why": "Proposes a contrastive method to improve weak-to-strong generalization, directly relevant to scalable oversight and RL alignment research."
+        },
+        {
+          "kind": "paper",
+          "title": "Mitigating Translationese Bias in Multilingual LLM-as-a-Judge via Disentangled Information Bottleneck",
+          "url": "https://arxiv.org/abs/2603.10351",
+          "when": "2026-12-31",
+          "why": "Identifies and mitigates a systematic bias in multilingual LLM-as-judge setups favoring machine-translated text, useful for eval methodology."
+        },
+        {
+          "kind": "paper",
+          "title": "Rewarding the Scientific Process: Process-Level Reward Modeling for Agentic Data Analysis",
+          "url": "https://arxiv.org/abs/2604.24198",
+          "when": "2026-12-31",
+          "why": "Introduces process-level reward modeling for agentic data analysis tasks, showing general-domain PRMs fail to supervise agents, relevant to reward hacking and RL training."
+        },
+        {
+          "kind": "paper",
+          "title": "Robust Judges for Detecting Hallucinations and Biases in Multi-modal Educational Exams",
+          "url": "https://arxiv.org/abs/2612.48457",
+          "when": "2026-12-31",
+          "why": "Develops robust MLLM-as-judge methods for detecting hallucinations/bias in generated educational exam items, directly relevant to LLM-as-judge evaluation reliability."
+        },
+        {
+          "kind": "paper",
+          "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+          "url": "https://arxiv.org/abs/2612.48936",
+          "when": "2026-12-31",
+          "why": "Introduces formal protocol specification and runtime validation for multi-agent LLM interactions to prevent deadlocks and unsafe behavior, relevant to agent safety and human-AI interaction design."
+        },
+        {
+          "kind": "paper",
+          "title": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+          "url": "https://arxiv.org/abs/2612.49041",
+          "when": "2026-12-31",
+          "why": "Proposes a recalibrated routing method for LLM-judge ensembles that directly optimizes precision/recall/F1 rather than proxy quality, relevant to building cost-efficient judge pipelines."
+        },
+        {
+          "kind": "paper",
+          "title": "Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO",
+          "url": "https://arxiv.org/abs/2612.47436",
+          "when": "2026-12-31",
+          "why": "Shows that VLA rollouts deemed 'successful' by a visual world-model reward signal often fail when replayed in the real simulator, a concrete case of reward/evaluation hacking via learned reward models."
+        },
+        {
+          "kind": "paper",
+          "title": "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?",
+          "url": "https://arxiv.org/abs/2612.47484",
+          "when": "2026-12-31",
+          "why": "Audits run-to-run variance in coding-agent leaderboards (SWE-rebench, Terminal-Bench 2.0) and tests which harness policies can recover signal despite noise, directly informing how eval harnesses should report reliability."
+        },
+        {
+          "kind": "paper",
+          "title": "Goodhart's Law in Performance Benchmarks: Measuring and Mitigating Software Overoptimization",
+          "url": "https://arxiv.org/abs/2612.47603",
+          "when": "2026-12-31",
+          "why": "Empirically measures and mitigates Goodhart's Law overoptimization in software performance benchmarks, a concrete reward-hacking case study for coding agents."
+        },
+        {
+          "kind": "paper",
+          "title": "P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs",
+          "url": "https://arxiv.org/abs/2612.47714",
+          "when": "2026-12-31",
+          "why": "Introduces a zero-knowledge-proof based benchmark protocol enabling public verifiability of LLM evaluation without exposing answers, a novel contamination-resistant eval methodology."
+        },
+        {
+          "kind": "paper",
+          "title": "EvoProbe: Evaluation-Driven Benchmark Evolution for Cybersecurity Agents",
+          "url": "https://arxiv.org/abs/2610.19433",
+          "when": "2026-12-31",
+          "why": "Proposes an evaluation-driven benchmark evolution framework for cybersecurity agents that generates new probing tasks based on where agents fail, addressing benchmark saturation/contamination in agentic eval."
+        },
+        {
+          "kind": "paper",
+          "title": "ESPO: Early-Stopping Proximal Policy Optimization",
+          "url": "https://arxiv.org/abs/2605.29860",
+          "when": "2026-12-31",
+          "why": "ESPO modifies PPO to detect and terminate unrecoverable reasoning trajectories early, a concrete RL training algorithm change relevant to reasoning-model RL efficiency and reward signal quality."
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "down": [],
@@ -2831,262 +2963,6 @@
           "url": "https://arxiv.org/abs/2605.09438",
           "when": "2026-12-07",
           "why": "Introduces factorized masked crosscoders that fix known failure modes of standard crosscoders for discovering cross-layer features in transformers, a concrete mechanistic interpretability method advance."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "down": [],
-      "items": [
-        {
-          "kind": "chatter",
-          "title": "HN: Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-          "when": "2026-12-06",
-          "why": "Describes a technique for aligning/rotating representation spaces so one LLM can reuse another's internal representations, directly relevant to mechanistic interpretability work on shared representations."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "url": "https://ghollbeck.github.io/claude-coke-blog/",
-          "when": "2026-12-06",
-          "why": "An informal red-team experiment testing whether AI agents will autonomously attempt illegal purchases, relevant to agentic safety/reward-hacking evaluation even if not a formal benchmark."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: I gave Claude a $100 drone and some instructions",
-          "url": "https://oleksgorpynich.com/blog/claude-drone",
-          "when": "2026-12-05",
-          "why": "A real-world agentic capability demo giving Claude physical hardware and open-ended instructions, useful anecdotal evidence on agent behavior and human-AI interaction dynamics."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-          "url": "https://d20bench.com",
-          "when": "2026-12-05",
-          "why": "A new code-graded benchmark harness scoring LLMs as tabletop game masters, a concrete new eval method with public code that could be adopted for agentic/role-play evaluation."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "down": [],
-      "items": [
-        {
-          "kind": "harness",
-          "title": "inspect-ai 0.3.295",
-          "url": "https://pypi.org/project/inspect-ai/0.3.295/",
-          "when": "2026-12-04",
-          "why": "Routine version bump of the widely-used Inspect AI eval harness, relevant for tracking the dominant open-source LLM evaluation framework."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-          "url": "https://andonlabs.com/evals/mmm-bench",
-          "when": "2026-12-05",
-          "why": "A new benchmark testing whether AI agents can autonomously build real companies, probing agentic/economic capability beyond static QA benchmarks."
-        },
-        {
-          "kind": "repo",
-          "title": "microsoft/FreeHand (2007★)",
-          "url": "https://github.com/microsoft/FreeHand",
-          "when": "2026-11-17",
-          "why": "A minimalist open-source agent harness (200-word prompt, one bash tool, self-edited context) claiming to beat Codex/Claude agents, relevant as a new lightweight baseline for agentic eval comparisons."
-        },
-        {
-          "kind": "harness",
-          "title": "UKGovernmentBEIS/inspect_ai 0.3.295",
-          "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.295",
-          "when": "2026-12-04",
-          "why": "Same Inspect AI 0.3.295 release but with concrete detail: eval_retry() now refuses logs where credentials leaked into request headers/model args/base URLs, a security-relevant harness change affecting reproducibility workflows."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Minimax M4 Benchmarks on Artificial Analysis",
-          "url": "https://artificialanalysis.ai/models/minimax-m4",
-          "when": "2026-12-04",
-          "why": "Independent benchmark results for the newly released Minimax M4 model on Artificial Analysis, giving comparative frontier-model performance data."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Claude still falls for old jailbreak exploits",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "when": "2026-12-04",
-          "why": "Discussion of Claude remaining vulnerable to known jailbreak techniques, directly relevant to adversarial robustness and safety evaluation tracking."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "down": [],
-      "items": [
-        {
-          "kind": "model",
-          "title": "Qwen/Qwen4-35B-A3B",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "when": "2026-12-03",
-          "why": "A new Qwen4-generation multimodal (image-text-to-text) MoE model release with published eval-results, relevant as a frontier model checkpoint worth benchmarking against for capability and safety evaluation work."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Qwen4 35B A3B – Artificial Analysis",
-          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
-          "when": "2026-12-04",
-          "why": "Artificial Analysis benchmark results for new Qwen4-35B-A3B model, useful for tracking comparative LLM eval standings."
-        },
-        {
-          "kind": "paper",
-          "title": "MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness",
-          "url": "https://arxiv.org/abs/2612.05041",
-          "when": "2026-12-04",
-          "why": "A new 5,383-item benchmark isolating surface ambiguity vs information completeness in user requests, directly useful for studying when agents should ask clarifying questions (human-AI interaction eval)."
-        },
-        {
-          "kind": "model",
-          "title": "allenai/Molmo3-8B",
-          "url": "https://huggingface.co/allenai/Molmo3-8B",
-          "when": "2026-12-02",
-          "why": "New open-weight Molmo3-8B vision-language model from AI2 with spatial grounding capabilities, relevant for interpretability researchers who value AI2's fully-open training/eval data compared to closed frontier VLMs."
-        },
-        {
-          "kind": "paper",
-          "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
-          "url": "https://arxiv.org/abs/2612.06161",
-          "when": "2026-12-04",
-          "why": "An upgraded, configurable NetHack engine with difficulty settings and 2.1x throughput, providing improved infrastructure for long-horizon RL/agent research that could be adopted as a testbed."
-        },
-        {
-          "kind": "model",
-          "title": "microsoft/Sico-GUI-9B",
-          "url": "https://huggingface.co/microsoft/Sico-GUI-9B",
-          "when": "2026-12-04",
-          "why": "not judged this run — shown by default"
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: How far behind are open-weight models?",
-          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-          "when": "2026-12-03",
-          "why": "Community analysis/discussion comparing open-weight vs closed frontier model capabilities, relevant to benchmarking gaps researchers track."
-        },
-        {
-          "kind": "paper",
-          "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-          "url": "https://arxiv.org/abs/2612.04464",
-          "when": "2026-12-04",
-          "why": "A new benchmark simulating realistic company environments to test whether agents can act as autonomous coworkers handling obligations and coordination, relevant to agentic LLM evaluation."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-          "when": "2026-12-03",
-          "why": "Release of MiniMax-M4, a new open-weight natively multimodal MoE model, relevant as a frontier model for capability/eval comparison."
-        },
-        {
-          "kind": "paper",
-          "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
-          "url": "https://arxiv.org/abs/2612.04874",
-          "when": "2026-12-04",
-          "why": "Introduces an efficient academic-compute RL pipeline for terminal/coding agents specifically to study how and when reward hacking emerges during training."
-        },
-        {
-          "kind": "paper",
-          "title": "HealthOpsBench: Administrative Work in Outpatient Neurology",
-          "url": "https://arxiv.org/abs/2612.06078",
-          "when": "2026-12-04",
-          "why": "New agent benchmark (HealthOpsBench) with 40 realistic administrative tasks (prior auth, claims, referrals) testing long-horizon tool-use agents, useful as a fresh capability eval harness."
-        },
-        {
-          "kind": "paper",
-          "title": "CSPO: Hidden-State Cloud Geometry for Semi-Supervised Preference Optimization in LLM Reasoning",
-          "url": "https://arxiv.org/abs/2608.01014",
-          "when": "2026-12-04",
-          "why": "Proposes deriving preference-pair supervision from internal hidden-state representation geometry of reasoning trajectories, linking mechanistic interpretability signals to preference optimization for reasoning."
-        },
-        {
-          "kind": "paper",
-          "title": "Theoretical Limits of Language Model Alignment",
-          "url": "https://arxiv.org/abs/2605.07105",
-          "when": "2026-12-04",
-          "why": "Theoretical analysis of fundamental limits of RL-with-KL-constraint and best-of-N alignment methods, relevant to understanding reward hacking and alignment tradeoffs."
-        },
-        {
-          "kind": "paper",
-          "title": "Personal Visual Memory from Explicit and Implicit Evidence",
-          "url": "https://arxiv.org/abs/2605.28806",
-          "when": "2026-12-04",
-          "why": "Introduces a benchmark for personalized visual memory in AI agents, testing whether systems can extract user-specific info from images rather than reducing them to generic captions—relevant to human-AI interaction and personalization evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "Orch-RM: Reward Modeling for Multi-Agent Orchestration",
-          "url": "https://arxiv.org/abs/2606.13598",
-          "when": "2026-12-04",
-          "why": "Proposes a reward modeling framework for evaluating multi-agent LLM orchestration quality without new human labels, directly relevant to reward hacking and RL training of agentic systems."
-        },
-        {
-          "kind": "paper",
-          "title": "TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions",
-          "url": "https://arxiv.org/abs/2612.05074",
-          "when": "2026-12-04",
-          "why": "New evaluation method (TraceWitness) for detecting when chain-of-thought reconstructions misrepresent what a tool-using agent actually did, exposing discrepancies hidden in standard CoT scoring on agentic tasks."
-        },
-        {
-          "kind": "paper",
-          "title": "How to Create a Benchmark: Benchmark Best Practices in the Agentic Era",
-          "url": "https://arxiv.org/abs/2612.05127",
-          "when": "2026-12-04",
-          "why": "A benchmark-construction best-practices paper auditing validity flaws (brittle verifiers, exploitable tasks) across widely-used agentic benchmarks, directly actionable guidance for eval harness design."
-        },
-        {
-          "kind": "paper",
-          "title": "RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations",
-          "url": "https://arxiv.org/abs/2612.05184",
-          "when": "2026-12-04",
-          "why": "Empirically tests how sensitive rubric-based LLM-as-judge benchmarks are to simple perturbations, exposing robustness weaknesses in a now-common evaluation paradigm."
-        },
-        {
-          "kind": "paper",
-          "title": "KACoBench: Kernel-Algorithm Co-Optimization for Neural Network Inference",
-          "url": "https://arxiv.org/abs/2612.05286",
-          "when": "2026-12-04",
-          "why": "Introduces KACoBench, a new benchmark for evaluating LLM agents on kernel-algorithm co-optimization for inference, relevant to agentic coding capability evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "Evaluating Enterprise Agents From the Traces They Leave",
-          "url": "https://arxiv.org/abs/2612.05459",
-          "when": "2026-12-04",
-          "why": "Surveys and structures the landscape of agent evaluation frameworks for enterprise settings, useful for a researcher tracking eval harness development."
-        },
-        {
-          "kind": "paper",
-          "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
-          "url": "https://arxiv.org/abs/2612.06134",
-          "when": "2026-12-04",
-          "why": "Proposes stage-decoupled attribution and statistical gating to prevent reward/benchmark exploitation in recursive self-improving vulnerability-discovery agents, directly relevant to reward hacking concerns."
-        },
-        {
-          "kind": "paper",
-          "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
-          "url": "https://arxiv.org/abs/2612.04546",
-          "when": "2026-12-04",
-          "why": "Presents a coordinated multi-agent system for repository-scale vulnerability discovery, relevant to agentic LLM capability evaluation on real-world security tasks."
-        },
-        {
-          "kind": "paper",
-          "title": "Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding",
-          "url": "https://arxiv.org/abs/2612.04816",
-          "when": "2026-12-04",
-          "why": "Introduces a hallucination benchmark for instruction-guided procedural video MLLMs, testing whether models fabricate claims not grounded in visual evidence even when final answers are correct."
-        },
-        {
-          "kind": "paper",
-          "title": "VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests That Resolve Real Issues?",
-          "url": "https://arxiv.org/abs/2612.05271",
-          "when": "2026-12-04",
-          "why": "New benchmark (VeilPRBench) testing whether code-review agents catch vulnerabilities hidden in pull requests that nominally fix the reported issue, a concrete agentic-eval contribution."
         }
       ]
     }
