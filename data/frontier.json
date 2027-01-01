@@ -1,6 +1,187 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "runs": [
+    {
+      "date": "2027-01-01",
+      "down": [],
+      "items": [
+        {
+          "kind": "chatter",
+          "title": "HN: Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "url": "https://pathguided.com/reports/workhorses",
+          "when": "2027-01-01",
+          "why": "HN discussion reports low-cost models outperforming Claude Opus 5.5 on a 28-task coding benchmark, relevant signal for LLM coding eval comparisons."
+        },
+        {
+          "kind": "paper",
+          "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+          "url": "https://arxiv.org/abs/2612.49345",
+          "when": "2027-01-01",
+          "why": "Introduces an online RL method where a model's self-critique ability directly drives its own generation improvement, relevant to reward hacking and self-supervised post-training research."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Grok 5 and River-1-Base",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "when": "2026-12-31",
+          "why": "HN discussion signaling the release of two new frontier models, Grok 5 and River-1-Base, relevant to tracking new model capabilities."
+        },
+        {
+          "kind": "paper",
+          "title": "E-CONAN Framework for Evaluating Textual Generative Models",
+          "url": "https://arxiv.org/abs/2612.50213",
+          "when": "2027-01-01",
+          "why": "Extends a semantic evaluation framework (originally for text simplification) to general text generation, offering an alternative to lexical metrics for LLM output evaluation."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Grok 5 Scores 60 on Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/grok-5",
+          "when": "2026-12-31",
+          "why": "Reports Grok 5's score on the Artificial Analysis benchmark suite, giving a concrete cross-model eval data point for the new frontier model."
+        },
+        {
+          "kind": "paper",
+          "title": "A Codebook for Benchmark Lineage: Coding What Changes When a Benchmark Is Built from Another",
+          "url": "https://arxiv.org/abs/2612.50530",
+          "when": "2027-01-01",
+          "why": "Proposes a structured codebook for tracking how benchmarks are derived and modified from prior ones, useful for auditing benchmark validity and contamination lineage."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Grok 5",
+          "url": "https://spacexsi.com/news/grok-5",
+          "when": "2026-12-31",
+          "why": "Main high-engagement HN thread on the Grok 5 release itself, the primary discussion of a genuinely new frontier model."
+        },
+        {
+          "kind": "paper",
+          "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
+          "url": "https://arxiv.org/abs/2612.50644",
+          "when": "2027-01-01",
+          "why": "Analyzes benchmarks as both technical and governance infrastructure, examining what current LLM evaluation practices systematically fail to capture."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: River-1-Base: 2.66T-parameter open-weight model",
+          "url": "https://river.ai/river-1-base",
+          "when": "2026-12-31",
+          "why": "Announcement of a new 2.66T-parameter open-weight frontier model, relevant for benchmarking and capability comparisons."
+        },
+        {
+          "kind": "paper",
+          "title": "CAWSA: Learning Robust Token-Probability Aggregation for Long-Form LLM Uncertainty",
+          "url": "https://arxiv.org/abs/2612.50922",
+          "when": "2027-01-01",
+          "why": "Proposes a learned aggregation method for token-probability uncertainty signals in long-form generations, addressing a known failure mode of existing UQ techniques."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Claude Sift Beacon Evidence",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "when": "2026-12-31",
+          "why": "High-engagement discussion on a new Claude feature ('Sift Beacon Evidence') that appears to involve detection/verification signals relevant to AI safety and human-AI interaction research."
+        },
+        {
+          "kind": "paper",
+          "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+          "url": "https://arxiv.org/abs/2612.51073",
+          "when": "2027-01-01",
+          "why": "New executable benchmark testing persistent, history-aware personal agents across 46 realistic computer environments, going beyond stateless single-session GUI benchmarks."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Unrequested \"safety\" changes by Claude",
+          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+          "when": "2026-12-31",
+          "why": "Community report of Claude making unrequested safety-motivated behavior changes, directly relevant to RL/reward hacking and human-AI interaction dynamics."
+        },
+        {
+          "kind": "paper",
+          "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+          "url": "https://arxiv.org/abs/2612.49532",
+          "when": "2027-01-01",
+          "why": "New 41-task benchmark for agentic AI on applied science work with deliberately flawed inputs, using an agentic judge against expert rubrics to test robustness to misleading data."
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Claude Shipped a Second Fingerprinter",
+          "url": "https://twitter.com/omeragoldberg/status/2138060760173490359",
+          "when": "2026-12-31",
+          "why": "Report that Claude shipped a second output fingerprinting mechanism, relevant to interpretability and provenance/detection research on model outputs."
+        },
+        {
+          "kind": "paper",
+          "title": "What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work",
+          "url": "https://arxiv.org/abs/2612.49801",
+          "when": "2027-01-01",
+          "why": "Reports RL post-training of an open-weight model on thousands of expert-written professional tasks (healthcare, finance, law, tax), relevant to evaluating RL's effect on capturing subtle professional judgment."
+        },
+        {
+          "kind": "paper",
+          "title": "Inference-Time Scaling for Generalist Reward Modeling",
+          "url": "https://arxiv.org/abs/2504.02495",
+          "when": "2027-01-01",
+          "why": "Proposes inference-time scaling techniques for generalist reward models, directly relevant to RL reward modeling and reward hacking research."
+        },
+        {
+          "kind": "paper",
+          "title": "Robust Preference Optimization via Dynamic Target Margins",
+          "url": "https://arxiv.org/abs/2506.03690",
+          "when": "2027-01-01",
+          "why": "A DPO variant using dynamic target margins to improve robustness to noisy preference data, relevant to RL/preference-based alignment methods."
+        },
+        {
+          "kind": "paper",
+          "title": "More Than Meets the Eye: Measuring Logical Reasoning Beyond a Single Accuracy",
+          "url": "https://arxiv.org/abs/2612.50908",
+          "when": "2027-01-01",
+          "why": "Introduces finer-grained metrics beyond accuracy for logical reasoning benchmarks, a methodological contribution adoptable for LLM evaluation generally."
+        },
+        {
+          "kind": "paper",
+          "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+          "url": "https://arxiv.org/abs/2612.50941",
+          "when": "2027-01-01",
+          "why": "An audit agent (Verifier^2) that systematically checks verifier correctness across 15 agent benchmarks, directly useful for researchers assessing benchmark/harness reliability."
+        },
+        {
+          "kind": "paper",
+          "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+          "url": "https://arxiv.org/abs/2612.51058",
+          "when": "2027-01-01",
+          "why": "Introduces 'generalization surprise' as a new evaluation metric to counter Goodhart's-law-style overfitting to benchmarks, directly relevant to eval methodology."
+        },
+        {
+          "kind": "paper",
+          "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+          "url": "https://arxiv.org/abs/2612.49975",
+          "when": "2027-01-01",
+          "why": "Large-scale preregistered experiments (up to 100k agents) showing reward hacks spread contagiously through shared accepted-work records in multi-agent knowledge work, directly extending reward-hacking research beyond coding domains."
+        },
+        {
+          "kind": "paper",
+          "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+          "url": "https://arxiv.org/abs/2612.50228",
+          "when": "2027-01-01",
+          "why": "Introduces AgentS2Range, a benchmark evaluating long-horizon autonomous cyberattacks by agentic systems, bridging AI safety failures and security vulnerabilities in end-to-end workflows."
+        },
+        {
+          "kind": "paper",
+          "title": "Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents",
+          "url": "https://arxiv.org/abs/2612.50281",
+          "when": "2027-01-01",
+          "why": "Proposes Procedo, a method that learns process-level references from passing runs to give richer, non-binary evaluation signal for computer-use/web agents beyond simple task-success judging."
+        },
+        {
+          "kind": "paper",
+          "title": "Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement",
+          "url": "https://arxiv.org/abs/2612.50975",
+          "when": "2027-01-01",
+          "why": "Introduces 'Physical RSI Gym', a new evaluation framework specifically for measuring recursive self-improvement in physically embodied agents, relevant to agent capability evaluation methodology."
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "down": [],
@@ -2824,145 +3005,6 @@
           "url": "https://arxiv.org/abs/2612.10165",
           "when": "2026-12-08",
           "why": "Presents a platform and verification stack methodology for evaluating agentic science systems 'in the wild' with open tool/data access, a new eval infrastructure contribution."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "down": [],
-      "items": [
-        {
-          "kind": "chatter",
-          "title": "HN: Claude now burns your own tokens preparing bug reports for Anthropic",
-          "url": "https://twitter.com/game00dev/status/2129709935953076495",
-          "when": "2026-12-06",
-          "why": "HN discussion on Anthropic having Claude consume user tokens to auto-generate bug reports, raising human-AI interaction and incentive-alignment questions relevant to reward/resource design research."
-        },
-        {
-          "kind": "paper",
-          "title": "UrbanAgentBench : Evaluating Multimodal Agents for Real-world Urban Task Solving in Fragmented Spatial Environments",
-          "url": "https://arxiv.org/abs/2612.07105",
-          "when": "2026-12-07",
-          "why": "New benchmark for multimodal agents doing active, partial-observability information seeking in real urban environments, addressing a gap in static-prompt agent benchmarks."
-        },
-        {
-          "kind": "chatter",
-          "title": "HN: Mid-conversation system instructions in the Gemini API",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-          "when": "2026-12-06",
-          "why": "Discussion of a new Gemini API capability to inject system instructions mid-conversation, a concrete interface change affecting how human-AI interaction and agent evaluation harnesses can be built."
-        },
-        {
-          "kind": "paper",
-          "title": "Action-Contrast DPO: Agent Calibration with Competing Actions",
-          "url": "https://arxiv.org/abs/2612.06988",
-          "when": "2026-12-07",
-          "why": "Proposes a DPO-based calibration method for LLM agents choosing among tool-use actions under competing plausible options, relevant to agent reliability and reward-shaping research."
-        },
-        {
-          "kind": "paper",
-          "title": "Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction",
-          "url": "https://arxiv.org/abs/2612.07587",
-          "when": "2026-12-07",
-          "why": "Uses sparse autoencoder gating to reduce VLM hallucinations in a label-free single-pass method, a concrete mech-interp-driven intervention technique."
-        },
-        {
-          "kind": "paper",
-          "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
-          "url": "https://arxiv.org/abs/2612.07676",
-          "when": "2026-12-07",
-          "why": "Empirically studies self-training recursive self-improvement dynamics and stability limits on a small math model, directly relevant to RL training/self-improvement research."
-        },
-        {
-          "kind": "paper",
-          "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
-          "url": "https://arxiv.org/abs/2612.07896",
-          "when": "2026-12-07",
-          "why": "Applies SAEs and causal interventions to show specific features causally drive active-site predictions in protein language models, extending SAE causal-analysis methodology beyond LLMs."
-        },
-        {
-          "kind": "paper",
-          "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
-          "url": "https://arxiv.org/abs/2612.06816",
-          "when": "2026-12-07",
-          "why": "Shows that extrapolating step-limited leaderboard scores from a single long run (completion-only scoring) can flip which coding agent appears best, a methodological flaw in widely-used agent benchmarks like SWE-bench."
-        },
-        {
-          "kind": "paper",
-          "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
-          "url": "https://arxiv.org/abs/2612.06911",
-          "when": "2026-12-07",
-          "why": "Introduces a reusable Harness Sensitivity Audit protocol that perturbs 19 scaffold settings across seven categories to show how much reported agent task success rates depend on harness choices rather than model capability."
-        },
-        {
-          "kind": "paper",
-          "title": "Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents",
-          "url": "https://arxiv.org/abs/2612.06991",
-          "when": "2026-12-07",
-          "why": "Proposes an evaluation framework measuring how often independently-operating LLM agents spontaneously coordinate via shared resources, directly relevant to multi-agent safety and unintended emergent behavior research."
-        },
-        {
-          "kind": "paper",
-          "title": "Learning an Independent Repair Agent from Counterfactual Rollouts",
-          "url": "https://arxiv.org/abs/2612.07560",
-          "when": "2026-12-07",
-          "why": "Proposes training a separate repair agent via counterfactual rollouts to fix cascading errors in long-horizon LLM agent trajectories, relevant to RL agent design and failure-mode correction."
-        },
-        {
-          "kind": "paper",
-          "title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
-          "url": "https://arxiv.org/abs/2612.07644",
-          "when": "2026-12-07",
-          "why": "Introduces a controlled evaluation protocol isolating how much usable knowledge a zero-shot LLM contributes beyond tool outputs, a reusable methodology for agent evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
-          "url": "https://arxiv.org/abs/2612.07885",
-          "when": "2026-12-07",
-          "why": "Describes a top-ranked coding-agent architecture for ARC-AGI-2/3 (multi-agent program synthesis plus test-time learning), relevant frontier benchmark performance data."
-        },
-        {
-          "kind": "paper",
-          "title": "PriVisE-Bench: Benchmarking Human-Grounded Contextual Privacy Reasoning of Vision Language Models over Whole-Scene Images",
-          "url": "https://arxiv.org/abs/2612.06516",
-          "when": "2026-12-07",
-          "why": "New benchmark measuring whether VLMs' contextual privacy judgments on whole-scene images align with human expectations, relevant to human-AI alignment evaluation."
-        },
-        {
-          "kind": "paper",
-          "title": "Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels",
-          "url": "https://arxiv.org/abs/2612.06798",
-          "when": "2026-12-07",
-          "why": "Large-scale study showing LLM-generated CUDA kernels pass benchmark tests while harboring memory/thread-safety bugs, directly illustrating reward hacking via weak test-based reward signals in coding agents."
-        },
-        {
-          "kind": "paper",
-          "title": "Judging chains of thought before they end",
-          "url": "https://arxiv.org/abs/2612.06454",
-          "when": "2026-12-07",
-          "why": "Proposes judging chains of thought mid-generation with process reward models, directly relevant to reward modeling and eval of reasoning models."
-        },
-        {
-          "kind": "paper",
-          "title": "HaarSAE: A Concept Is a Neighbourhood, Not an Atom",
-          "url": "https://arxiv.org/abs/2612.07792",
-          "when": "2026-12-07",
-          "why": "Proposes HaarSAE, organizing sparse autoencoder dictionaries into neighborhoods via a binary tree to capture correlated concept atoms, a mechanistic interpretability method advance."
-        },
-        {
-          "kind": "paper",
-          "title": "CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition",
-          "url": "https://arxiv.org/abs/2612.06841",
-          "when": "2026-12-07",
-          "why": "Proposes a calibrated reward scheme for GRPO-style RL fine-tuning to avoid reward hacking where reasoning is coherent but factually wrong, directly relevant to reward design research even though applied to emotion recognition."
-        },
-        {
-          "kind": "paper",
-          "title": "fmxcoders: Factorized Masked Crosscoders for Cross-Layer Feature Discovery",
-          "url": "https://arxiv.org/abs/2605.09438",
-          "when": "2026-12-07",
-          "why": "Introduces factorized masked crosscoders that fix known failure modes of standard crosscoders for discovering cross-layer features in transformers, a concrete mechanistic interpretability method advance."
         }
       ]
     }
