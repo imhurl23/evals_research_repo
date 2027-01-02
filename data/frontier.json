@@ -1,6 +1,26 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "runs": [
+    {
+      "date": "2027-01-02",
+      "down": [],
+      "items": [
+        {
+          "kind": "chatter",
+          "title": "HN: Claude fraud modules use prompt injection to deter agents from doing writeups",
+          "url": "https://news.ycombinator.com/item?id=51153304",
+          "when": "2027-01-01",
+          "why": "not judged this run — shown by default"
+        },
+        {
+          "kind": "chatter",
+          "title": "HN: Grok 5 has more horrendous terms than Anthropic",
+          "url": "https://twitter.com/digitalnoah/status/2139037363905220667",
+          "when": "2027-01-01",
+          "why": "not judged this run — shown by default"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "down": [],

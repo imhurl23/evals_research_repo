@@ -15755,6 +15755,10 @@
     "kept": false,
     "seen": "2026-09-16"
   },
+  "hf:nvidia/gr00t2-robodojo": {
+    "kept": false,
+    "seen": "2027-01-02"
+  },
   "hn:49684266": {
     "kept": false,
     "seen": "2026-09-14"
@@ -18874,6 +18878,50 @@
   "hn:51143717": {
     "kept": false,
     "seen": "2027-01-01"
+  },
+  "hn:51145835": {
+    "kept": false,
+    "seen": "2027-01-02"
+  },
+  "hn:51148096": {
+    "kept": false,
+    "seen": "2027-01-02"
+  },
+  "hn:51148557": {
+    "kept": false,
+    "seen": "2027-01-02"
+  },
+  "hn:51149095": {
+    "kept": false,
+    "seen": "2027-01-02"
+  },
+  "hn:51149357": {
+    "kept": false,
+    "seen": "2027-01-02"
+  },
+  "hn:51152617": {
+    "kept": false,
+    "seen": "2027-01-02"
+  },
+  "hn:51152869": {
+    "kept": true,
+    "seen": "2027-01-02"
+  },
+  "hn:51153304": {
+    "kept": true,
+    "seen": "2027-01-02"
+  },
+  "hn:51154827": {
+    "kept": false,
+    "seen": "2027-01-02"
+  },
+  "hn:51155017": {
+    "kept": false,
+    "seen": "2027-01-02"
+  },
+  "hn:51156787": {
+    "kept": false,
+    "seen": "2027-01-02"
   },
   "pypi:deepeval:4.2.3": {
     "kept": false,
